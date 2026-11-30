@@ -1,24 +1,48 @@
 {
-  "generated_at": "2026-11-30T01:19:30.999851Z",
+  "generated_at": "2026-11-30T10:36:40.735443Z",
   "articles": {
     "world": [
       {
-        "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
-        "url": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T00:11:14Z",
-        "summary": "The party argues smart glasses should only be sold to blind or partially sighted people."
+        "title": "Did Nvidia's boss threaten national security? Questions Jensen Huang must answer",
+        "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T10:17:10Z",
+        "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
       },
       {
-        "title": "Government to unveil 'once-in-a-generation' curriculum overhaul",
+        "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+        "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T09:30:36Z",
+        "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack."
+      },
+      {
+        "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T09:13:09Z",
+        "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
+      },
+      {
+        "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
         "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T00:09:35Z",
+        "published_at": "2026-11-30T09:03:40Z",
         "summary": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\"."
       },
       {
-        "title": "DWP deploys extra staff with services still offline after cyber attack",
-        "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-29T22:13:56Z",
-        "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack."
+        "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+        "url": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T08:13:33Z",
+        "summary": "The party argues smart glasses should only be sold to blind or partially sighted people."
+      },
+      {
+        "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
+        "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T03:06:39Z",
+        "summary": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people."
+      },
+      {
+        "title": "What you need to know about Rodrigo Duterte\u2019s historic ICC trial",
+        "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T02:00:50Z",
+        "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court."
       },
       {
         "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
@@ -43,30 +67,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-29T00:58:01Z",
         "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto."
-      },
-      {
-        "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
-        "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-29T00:01:11Z",
-        "summary": "Plans to change the triple lock have become some of the most controversial government proposals in recent times."
-      },
-      {
-        "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-        "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-28T23:14:55Z",
-        "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began."
-      },
-      {
-        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-        "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-28T16:53:20Z",
-        "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
-      },
-      {
-        "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-        "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-28T16:18:58Z",
-        "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them."
       },
       {
         "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
@@ -185,6 +185,12 @@
     ],
     "saudi": [
       {
+        "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+        "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-29T21:25:49Z",
+        "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis."
+      },
+      {
         "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
         "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-27T06:04:51Z",
@@ -201,7 +207,7 @@
       {
         "title": "Flights delayed across US on one of busiest travel days of the year",
         "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T00:31:37Z",
+        "published_at": "2026-11-30T01:28:40Z",
         "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays."
       },
       {
@@ -274,6 +280,30 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Did Nvidia's boss threaten national security? Questions Jensen Huang must answer",
+        "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T10:17:10Z",
+        "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+      },
+      {
+        "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T09:13:09Z",
+        "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
+      },
+      {
+        "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
+        "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T03:06:39Z",
+        "summary": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people."
+      },
+      {
+        "title": "What you need to know about Rodrigo Duterte\u2019s historic ICC trial",
+        "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T02:00:50Z",
+        "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court."
+      },
       {
         "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
         "url": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
@@ -3249,33 +3279,15 @@
         "url": "https://www.bbc.co.uk/news/articles/c5m2dry2xwwvo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-10-28T10:18:40Z",
         "summary": "The energy minister described it as a \"major milestone\" for the East African nation."
-      },
-      {
-        "title": "Serbian shot dead after attacking officer outside Israeli embassy, minister says",
-        "url": "https://www.bbc.co.uk/news/articles/ck5ynj4eeyj2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T10:17:54Z",
-        "summary": "Authorities say the attacker in Belgrade was an underage male who was being monitored by security services."
-      },
-      {
-        "title": "Former Conservative chancellor unsure Budget will 'fix big problems'",
-        "url": "https://www.bbc.co.uk/news/videos/c65ynlg4rxvqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T09:54:35Z",
-        "summary": "Sir Jeremy Hunt spoke to BBC Breakfast about his hopes and qualms ahead of John Healey's autumn Budget."
-      },
-      {
-        "title": "'Government to decide who to help and who picks up the tab'",
-        "url": "https://www.bbc.co.uk/news/videos/cw1l39g2n8dyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T09:25:28Z",
-        "summary": "Helen Miller, director at the Institute for Fiscal Studies, speaks to the Today programme about challenges in the budget."
-      },
-      {
-        "title": "Octopus Energy boss on standing charges",
-        "url": "https://www.bbc.co.uk/news/videos/cqe9lmgdnz45o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T08:36:45Z",
-        "summary": "CEO Greg Jackson spoke to BBC Breakfast after the chancellor announced cuts to gas bills for millions."
       }
     ],
     "saudi": [
+      {
+        "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+        "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-29T21:25:49Z",
+        "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis."
+      },
       {
         "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
         "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
