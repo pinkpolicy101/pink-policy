@@ -1,12 +1,108 @@
 {
-  "generated_at": "2026-11-30T10:36:40.735443Z",
+  "generated_at": "2026-11-30T23:42:23.454239Z",
   "articles": {
     "world": [
       {
-        "title": "Did Nvidia's boss threaten national security? Questions Jensen Huang must answer",
+        "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+        "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T20:50:53Z",
+        "summary": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP."
+      },
+      {
+        "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+        "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T19:37:09Z",
+        "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad."
+      },
+      {
+        "title": "What Spain's election means for Europe",
+        "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T19:23:04Z",
+        "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right."
+      },
+      {
+        "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T18:41:40Z",
+        "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly."
+      },
+      {
+        "title": "Nick Eardley: Burnham wants to lead on AI security - but agreement won't be easy",
+        "url": "https://www.bbc.co.uk/news/articles/c8n501602qwzo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T18:15:59Z",
+        "summary": "Andy Burnham told MPs that AI could tip into a technology that creates significant harm."
+      },
+      {
+        "title": "New curriculum will prepare 'children for the future', minister tells MPs",
+        "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T18:08:55Z",
+        "summary": "The education secretary says the curriculum overhaul is the \"biggest transformation in a generation\"."
+      },
+      {
+        "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+        "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T17:12:42Z",
+        "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign."
+      },
+      {
+        "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+        "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T15:46:43Z",
+        "summary": "Alberto N\u00fa\u00f1ez Feij\u00f3o's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
+      },
+      {
+        "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+        "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T15:42:06Z",
+        "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign."
+      },
+      {
+        "title": "Spain's likely new leader looks to his right as coalition looms",
+        "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T15:36:37Z",
+        "summary": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy."
+      },
+      {
+        "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T15:11:54Z",
+        "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
+      },
+      {
+        "title": "Army's Ajax armoured vehicle programme costs to rise to more than \u00a38bn",
+        "url": "https://www.bbc.co.uk/news/articles/cmvg2wrjxd1qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T14:45:56Z",
+        "summary": "The latest review of the Army's Ajax armoured vehicle programme found serious failures in quality and safety."
+      },
+      {
+        "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
+        "url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T14:36:25Z",
+        "summary": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\"."
+      },
+      {
+        "title": "'A new beginning': S\u00e1nchez resigns as Socialist Party leader",
+        "url": "https://www.bbc.co.uk/news/videos/cqdj1rz8pr2mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T12:09:14Z",
+        "summary": "Spain\u2019s acting prime minister, Pedro S\u00e1nchez, has announced that he is stepping down as secretary-general of the Spanish Socialist Workers' Party (PSOE)."
+      },
+      {
+        "title": "Why Senegal's president is threatening to dissolve parliament",
+        "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T11:35:34Z",
+        "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans"
+      },
+      {
+        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
         "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-30T10:17:10Z",
         "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+      },
+      {
+        "title": "Modi revives bill to dramatically redraw India's political map",
+        "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T10:07:27Z",
+        "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map."
       },
       {
         "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
@@ -15,28 +111,10 @@
         "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack."
       },
       {
-        "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T09:13:09Z",
-        "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
-      },
-      {
-        "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
-        "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T09:03:40Z",
-        "summary": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\"."
-      },
-      {
         "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
         "url": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-30T08:13:33Z",
         "summary": "The party argues smart glasses should only be sold to blind or partially sighted people."
-      },
-      {
-        "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
-        "url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T03:06:39Z",
-        "summary": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people."
       },
       {
         "title": "What you need to know about Rodrigo Duterte\u2019s historic ICC trial",
@@ -61,12 +139,6 @@
         "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-29T08:41:47Z",
         "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power."
-      },
-      {
-        "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
-        "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-29T00:58:01Z",
-        "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto."
       },
       {
         "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
@@ -109,78 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c60mdl2y2w3do?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-27T14:33:10Z",
         "summary": "There has been a backlash against new interviews with the disgraced former BBC News presenter."
-      },
-      {
-        "title": "Reform wins by-elections after offensive comments",
-        "url": "https://www.bbc.co.uk/news/articles/cqkg5y3gr1w7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-27T13:27:17Z",
-        "summary": "They are held after previous councillor Alan Feeney was filmed calling Asian homeowners \"parasites\"."
-      },
-      {
-        "title": "'Big moment' as net migration now in tens of thousands",
-        "url": "https://www.bbc.co.uk/news/videos/c35y1kqlx28ko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-27T10:28:30Z",
-        "summary": "\"Big moment\" as net migration falls to tens of thousands. BBC political editor Chris Mason explains the significance of migration in the UK falling to 77,000, according to the Office for National Statistics."
-      },
-      {
-        "title": "Immigration stats are down but will that be the end of the issue?",
-        "url": "https://www.bbc.co.uk/news/articles/cmvg23ql63ypo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-27T06:12:19Z",
-        "summary": "Net migration falling to the tens of thousands is a landmark moment in our collective national conversation about immigration, says Chris Mason."
-      },
-      {
-        "title": "Reform UK pledges to scrap hospital parking fees in England",
-        "url": "https://www.bbc.co.uk/news/articles/cw62pn8mdn39o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-27T06:00:41Z",
-        "summary": "The party says it would compensate NHS trusts for lost fees by charging foreign nationals more for care."
-      },
-      {
-        "title": "UK to pay 'participation' fee to deliver EU deals",
-        "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T23:17:12Z",
-        "summary": "Details of the contribution towards EU running costs have been revealed in new legal documents."
-      },
-      {
-        "title": "Burnham says UK net migration now under 'sufficient' control",
-        "url": "https://www.bbc.co.uk/news/articles/ck792l8ndqyqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T19:43:09Z",
-        "summary": "It comes after annual net migration fell to 77,000 - the lowest level this century, excluding the coronavirus pandemic."
-      },
-      {
-        "title": "Burnham joined by former PMs at Widdecombe service",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrn4p1np0o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T18:26:09Z",
-        "summary": "Hundreds of guests attended including Andy Burnham, David Cameron, Liz Truss and Boris Johnson."
-      },
-      {
-        "title": "Mandelson kept shares as ambassador despite conflict of interest fears, documents show",
-        "url": "https://www.bbc.co.uk/news/articles/c6808dv4e817o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T18:22:31Z",
-        "summary": "The peer was sacked as ambassador last year over his relationship with the convicted sex offender Jeffrey Epstein."
-      },
-      {
-        "title": "Government set to spend \u00a325m on social media",
-        "url": "https://www.bbc.co.uk/news/videos/c9p83zv55xx5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T17:22:39Z",
-        "summary": "How much does the government have to spend on social media?"
-      },
-      {
-        "title": "Watch: Sadiq Khan proud of 'various identities' in Lords maiden speech",
-        "url": "https://www.bbc.co.uk/news/videos/cqglrn0kjjl4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T16:49:14Z",
-        "summary": "Lord Khan of Tooting says he's 'proud' of 'various identities' in his Lords maiden speech"
-      },
-      {
-        "title": "Nearly 100 Labour MPs including ministerial aides oppose Rosebank oil field",
-        "url": "https://www.bbc.co.uk/news/articles/cw24ez32d1n4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T16:29:54Z",
-        "summary": "Energy Secretary Miatta Fahnbulleh is due to make a decision on whether to give the go-ahead for drilling in the oil field off the north-west coast of Shetland within weeks."
-      },
-      {
-        "title": "New UK-EU treaty has 10-year termination clause",
-        "url": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T15:23:17Z",
-        "summary": "Text of the treaties was published this afternoon, alongside legislation designed to enact the bulk of the deal."
       }
     ],
     "saudi": [
@@ -205,22 +205,28 @@
     ],
     "us": [
       {
+        "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+        "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T23:14:01Z",
+        "summary": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others."
+      },
+      {
+        "title": "Watch: Melania Trump unveils White House Christmas decorations",
+        "url": "https://www.bbc.co.uk/news/videos/c3qj5w2d41qno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T16:39:28Z",
+        "summary": "This year's display features patriotic themes, tributes to Gold Star families and references to America's 250th anniversary."
+      },
+      {
+        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+        "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T10:17:10Z",
+        "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+      },
+      {
         "title": "Flights delayed across US on one of busiest travel days of the year",
         "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-30T01:28:40Z",
         "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays."
-      },
-      {
-        "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-        "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-28T01:55:33Z",
-        "summary": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain."
-      },
-      {
-        "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-28T01:31:28Z",
-        "summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing."
       },
       {
         "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
@@ -233,24 +239,6 @@
         "url": "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-26T19:26:16Z",
         "summary": "Hundreds of thousands have been affected by storms in the country as the Thanksgiving holiday weekend begins."
-      },
-      {
-        "title": "Pregnant US inmate escapes in prison vehicle after medical appointment",
-        "url": "https://www.bbc.co.uk/news/articles/c9m2jke85xzxo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T14:35:22Z",
-        "summary": "Rebecca Taylor had been imprisoned in New Mexico for multiple theft and burglary charges."
-      },
-      {
-        "title": "US Army says controlled blast of explosives in Iowa was 'huge success'",
-        "url": "https://www.bbc.co.uk/news/articles/cwg7l5ve251ko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T10:38:35Z",
-        "summary": "Officials say no lead has been detected in the surrounding area, which continues to be tested following concerns from locals."
-      },
-      {
-        "title": "US announces new tariffs on host of countries including China",
-        "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T04:10:58Z",
-        "summary": "The new levies would hit many of America's biggest trading partners, including China and the EU."
       },
       {
         "title": "The US pastor who wants to see women's right to vote overturned",
@@ -281,10 +269,94 @@
   "archive": {
     "world": [
       {
+        "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+        "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T20:50:53Z",
+        "summary": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP."
+      },
+      {
+        "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+        "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T19:37:09Z",
+        "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad."
+      },
+      {
+        "title": "What Spain's election means for Europe",
+        "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T19:23:04Z",
+        "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right."
+      },
+      {
+        "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T18:41:40Z",
+        "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly."
+      },
+      {
+        "title": "Nick Eardley: Burnham wants to lead on AI security - but agreement won't be easy",
+        "url": "https://www.bbc.co.uk/news/articles/c8n501602qwzo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T18:15:59Z",
+        "summary": "Andy Burnham told MPs that AI could tip into a technology that creates significant harm."
+      },
+      {
+        "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+        "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T17:12:42Z",
+        "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign."
+      },
+      {
+        "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+        "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T15:46:43Z",
+        "summary": "Alberto N\u00fa\u00f1ez Feij\u00f3o's People's Party can command a majority in Spain if it works with the anti-immigration Vox."
+      },
+      {
+        "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+        "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T15:42:06Z",
+        "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign."
+      },
+      {
+        "title": "Spain's likely new leader looks to his right as coalition looms",
+        "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T15:36:37Z",
+        "summary": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy."
+      },
+      {
+        "title": "Army's Ajax armoured vehicle programme costs to rise to more than \u00a38bn",
+        "url": "https://www.bbc.co.uk/news/articles/cmvg2wrjxd1qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T14:45:56Z",
+        "summary": "The latest review of the Army's Ajax armoured vehicle programme found serious failures in quality and safety."
+      },
+      {
+        "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
+        "url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T14:36:25Z",
+        "summary": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\"."
+      },
+      {
+        "title": "'A new beginning': S\u00e1nchez resigns as Socialist Party leader",
+        "url": "https://www.bbc.co.uk/news/videos/cqdj1rz8pr2mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T12:09:14Z",
+        "summary": "Spain\u2019s acting prime minister, Pedro S\u00e1nchez, has announced that he is stepping down as secretary-general of the Spanish Socialist Workers' Party (PSOE)."
+      },
+      {
+        "title": "Why Senegal's president is threatening to dissolve parliament",
+        "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T11:35:34Z",
+        "summary": "Senegal's proposed $2.2bn IMF loan remains pending amid disputes over its budget and debt plans"
+      },
+      {
         "title": "Did Nvidia's boss threaten national security? Questions Jensen Huang must answer",
         "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-30T10:17:10Z",
         "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+      },
+      {
+        "title": "Modi revives bill to dramatically redraw India's political map",
+        "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T10:07:27Z",
+        "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map."
       },
       {
         "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
@@ -3195,90 +3267,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm78pljvqvxeo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-10-28T16:52:16Z",
         "summary": "The chancellor has had to grapple with a mix of public finances and household finances being a mess."
-      },
-      {
-        "title": "What we know as Fl\u00e1vio Bolsonaro lands in US after Brazil election loss",
-        "url": "https://www.bbc.co.uk/news/videos/c6x29djyx7g9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T16:30:29Z",
-        "summary": "The BBC's Ione Wells unpacks Bolsonaro's journey to Miami after losing Brazil's presidential election and facing a passport surrender order."
-      },
-      {
-        "title": "Watch: What are the key points from the Budget and how will they be funded?",
-        "url": "https://www.bbc.co.uk/news/videos/ck0j06zl28wzo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T16:12:57Z",
-        "summary": "The BBC's Joe Pike explains key things outlined by the Chancellor."
-      },
-      {
-        "title": "What are the standout points from the Budget?",
-        "url": "https://www.bbc.co.uk/news/videos/cmdx3kne9r6go?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T15:00:45Z",
-        "summary": "Political editor Chris Mason analyses Chancellor John Healey's Budget 2026 announcements."
-      },
-      {
-        "title": "How much is the minimum wage going up by?",
-        "url": "https://www.bbc.co.uk/news/articles/cy7e8mpdxpro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T14:53:29Z",
-        "summary": "What are the National Minimum Wage and the National Living Wage, and how much are they worth?"
-      },
-      {
-        "title": "Your pay, energy bills and savings: How the Budget affects you",
-        "url": "https://www.bbc.co.uk/news/articles/cr0j05vxlwjzo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T14:50:31Z",
-        "summary": "Changes announced by Chancellor John Healey in his first Budget will affect your finances directly. Here's how."
-      },
-      {
-        "title": "How could Israel break election deadlock? Here are four scenarios",
-        "url": "https://www.bbc.co.uk/news/articles/cm62y46d97wwo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T14:30:31Z",
-        "summary": "With 85% of votes counted, all signs point to an impasse. The most likely outcome may be new elections."
-      },
-      {
-        "title": "Israel's election result is messy - here's why",
-        "url": "https://www.bbc.co.uk/news/videos/c893zeknlvnno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T14:26:24Z",
-        "summary": "Despite having the highest voter turnout in nearly three decades, Israel's elections have had no clear winner. What does this mean for the country, asks the BBC's Yolande Knell."
-      },
-      {
-        "title": "Badenoch: Budget 'does not come close to meeting the moment'",
-        "url": "https://www.bbc.co.uk/news/videos/cw0730z029lyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T14:06:50Z",
-        "summary": "The Tory leader argued the Budget was not \"bold enough\" and the government had \"overspent, overborrowed and overtaxed\"."
-      },
-      {
-        "title": "Burnham insists 'no confusion at all' over his Brexit position",
-        "url": "https://www.bbc.co.uk/news/articles/cqlyejngjenxo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T13:38:44Z",
-        "summary": "The prime minister said it was his \"responsibility\" to improve the Brexit deal at a summit in Brussels next month."
-      },
-      {
-        "title": "Chancellor begins to deliver his first Budget",
-        "url": "https://www.bbc.co.uk/news/videos/cqn49vy2jlx0o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T13:13:17Z",
-        "summary": "The chancellor begins his speech by calling it a Budget for the \"working people of Britain, for British businesses big and small.\""
-      },
-      {
-        "title": "John Healey pays homage to predecessor Rachel Reeves",
-        "url": "https://www.bbc.co.uk/news/videos/c95ynvr04vgdo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T12:57:22Z",
-        "summary": "The chancellor gave respects at the onset of his Autumn Budget speech."
-      },
-      {
-        "title": "Chancellor holds red box outside No 11",
-        "url": "https://www.bbc.co.uk/news/videos/cjx23vypkl6vo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T11:42:48Z",
-        "summary": "Inside that box are the details of this year's Budget, which Chancellor John Healey will reveal when he delivers his speech."
-      },
-      {
-        "title": "What do you want from the Budget?",
-        "url": "https://www.bbc.co.uk/news/videos/c63elx3x70jno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T10:29:19Z",
-        "summary": "The BBC spoke to people in Cardiff and County Durham about their concerns ahead of the chancellor's Autumn Budget."
-      },
-      {
-        "title": "Tanzania celebrates first natural gas discovery in more than 10 years",
-        "url": "https://www.bbc.co.uk/news/articles/c5m2dry2xwwvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T10:18:40Z",
-        "summary": "The energy minister described it as a \"major milestone\" for the East African nation."
       }
     ],
     "saudi": [
@@ -3470,6 +3458,24 @@
       }
     ],
     "us": [
+      {
+        "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+        "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T23:14:01Z",
+        "summary": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others."
+      },
+      {
+        "title": "Watch: Melania Trump unveils White House Christmas decorations",
+        "url": "https://www.bbc.co.uk/news/videos/c3qj5w2d41qno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T16:39:28Z",
+        "summary": "This year's display features patriotic themes, tributes to Gold Star families and references to America's 250th anniversary."
+      },
+      {
+        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+        "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T10:17:10Z",
+        "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."
+      },
       {
         "title": "Flights delayed across US on one of busiest travel days of the year",
         "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
