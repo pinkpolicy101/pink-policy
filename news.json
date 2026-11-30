@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-11-29T18:52:20.841213Z",
+  "generated_at": "2026-11-30T01:19:30.999851Z",
   "articles": {
     "world": [
+      {
+        "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+        "url": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T00:11:14Z",
+        "summary": "The party argues smart glasses should only be sold to blind or partially sighted people."
+      },
+      {
+        "title": "Government to unveil 'once-in-a-generation' curriculum overhaul",
+        "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T00:09:35Z",
+        "summary": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\"."
+      },
+      {
+        "title": "DWP deploys extra staff with services still offline after cyber attack",
+        "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-29T22:13:56Z",
+        "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack."
+      },
       {
         "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
         "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
@@ -15,16 +33,10 @@
         "summary": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title"
       },
       {
-        "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-        "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-29T13:38:36Z",
-        "summary": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects."
-      },
-      {
         "title": "Why Spain's election is so important",
         "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-29T08:41:47Z",
-        "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power."
+        "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power."
       },
       {
         "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
@@ -61,12 +73,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-28T16:18:15Z",
         "summary": "Prime ministers have always chased audiences - but does the backlash over Max Balegde\u2019s video show Burnham\u2019s strategy has gone too far?"
-      },
-      {
-        "title": "Millions lose access to benefits and pensions services after 'cyber incident'",
-        "url": "https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-27T20:42:44Z",
-        "summary": "The Department for Work and Pensions says some of its services were taken offline as a precaution."
       },
       {
         "title": "Ex-council leader jailed for fraud and tax evasion",
@@ -175,12 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-26T15:23:17Z",
         "summary": "Text of the treaties was published this afternoon, alongside legislation designed to enact the bulk of the deal."
-      },
-      {
-        "title": "UK net migration at lowest level since 1997 as asylum claims also fall",
-        "url": "https://www.bbc.co.uk/news/articles/cq36gj12n0l3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T14:55:16Z",
-        "summary": "Net migration figures of 77,000 in the year to the end of June mark the lowest this century outside of the Covid pandemic."
       }
     ],
     "saudi": [
@@ -198,6 +198,12 @@
       }
     ],
     "us": [
+      {
+        "title": "Flights delayed across US on one of busiest travel days of the year",
+        "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T00:31:37Z",
+        "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays."
+      },
       {
         "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
         "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
@@ -268,6 +274,24 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+        "url": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T00:11:14Z",
+        "summary": "The party argues smart glasses should only be sold to blind or partially sighted people."
+      },
+      {
+        "title": "Government to unveil 'once-in-a-generation' curriculum overhaul",
+        "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T00:09:35Z",
+        "summary": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\"."
+      },
+      {
+        "title": "DWP deploys extra staff with services still offline after cyber attack",
+        "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-29T22:13:56Z",
+        "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack."
+      },
       {
         "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
         "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
@@ -3249,24 +3273,6 @@
         "url": "https://www.bbc.co.uk/news/videos/cqe9lmgdnz45o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-10-28T08:36:45Z",
         "summary": "CEO Greg Jackson spoke to BBC Breakfast after the chancellor announced cuts to gas bills for millions."
-      },
-      {
-        "title": "Kenyan family protest extradition hearing delay of ex-British soldier accused of murdering kin",
-        "url": "https://www.bbc.co.uk/news/articles/cmly073ql392o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T08:28:39Z",
-        "summary": "No official reason has been given for postponing next month\u2019s hearing to May 2027, family says."
-      },
-      {
-        "title": "What the changes to gas bills mean for you",
-        "url": "https://www.bbc.co.uk/news/videos/cqkgje0r2jl4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T07:59:14Z",
-        "summary": "The chancellor announced that standing charges are to be scrapped from household gas bills hours ahead of the Budget."
-      },
-      {
-        "title": "What is in the iconic red box?",
-        "url": "https://www.bbc.co.uk/news/videos/cmj6j0k5ernzo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-28T07:41:28Z",
-        "summary": "UK Chancellor John Healey will be carrying a red box as he delivers his Budget today - but what's in the box?"
       }
     ],
     "saudi": [
@@ -3452,6 +3458,12 @@
       }
     ],
     "us": [
+      {
+        "title": "Flights delayed across US on one of busiest travel days of the year",
+        "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-30T00:31:37Z",
+        "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays."
+      },
       {
         "title": "Two American Airlines planes clip wings before takeoff at Reagan airport in 'tense' moment",
         "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
