@@ -1,12 +1,144 @@
 {
-  "generated_at": "2026-12-02T10:51:59.096035Z",
+  "generated_at": "2026-12-03T13:20:35.843561Z",
   "articles": {
     "world": [
       {
+        "title": "'Christmas arrives' for Alstom with \u00a31.7bn rail deal",
+        "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T12:36:41Z",
+        "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby."
+      },
+      {
+        "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+        "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T11:04:20Z",
+        "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional."
+      },
+      {
+        "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+        "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T10:41:17Z",
+        "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades."
+      },
+      {
+        "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T09:48:56Z",
+        "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing."
+      },
+      {
+        "title": "Government backs 'next generation' nuclear plans",
+        "url": "https://www.bbc.co.uk/news/articles/c3pw4kp9vgrpo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T09:33:11Z",
+        "summary": "Under plans, Hartlepool will see Europe\u2019s first commercial advanced modular reactor development."
+      },
+      {
+        "title": "PM expected to meet Stormont ministers over budget",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T09:13:43Z",
+        "summary": "Sinn F\u00e9in sources say the engagements with Andy Burnham will \"focus on public sector pay\", while the DUP says it's an \"opportunity to seek a beneficial resolution\"."
+      },
+      {
+        "title": "Five things that could shape this year's Scottish Budget",
+        "url": "https://www.bbc.co.uk/news/articles/c6ly5z0xnz58o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T06:31:47Z",
+        "summary": "With warnings of a \"black hole\" in Scotland's finances, something has got to give if the government is going to make the numbers work."
+      },
+      {
+        "title": "Former RAF base could house 1,700 asylum seekers",
+        "url": "https://www.bbc.co.uk/news/articles/c9vg280el354o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T06:25:13Z",
+        "summary": "The government wants to increase capacity at MDP Wethersfield in Essex."
+      },
+      {
+        "title": "Mayor says naked image claims are 'utter nonsense'",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pd7108n2o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T05:59:33Z",
+        "summary": "Luke Campbell, the Reform UK mayor of Hull and East Yorkshire, has faced calls to step down."
+      },
+      {
+        "title": "Trump condemns decision to strip John Wayne's name from California airport",
+        "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T03:46:06Z",
+        "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport."
+      },
+      {
+        "title": "Afghans face deportation from US despite fears for their safety",
+        "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T03:32:31Z",
+        "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home."
+      },
+      {
+        "title": "Rubio warns Ukraine war risks spreading into other countries",
+        "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T23:41:16Z",
+        "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory."
+      },
+      {
+        "title": "Decision on Rosebank oil field likely to be pushed into next year",
+        "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T22:37:03Z",
+        "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs."
+      },
+      {
+        "title": "Government risks relationship with military unless it 'has the back' of NI veterans - ex-Army chief",
+        "url": "https://www.bbc.co.uk/news/articles/c9143vyyyye7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T22:16:41Z",
+        "summary": "Sir Nick Parker's comments came before legislation aimed at tackling the legacy of the Troubles in Northern Ireland passed its latest stage."
+      },
+      {
+        "title": "Smart glasses to be banned in Parliament over security concerns",
+        "url": "https://www.bbc.co.uk/news/articles/cjy5xg1075nko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T19:29:27Z",
+        "summary": "A parliamentary spokesperson said the \"top priority\" was the safety or those working or visiting Parliament."
+      },
+      {
+        "title": "Potential delays to space radar project worry UK minister",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y12enr2v6o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T19:04:04Z",
+        "summary": "The Ministry of Defence wants to put 27 radar dishes in Pembrokeshire to track objects in space."
+      },
+      {
+        "title": "Badenoch brands school plans 'evil' in angry clash with PM",
+        "url": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T17:21:15Z",
+        "summary": "The prime minister hit back at PMQs, accusing the Tories of turning schools into \"exam factories\"."
+      },
+      {
+        "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+        "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T17:17:36Z",
+        "summary": "Leticia Ocampos, wife of jailed former President Santiago Pe\u00f1a, denies being a co-perpetrator in the collapse which triggered a financial crisis."
+      },
+      {
+        "title": "Labour's education reforms are 'evil', Kemi Badenoch says",
+        "url": "https://www.bbc.co.uk/news/videos/cx1l0r2mq906o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T15:37:21Z",
+        "summary": "Kemi Badenoch has denounced Labour's plans for the school curriculum in England as \"evil\", in angry Commons exchanges with Andy Burnham. But the prime minister said the proposals had been widely welcomed, and would widen life opportunities for a greater number of school leavers."
+      },
+      {
         "title": "Conservative Party pauses selection process for MP candidates",
         "url": "https://www.bbc.co.uk/news/articles/ck8dvyyvneplo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-02T10:01:04Z",
+        "published_at": "2026-12-02T15:15:36Z",
         "summary": "New applicants could be at a disadvantage because they are less familiar with the process, some say."
+      },
+      {
+        "title": "Open second bank account in case of cyber shutdown, Britons told",
+        "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T14:48:03Z",
+        "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution."
+      },
+      {
+        "title": "Universal Credit back online six days after cyber attack hit DWP",
+        "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T13:10:16Z",
+        "summary": "Millions of people lost access to online services following the cyber attack."
+      },
+      {
+        "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T10:18:44Z",
+        "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC."
       },
       {
         "title": "Judges to be legally required to dispel rape myths under government plans",
@@ -15,28 +147,10 @@
         "summary": "Ministers are bringing forward a proposal after a barrister was accused of using rape myths during Russell Brand's trial."
       },
       {
-        "title": "Britons advised to open second bank account in case of cyber attack",
-        "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-02T09:16:10Z",
-        "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution."
-      },
-      {
         "title": "North Korea and China pledged closer ties in Kim's first state visit",
         "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-02T05:04:02Z",
         "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures."
-      },
-      {
-        "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-        "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-02T04:45:43Z",
-        "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company."
-      },
-      {
-        "title": "California officials vote to strip John Wayne's name from airport",
-        "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-02T02:40:16Z",
-        "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made."
       },
       {
         "title": "India wants a bigger parliament \u2013 but who wins, who loses?",
@@ -67,120 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-01T17:05:21Z",
         "summary": "Ambassador Neil Crompton and his staff were not hurt in the Tuesday morning attack, Prime Minister Andy Burnham said."
-      },
-      {
-        "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-        "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-01T16:46:54Z",
-        "summary": "The Treasury has warned government departments against offering more than they can afford next year."
-      },
-      {
-        "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
-        "url": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-01T16:25:14Z",
-        "summary": "More than 100 UK-sanctioned oil tankers linked to Russia have passed through the Channel since Andy Burnham became prime minister in July."
-      },
-      {
-        "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
-        "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-01T15:36:57Z",
-        "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox."
-      },
-      {
-        "title": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
-        "url": "https://www.bbc.co.uk/news/articles/cmd617633dp5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-01T11:49:06Z",
-        "summary": "Channel 4 has defended the film, which follows the ex-BBC newsreader after his conviction, in the wake of criticism from victims' charities."
-      },
-      {
-        "title": "Emergency alerts to mobiles should be sent in English first, PM indicates",
-        "url": "https://www.bbc.co.uk/news/articles/c6jeqkq7jxx7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-01T10:52:51Z",
-        "summary": "Andy Burnham will \"look again\" at which language should be prioritised in Wales during a UK emergency."
-      },
-      {
-        "title": "Fears tourist tax could hit school trips",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrn3ykgdwo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-01T06:13:12Z",
-        "summary": "Twenty organisations say the levy will create an \"unintended financial barrier\" for them."
-      },
-      {
-        "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
-        "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-01T01:21:27Z",
-        "summary": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP."
-      },
-      {
-        "title": "Scotcast",
-        "url": "https://www.bbc.co.uk/iplayer/episode/m00353kp?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T23:30:07Z",
-        "summary": "Martin Geissler hears about opposition among Labour MPs towards the Rosebank oil field."
-      },
-      {
-        "title": "Welsh Labour to join Plaid Cymru call for more devolution in Senedd vote",
-        "url": "https://www.bbc.co.uk/news/articles/cm9q81y0l7deo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T23:02:23Z",
-        "summary": "The parties will call on Westminster to hand Wales powers on justice, rail and the Crown Estate."
-      },
-      {
-        "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
-        "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T20:30:14Z",
-        "summary": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen."
-      },
-      {
-        "title": "What Spain's election means for Europe",
-        "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T19:23:04Z",
-        "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right."
-      },
-      {
-        "title": "Nick Eardley: Burnham wants to lead on AI security - but agreement won't be easy",
-        "url": "https://www.bbc.co.uk/news/articles/c8n501602qwzo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T18:15:59Z",
-        "summary": "Andy Burnham told MPs that AI could tip into a technology that creates significant harm."
-      },
-      {
-        "title": "New curriculum will prepare 'children for the future', minister tells MPs",
-        "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T18:08:55Z",
-        "summary": "The education secretary says the curriculum overhaul is the \"biggest transformation in a generation\"."
-      },
-      {
-        "title": "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
-        "url": "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T17:50:11Z",
-        "summary": "There has been speculation in the media that viewers may need a TV licence to watch streaming services like Netflix."
-      },
-      {
-        "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T15:11:54Z",
-        "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January."
-      },
-      {
-        "title": "Army's Ajax armoured vehicle programme costs to rise to more than \u00a38bn",
-        "url": "https://www.bbc.co.uk/news/articles/cmvg2wrjxd1qo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T14:45:56Z",
-        "summary": "The latest review of the Army's Ajax armoured vehicle programme found serious failures in quality and safety."
-      },
-      {
-        "title": "'A new beginning': S\u00e1nchez resigns as Socialist Party leader",
-        "url": "https://www.bbc.co.uk/news/videos/cqdj1rz8pr2mo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T12:09:14Z",
-        "summary": "Spain\u2019s acting prime minister, Pedro S\u00e1nchez, has announced that he is stepping down as secretary-general of the Spanish Socialist Workers' Party (PSOE)."
-      },
-      {
-        "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
-        "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T09:30:36Z",
-        "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack."
-      },
-      {
-        "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
-        "url": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T08:13:33Z",
-        "summary": "The party argues smart glasses should only be sold to blind or partially sighted people."
       }
     ],
     "saudi": [
@@ -205,16 +205,58 @@
     ],
     "us": [
       {
-        "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-02T10:18:44Z",
-        "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC."
+        "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+        "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T11:04:20Z",
+        "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional."
       },
       {
-        "title": "Warren Buffett: Not your average billionaire",
-        "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-02T05:40:18Z",
-        "summary": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet."
+        "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T09:48:56Z",
+        "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing."
+      },
+      {
+        "title": "Heavyweight great Louis given posthumous pardon by Trump",
+        "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T07:57:17Z",
+        "summary": "President Donald Trump issues a \"full and complete\" posthumous pardon to American heavyweight legend Joe Louis for tax issues."
+      },
+      {
+        "title": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+        "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T04:03:34Z",
+        "summary": "It's unclear whether the Supreme Court court will weigh in on the execution, which is due to take place on Saturday."
+      },
+      {
+        "title": "Afghans face deportation from US despite fears for their safety",
+        "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T03:32:31Z",
+        "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home."
+      },
+      {
+        "title": "US charges four British men in kidnapping-for-crypto case",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3n3jpxn7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T03:03:32Z",
+        "summary": "Three men have been arrested and prosecutors believe the fourth suspect has returned to Britain."
+      },
+      {
+        "title": "US Senate passes bill to compel release of more Epstein documents",
+        "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T21:31:29Z",
+        "summary": "It comes after the House passed the legislation on Tuesday, but it still needs approval from President Donald Trump."
+      },
+      {
+        "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+        "url": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T12:59:18Z",
+        "summary": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises."
+      },
+      {
+        "title": "China tested a new space-based weapon, Pentagon says",
+        "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T11:10:28Z",
+        "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests."
       },
       {
         "title": "Watch: How Buffett became billionaire through investing",
@@ -229,51 +271,141 @@
         "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth."
       },
       {
-        "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
-        "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-01T20:00:58Z",
-        "summary": "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours."
-      },
-      {
         "title": "Trump given \u2018magnificent\u2019 rug with his face on it",
         "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-01T19:43:01Z",
         "summary": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\"."
-      },
-      {
-        "title": "Democrats select Chuck Schumer as US Senate majority leader",
-        "url": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-01T17:29:24Z",
-        "summary": "Schumer fended off a challenge from Maryland Senator Chris Van-Hollen who argued Americans wanted a new wave of leadership in the party."
-      },
-      {
-        "title": "Schumer and Van Hollen pledge to 'work together'",
-        "url": "https://www.bbc.co.uk/news/videos/ck7v2md5n41lo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-01T17:23:07Z",
-        "summary": "US Senate Democrats chose Chuck Schumer as majority leader for the next Congress, defeating a challenge from Chris Van Hollen, who argued voters wanted new congressional leadership."
-      },
-      {
-        "title": "Watch: Melania Trump unveils White House Christmas decorations",
-        "url": "https://www.bbc.co.uk/news/videos/c3qj5w2d41qno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-30T16:39:28Z",
-        "summary": "This year's display features patriotic themes, tributes to Gold Star families and references to America's 250th anniversary."
-      },
-      {
-        "title": "The US pastor who wants to see women's right to vote overturned",
-        "url": "https://www.bbc.co.uk/news/articles/cwe89jyz4012o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T00:24:25Z",
-        "summary": "The movement to repeal women's right to vote has gained traction amongst some very conservative Christians."
-      },
-      {
-        "title": "Guitar wars - the transatlantic battle over the Stratocaster",
-        "url": "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T00:01:37Z",
-        "summary": "US company Fender is in dispute with a German firm that makes generic versions of its key model."
       }
     ]
   },
   "archive": {
     "world": [
+      {
+        "title": "'Christmas arrives' for Alstom with \u00a31.7bn rail deal",
+        "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T12:36:41Z",
+        "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby."
+      },
+      {
+        "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+        "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T11:04:20Z",
+        "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional."
+      },
+      {
+        "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+        "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T10:41:17Z",
+        "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades."
+      },
+      {
+        "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T09:48:56Z",
+        "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing."
+      },
+      {
+        "title": "Government backs 'next generation' nuclear plans",
+        "url": "https://www.bbc.co.uk/news/articles/c3pw4kp9vgrpo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T09:33:11Z",
+        "summary": "Under plans, Hartlepool will see Europe\u2019s first commercial advanced modular reactor development."
+      },
+      {
+        "title": "PM expected to meet Stormont ministers over budget",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T09:13:43Z",
+        "summary": "Sinn F\u00e9in sources say the engagements with Andy Burnham will \"focus on public sector pay\", while the DUP says it's an \"opportunity to seek a beneficial resolution\"."
+      },
+      {
+        "title": "Five things that could shape this year's Scottish Budget",
+        "url": "https://www.bbc.co.uk/news/articles/c6ly5z0xnz58o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T06:31:47Z",
+        "summary": "With warnings of a \"black hole\" in Scotland's finances, something has got to give if the government is going to make the numbers work."
+      },
+      {
+        "title": "Former RAF base could house 1,700 asylum seekers",
+        "url": "https://www.bbc.co.uk/news/articles/c9vg280el354o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T06:25:13Z",
+        "summary": "The government wants to increase capacity at MDP Wethersfield in Essex."
+      },
+      {
+        "title": "Mayor says naked image claims are 'utter nonsense'",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pd7108n2o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T05:59:33Z",
+        "summary": "Luke Campbell, the Reform UK mayor of Hull and East Yorkshire, has faced calls to step down."
+      },
+      {
+        "title": "Trump condemns decision to strip John Wayne's name from California airport",
+        "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T03:46:06Z",
+        "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport."
+      },
+      {
+        "title": "Afghans face deportation from US despite fears for their safety",
+        "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T03:32:31Z",
+        "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home."
+      },
+      {
+        "title": "Rubio warns Ukraine war risks spreading into other countries",
+        "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T23:41:16Z",
+        "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory."
+      },
+      {
+        "title": "Decision on Rosebank oil field likely to be pushed into next year",
+        "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T22:37:03Z",
+        "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs."
+      },
+      {
+        "title": "Government risks relationship with military unless it 'has the back' of NI veterans - ex-Army chief",
+        "url": "https://www.bbc.co.uk/news/articles/c9143vyyyye7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T22:16:41Z",
+        "summary": "Sir Nick Parker's comments came before legislation aimed at tackling the legacy of the Troubles in Northern Ireland passed its latest stage."
+      },
+      {
+        "title": "Smart glasses to be banned in Parliament over security concerns",
+        "url": "https://www.bbc.co.uk/news/articles/cjy5xg1075nko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T19:29:27Z",
+        "summary": "A parliamentary spokesperson said the \"top priority\" was the safety or those working or visiting Parliament."
+      },
+      {
+        "title": "Potential delays to space radar project worry UK minister",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y12enr2v6o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T19:04:04Z",
+        "summary": "The Ministry of Defence wants to put 27 radar dishes in Pembrokeshire to track objects in space."
+      },
+      {
+        "title": "Badenoch brands school plans 'evil' in angry clash with PM",
+        "url": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T17:21:15Z",
+        "summary": "The prime minister hit back at PMQs, accusing the Tories of turning schools into \"exam factories\"."
+      },
+      {
+        "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+        "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T17:17:36Z",
+        "summary": "Leticia Ocampos, wife of jailed former President Santiago Pe\u00f1a, denies being a co-perpetrator in the collapse which triggered a financial crisis."
+      },
+      {
+        "title": "Labour's education reforms are 'evil', Kemi Badenoch says",
+        "url": "https://www.bbc.co.uk/news/videos/cx1l0r2mq906o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T15:37:21Z",
+        "summary": "Kemi Badenoch has denounced Labour's plans for the school curriculum in England as \"evil\", in angry Commons exchanges with Andy Burnham. But the prime minister said the proposals had been widely welcomed, and would widen life opportunities for a greater number of school leavers."
+      },
+      {
+        "title": "Universal Credit back online six days after cyber attack hit DWP",
+        "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T13:10:16Z",
+        "summary": "Millions of people lost access to online services following the cyber attack."
+      },
+      {
+        "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T10:18:44Z",
+        "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC."
+      },
       {
         "title": "Conservative Party pauses selection process for MP candidates",
         "url": "https://www.bbc.co.uk/news/articles/ck8dvyyvneplo?at_medium=RSS&at_campaign=rss",
@@ -3147,132 +3279,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cqm24pdylmm2o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-10-30T15:57:43Z",
         "summary": "The new government office in Manchester has launched 50 job adverts for roles including a \"rewiring the state deputy director\"."
-      },
-      {
-        "title": "Spain transport minister says he won't resign over high-speed rail disaster",
-        "url": "https://www.bbc.co.uk/news/articles/c6zxj2e5qlxxo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-30T15:03:39Z",
-        "summary": "\u00d3scar Puente has been facing calls to resign after two high-speed trains collided earlier in the week, killing at least 69 people."
-      },
-      {
-        "title": "Pope Leo XIV becomes first pontiff to vote in a US election",
-        "url": "https://www.bbc.co.uk/news/articles/ckwyq2509p7xo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-30T14:48:22Z",
-        "summary": "The Chicago-born pontiff, who has a tense relationship with Trump, mailed in a ballot for the midterm elections that will decide control of the US Congress."
-      },
-      {
-        "title": "Alaska Senate candidate denies knowing about alleged plot to put two Dan Sullivans on ballot",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyq2gg1yzzo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-30T13:46:16Z",
-        "summary": "Dan S Sullivan, the incumbent Republican senator running for re-election, and allies have accused the Democrats of trying to confuse voters by recruiting Dan J Sullivan to also stand in the race."
-      },
-      {
-        "title": "Mayor defects from Greens after Zionism motion",
-        "url": "https://www.bbc.co.uk/news/articles/ck20r295pw2vo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-30T13:46:11Z",
-        "summary": "Drew Creek joins the Labour party after the policy motion was passed earlier this month."
-      },
-      {
-        "title": "Winter fuel cuts turned the Welsh against Labour, former leader Neil Kinnock says",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5j4jp5d5lo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-30T13:24:44Z",
-        "summary": "The former Labour leader says welfare policies turned disillusionment with Labour into \"active dislike\"."
-      },
-      {
-        "title": "Mayors will be free to use share of tax to give residents grants",
-        "url": "https://www.bbc.co.uk/news/articles/cm8xzw8zgdedo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-30T11:57:51Z",
-        "summary": "The Tory Tees Valley Mayor Ben Houchen says he's working on what he's calling a \"tax rebate scheme\"."
-      },
-      {
-        "title": "Foreign defence contractors will need to invest in UK under new rules",
-        "url": "https://www.bbc.co.uk/news/articles/cw62yrzxjnk4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-30T08:27:19Z",
-        "summary": "Foreign firms awarded large defence contracts will need to invest an equal value back into the UK, Wes Streeting announces."
-      },
-      {
-        "title": "Syrians struggle with soaring prices as crisis challenges post-Assad recovery",
-        "url": "https://www.bbc.co.uk/news/articles/cmn4egvez1yzo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-30T06:02:23Z",
-        "summary": "End of subsidies and rising prices drive discontent, testing support for Ahmed al-Sharaa's government."
-      },
-      {
-        "title": "Mushroom murderer fails to overturn convictions in Australian court challenge",
-        "url": "https://www.bbc.co.uk/news/articles/ck8dz8j5n993o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-30T01:35:40Z",
-        "summary": "Erin Patterson argued her trial was unfair due to seven grounds but three appeal judges dismissed them all."
-      },
-      {
-        "title": "Many Cubans voted for Trump - now they're turning on Republican immigration policies",
-        "url": "https://www.bbc.co.uk/news/articles/c574p7z1xm8wo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-30T00:43:04Z",
-        "summary": "President Trump's fellow Republicans might feel the brunt of frustration among Cubans at the ballot box, writes the BBC's Will Grant."
-      },
-      {
-        "title": "Student-backed election winners demand sweeping resignations in Serbia",
-        "url": "https://www.bbc.co.uk/news/articles/cmx2dwzp0z0vo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-30T00:17:28Z",
-        "summary": "Days after ousting Aleksandar Vu\u010di\u0107's party from power, Student List MPs call for top figures to stand down."
-      },
-      {
-        "title": "Young athlete and former minister among victims of Spain train crash",
-        "url": "https://www.bbc.co.uk/news/articles/cr78plp1p9yvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-29T21:33:35Z",
-        "summary": "As some of the victims' names are released publicly, an outpouring of grief and anger is sweeping across Spain."
-      },
-      {
-        "title": "Venezuela opposition leader Mar\u00eda Machado calls for elections upon return",
-        "url": "https://www.bbc.co.uk/news/articles/ck054d5mnzreo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-29T21:05:03Z",
-        "summary": "Machado, who was in exile for nearly a year, said the transition in Venezuela's government would be \"irreversible, organised, pacific\"."
-      },
-      {
-        "title": "Israeli opposition accuses Netanyahu of trying to 'delegitimise' election",
-        "url": "https://www.bbc.co.uk/news/articles/ckdd8qdl9e0eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-29T20:21:54Z",
-        "summary": "The PM's Likud party has alleged foreign interference and said Arab-led parties \"stole\" the election after his coalition lost its majority."
-      },
-      {
-        "title": "What are the government's options for reducing welfare spending?",
-        "url": "https://www.bbc.co.uk/news/articles/cwy7l1lrkmk2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-29T17:59:57Z",
-        "summary": "BBC Verify examines how much the welfare system costs and the options the government could use to reduce it."
-      },
-      {
-        "title": "DUP blocks Michelle O'Neill's engagements over Drumcree",
-        "url": "https://www.bbc.co.uk/news/articles/cwly300mxym3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-29T16:55:48Z",
-        "summary": "The DUP leader Gavin Robinson also confirms that Emma Little-Pengelly will not participate in joint engagements with O'Neill."
-      },
-      {
-        "title": "Lib Dems and Reform UK in war of words over alleged shove",
-        "url": "https://www.bbc.co.uk/news/articles/cwg7x3kegymvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-29T16:53:35Z",
-        "summary": "The Lib Dems claim Farage \"attempted to shove\" their South Devon MP but a Reform source accuses the party of \"lying\"."
-      },
-      {
-        "title": "Burnham says he wants to cut welfare bill 'as soon as we possibly can'",
-        "url": "https://www.bbc.co.uk/news/articles/c6x2w4zy15nwo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-29T15:42:56Z",
-        "summary": "The prime minister did not outline a timetable, while opponents questioned the Budget's lack of detail on welfare reform."
-      },
-      {
-        "title": "Further delays for major council overhaul in nine of 14 proposed areas",
-        "url": "https://www.bbc.co.uk/news/articles/cwkg5ed1l3k9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-29T15:34:23Z",
-        "summary": "Proposals to merge smaller councils to form larger unitary authorities were put on hold last month."
-      },
-      {
-        "title": "Bereaved families will not face tax bill over pension delays under new rules",
-        "url": "https://www.bbc.co.uk/news/articles/cr5yn9zwnp3qo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-29T15:18:04Z",
-        "summary": "Campaigners had warned some families could face an unfair financial penalty because of delays which were not their fault."
-      },
-      {
-        "title": "Fl\u00e1vio Bolsonaro calls himself 'leader of Brazil' after election loss",
-        "url": "https://www.bbc.co.uk/news/articles/c3x2w4109pj8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-29T14:58:28Z",
-        "summary": "The defeated presidential candidate says he will lead the opposition from the US."
       }
     ],
     "saudi": [
@@ -3464,6 +3470,60 @@
       }
     ],
     "us": [
+      {
+        "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+        "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T11:04:20Z",
+        "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional."
+      },
+      {
+        "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T09:48:56Z",
+        "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing."
+      },
+      {
+        "title": "Heavyweight great Louis given posthumous pardon by Trump",
+        "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T07:57:17Z",
+        "summary": "President Donald Trump issues a \"full and complete\" posthumous pardon to American heavyweight legend Joe Louis for tax issues."
+      },
+      {
+        "title": "Fort Hood attacker to appeal firing squad execution to US Supreme Court",
+        "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T04:03:34Z",
+        "summary": "It's unclear whether the Supreme Court court will weigh in on the execution, which is due to take place on Saturday."
+      },
+      {
+        "title": "Afghans face deportation from US despite fears for their safety",
+        "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T03:32:31Z",
+        "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home."
+      },
+      {
+        "title": "US charges four British men in kidnapping-for-crypto case",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3n3jpxn7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T03:03:32Z",
+        "summary": "Three men have been arrested and prosecutors believe the fourth suspect has returned to Britain."
+      },
+      {
+        "title": "US Senate passes bill to compel release of more Epstein documents",
+        "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T21:31:29Z",
+        "summary": "It comes after the House passed the legislation on Tuesday, but it still needs approval from President Donald Trump."
+      },
+      {
+        "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+        "url": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T12:59:18Z",
+        "summary": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises."
+      },
+      {
+        "title": "China tested a new space-based weapon, Pentagon says",
+        "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-02T11:10:28Z",
+        "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests."
+      },
       {
         "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
         "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
