@@ -1,18 +1,84 @@
 {
-  "generated_at": "2026-12-04T08:23:17.288288Z",
+  "generated_at": "2026-12-04T17:25:49.615458Z",
   "articles": {
     "world": [
       {
-        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T07:16:32Z",
-        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+        "title": "Equalities head warns conversion practices bill risks criminalising parents",
+        "url": "https://www.bbc.co.uk/news/articles/cry49qevk0xqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T17:22:10Z",
+        "summary": "Equality and Human Rights Commission boss Mary-Ann Stephenson says she supports the intention to ban abusive conversion practices."
       },
       {
-        "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+        "title": "GB News loses legal challenge over \u00a3100,000 Ofcom fine",
+        "url": "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T16:48:06Z",
+        "summary": "A judge rejects its effort to argue it did not breach the broadcasting code with a show featuring just Rishi Sunak."
+      },
+      {
+        "title": "Man, 28, denies killing politician Ann Widdecombe",
+        "url": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T16:43:44Z",
+        "summary": "Joshua Kerry denies killing the former Conservative minister and preparing terrorist acts against politicians."
+      },
+      {
+        "title": "What is the EU-UK youth experience scheme and when will it start?",
+        "url": "https://www.bbc.co.uk/news/articles/c6jeqv9nv5eqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T16:43:41Z",
+        "summary": "The agreement will allow young people between 18 and 31 year-olds to travel, work or study in the EU for up to three years."
+      },
+      {
+        "title": "Row as sacked officer becomes deputy council leader",
+        "url": "https://www.bbc.co.uk/news/articles/c6evrnmpmdm0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T16:33:37Z",
+        "summary": "Leader Kevin Crook says he believes in second chances after his choice of deputy was criticised."
+      },
+      {
+        "title": "Number of places for each country under UK-EU youth travel scheme revealed",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgdn8j4p2yo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T16:23:03Z",
+        "summary": "The scheme will allow 100,000 young Britons to work, study or travel in the EU for up to three years, and vice versa."
+      },
+      {
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T16:09:39Z",
+        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+      },
+      {
+        "title": "Edinburgh's tourist tax raises \u00a314.3m in first three months",
+        "url": "https://www.bbc.co.uk/news/articles/cm702ldkn8ngo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T14:33:37Z",
+        "summary": "The UK's first city-wide visitor levy charges people who stay overnight an additional 5% on top of their original booking cost."
+      },
+      {
+        "title": "Council leader quits after 'hostile' behaviour row",
+        "url": "https://www.bbc.co.uk/news/articles/cmkg5l0ng3jeo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T13:50:40Z",
+        "summary": "Councillor Patrick Harley steps down following a damning report."
+      },
+      {
+        "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T13:17:20Z",
+        "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders."
+      },
+      {
+        "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+        "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T12:17:21Z",
+        "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year."
+      },
+      {
+        "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
         "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T07:12:22Z",
-        "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer."
+        "published_at": "2026-12-04T12:00:42Z",
+        "summary": "There has been a backlash against extending the TV licence to cover streaming services."
+      },
+      {
+        "title": "Gilruth denies Scottish Budget 'creative accounting' claims",
+        "url": "https://www.bbc.co.uk/news/articles/crd91e5py37no?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T11:37:54Z",
+        "summary": "The IFS accuses Jenny Gilruth of attempting to \"have her cake and eat it\" over the Scottish government's spending plans."
       },
       {
         "title": "Who are the winners and losers from the Scottish Budget?",
@@ -57,12 +123,6 @@
         "summary": "Under plans, Hartlepool will see Europe\u2019s first commercial advanced modular reactor development."
       },
       {
-        "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-        "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T18:50:25Z",
-        "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once."
-      },
-      {
         "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
         "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-03T18:48:17Z",
@@ -79,12 +139,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-03T17:49:22Z",
         "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed"
-      },
-      {
-        "title": "'Landlord tax' to be introduced in Scotland, Gilruth announces in Budget",
-        "url": "https://www.bbc.co.uk/news/articles/c6qx5y8lgjn1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T17:44:42Z",
-        "summary": "Finance Secretary Jenny Gilruth has announced the government's tax and spending plans for 2027-28."
       },
       {
         "title": "Burnham says government 'not dragging our feet' over Rosebank decision",
@@ -111,22 +165,10 @@
         "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
       },
       {
-        "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-        "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T14:20:47Z",
-        "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods."
-      },
-      {
         "title": "Race to form new Israeli governing coalition hit by ultimatum",
         "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-03T13:51:18Z",
         "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join."
-      },
-      {
-        "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T12:44:57Z",
-        "summary": "Gen Juan Jos\u00e9 Z\u00fa\u00f1iga has been sentenced to 15 years in prison for what the court says was an uprising in June 2024."
       },
       {
         "title": "'Christmas arrives' for Alstom with \u00a31.7bn rail deal",
@@ -135,52 +177,10 @@
         "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby."
       },
       {
-        "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-        "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T10:41:17Z",
-        "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades."
-      },
-      {
         "title": "Former RAF base could house 1,700 asylum seekers",
         "url": "https://www.bbc.co.uk/news/articles/c9vg280el354o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-03T06:25:13Z",
         "summary": "The government wants to increase capacity at MDP Wethersfield in Essex."
-      },
-      {
-        "title": "Mayor says naked image claims are 'utter nonsense'",
-        "url": "https://www.bbc.co.uk/news/articles/cm62pd7108n2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T05:59:33Z",
-        "summary": "Luke Campbell, the Reform UK mayor of Hull and East Yorkshire, has faced calls to step down."
-      },
-      {
-        "title": "Trump condemns decision to strip John Wayne's name from California airport",
-        "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T03:46:06Z",
-        "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport."
-      },
-      {
-        "title": "Afghans face deportation from US despite fears for their safety",
-        "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T03:32:31Z",
-        "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home."
-      },
-      {
-        "title": "Rubio warns Ukraine war risks spreading into other countries",
-        "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-02T23:41:16Z",
-        "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory."
-      },
-      {
-        "title": "Government risks relationship with military unless it 'has the back' of NI veterans - ex-Army chief",
-        "url": "https://www.bbc.co.uk/news/articles/c9143vyyyye7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-02T22:16:41Z",
-        "summary": "Sir Nick Parker's comments came before legislation aimed at tackling the legacy of the Troubles in Northern Ireland passed its latest stage."
-      },
-      {
-        "title": "Smart glasses to be banned in Parliament over security concerns",
-        "url": "https://www.bbc.co.uk/news/articles/cjy5xg1075nko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-02T19:29:27Z",
-        "summary": "A parliamentary spokesperson said the \"top priority\" was the safety or those working or visiting Parliament."
       }
     ],
     "saudi": [
@@ -211,16 +211,22 @@
     ],
     "us": [
       {
-        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T07:16:32Z",
-        "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T16:09:39Z",
+        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
       },
       {
-        "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T07:12:22Z",
-        "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer."
+        "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T14:59:42Z",
+        "summary": "Economists had expected the economy to add 90,000 in the month."
+      },
+      {
+        "title": "Second US judge blocks Trump's plan to build giant arch",
+        "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T14:05:34Z",
+        "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge."
       },
       {
         "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
@@ -304,6 +310,72 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Equalities head warns conversion practices bill risks criminalising parents",
+        "url": "https://www.bbc.co.uk/news/articles/cry49qevk0xqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T17:22:10Z",
+        "summary": "Equality and Human Rights Commission boss Mary-Ann Stephenson says she supports the intention to ban abusive conversion practices."
+      },
+      {
+        "title": "GB News loses legal challenge over \u00a3100,000 Ofcom fine",
+        "url": "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T16:48:06Z",
+        "summary": "A judge rejects its effort to argue it did not breach the broadcasting code with a show featuring just Rishi Sunak."
+      },
+      {
+        "title": "Man, 28, denies killing politician Ann Widdecombe",
+        "url": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T16:43:44Z",
+        "summary": "Joshua Kerry denies killing the former Conservative minister and preparing terrorist acts against politicians."
+      },
+      {
+        "title": "Row as sacked officer becomes deputy council leader",
+        "url": "https://www.bbc.co.uk/news/articles/c6evrnmpmdm0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T16:33:37Z",
+        "summary": "Leader Kevin Crook says he believes in second chances after his choice of deputy was criticised."
+      },
+      {
+        "title": "Number of places for each country under UK-EU youth travel scheme revealed",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgdn8j4p2yo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T16:23:03Z",
+        "summary": "The scheme will allow 100,000 young Britons to work, study or travel in the EU for up to three years, and vice versa."
+      },
+      {
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T16:09:39Z",
+        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+      },
+      {
+        "title": "Edinburgh's tourist tax raises \u00a314.3m in first three months",
+        "url": "https://www.bbc.co.uk/news/articles/cm702ldkn8ngo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T14:33:37Z",
+        "summary": "The UK's first city-wide visitor levy charges people who stay overnight an additional 5% on top of their original booking cost."
+      },
+      {
+        "title": "Council leader quits after 'hostile' behaviour row",
+        "url": "https://www.bbc.co.uk/news/articles/cmkg5l0ng3jeo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T13:50:40Z",
+        "summary": "Councillor Patrick Harley steps down following a damning report."
+      },
+      {
+        "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T13:17:20Z",
+        "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders."
+      },
+      {
+        "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+        "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T12:17:21Z",
+        "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year."
+      },
+      {
+        "title": "Gilruth denies Scottish Budget 'creative accounting' claims",
+        "url": "https://www.bbc.co.uk/news/articles/crd91e5py37no?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T11:37:54Z",
+        "summary": "The IFS accuses Jenny Gilruth of attempting to \"have her cake and eat it\" over the Scottish government's spending plans."
+      },
       {
         "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
         "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
@@ -3237,72 +3309,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm369yy7lw73o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-02T02:59:02Z",
         "summary": "Transportation Secretary Sean Duffy described the crash, which happened near President Trump's Mar-a-Lago resort, as a \"horrific tragedy\"."
-      },
-      {
-        "title": "King to address slavery in Antigua as PM says he is open to possible UK apology",
-        "url": "https://www.bbc.co.uk/news/articles/cq398y0zj9rpo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-02T02:46:55Z",
-        "summary": "King Charles III will deliver a speech to the Commonwealth Heads of Government Meeting on Tuesday as he concludes his nine-day Caribbean tour."
-      },
-      {
-        "title": "Democrat endorses Republican candidate in key Michigan Senate race as party spat escalates",
-        "url": "https://www.bbc.co.uk/news/articles/c95ynzv88n68o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-01T20:11:26Z",
-        "summary": "Haley Stevens, who lost out on the Democratic Senate nomination to Abdul El-Sayed, endorses his opponent days before the vote."
-      },
-      {
-        "title": "Lindsay Clancy is back in court - where will her case go next?",
-        "url": "https://www.bbc.co.uk/news/articles/ck3r5z3pw928o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-01T17:29:08Z",
-        "summary": "The Massachusetts mother, accused of murdering her three children, is expected back in court as she awaits a decision on whether her case will be retried."
-      },
-      {
-        "title": "\u2018My vote still matters\u2019 - Americans weigh in on the power of their ballot",
-        "url": "https://www.bbc.co.uk/news/videos/cw62yd964e55o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-01T16:08:19Z",
-        "summary": "The BBC asked voters from across the United States what voting means to them and whether they think it matters in the midterm elections."
-      },
-      {
-        "title": "Green Party at 'crossroads', says former co-leader",
-        "url": "https://www.bbc.co.uk/news/articles/c6x2wkp7e0q9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-01T15:52:51Z",
-        "summary": "Adrian Ramsay suggested the party needs to focus on its \"core values\", including environmental issues."
-      },
-      {
-        "title": "MP facing voice loss after surgery shows recovery signs",
-        "url": "https://www.bbc.co.uk/news/articles/c98rz238lkxvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-01T13:18:06Z",
-        "summary": "Anne Sabine says her voice is showing signs of recovery after facing permanent damage from surgery."
-      },
-      {
-        "title": "Democrats are used to heartbreak in Texas - could Talarico turn the tide?",
-        "url": "https://www.bbc.co.uk/news/articles/cmy0r2y6zeddo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-01T06:03:57Z",
-        "summary": "The state's $500m Senate race may be the most closely watched in the US midterms, and is about far more than control of Congress."
-      },
-      {
-        "title": "Reeves says UK's future should be inside the EU",
-        "url": "https://www.bbc.co.uk/news/articles/c62l4yz0eexpo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-01T02:57:34Z",
-        "summary": "In her first major intervention since leaving the Treasury, Rachel Reeves says Brexit has made the UK \"poorer, weaker and less secure\"."
-      },
-      {
-        "title": "How the downfall of Serbia's Vu\u010di\u010b mirrored that of Hungary's Orb\u00e1n",
-        "url": "https://www.bbc.co.uk/news/articles/c893z699q401o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-01T00:55:06Z",
-        "summary": "Defeat for Serbia's Aleksandar Vu\u010di\u010b in last weekend's vote was a carbon copy of Viktor Orb\u00e1n's fall in Hungary."
-      },
-      {
-        "title": "Judge dismisses Trump's lawsuit against Wall Street Journal over Epstein birthday book",
-        "url": "https://www.bbc.co.uk/news/articles/cwr5yj2lj9myo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-01T00:41:24Z",
-        "summary": "Trump had sued the media outlet after it published a letter to Epstein purportedly written and signed by the president as part of a birthday book."
-      },
-      {
-        "title": "Judge orders Trump administration to stop threatening US election officials",
-        "url": "https://www.bbc.co.uk/news/articles/c8qln1539y37o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-01T00:27:33Z",
-        "summary": "The order comes after election officials received letters demanding they set aside the ballots of possible non-citizen voters."
       }
     ],
     "saudi": [
@@ -3500,6 +3506,24 @@
       }
     ],
     "us": [
+      {
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T16:09:39Z",
+        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+      },
+      {
+        "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T14:59:42Z",
+        "summary": "Economists had expected the economy to add 90,000 in the month."
+      },
+      {
+        "title": "Second US judge blocks Trump's plan to build giant arch",
+        "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-04T14:05:34Z",
+        "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge."
+      },
       {
         "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
         "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
