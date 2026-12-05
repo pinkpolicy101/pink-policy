@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-05T16:36:28.845732Z",
+  "generated_at": "2026-12-05T22:50:43.571948Z",
   "articles": {
     "world": [
+      {
+        "title": "Greece tax site temporarily taken offline over cyber-attack",
+        "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T20:16:36Z",
+        "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems."
+      },
       {
         "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
         "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-05T15:55:50Z",
         "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
-      },
-      {
-        "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-        "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-05T15:11:37Z",
-        "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday."
       },
       {
         "title": "After the Burnham bounce, is this week the government's first wobble?",
@@ -31,18 +31,6 @@
         "url": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-05T05:10:55Z",
         "summary": "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do."
-      },
-      {
-        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-05T02:34:15Z",
-        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
-      },
-      {
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-05T02:08:26Z",
-        "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
       },
       {
         "title": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
@@ -181,6 +169,18 @@
         "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-03T17:49:22Z",
         "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed"
+      },
+      {
+        "title": "Burnham says government 'not dragging our feet' over Rosebank decision",
+        "url": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T17:21:29Z",
+        "summary": "There are splits in the Labour ranks over whether to give the green light to the project."
+      },
+      {
+        "title": "Watch: Key moments from Jensen Huang\u2019s first public US Senate hearing",
+        "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T17:17:29Z",
+        "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy."
       }
     ],
     "saudi": [
@@ -211,16 +211,22 @@
     ],
     "us": [
       {
-        "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-        "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-05T15:11:37Z",
-        "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday."
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T21:48:29Z",
+        "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
       },
       {
         "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
         "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-05T12:28:39Z",
+        "published_at": "2026-12-05T19:04:15Z",
         "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+      },
+      {
+        "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+        "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T15:11:37Z",
+        "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday."
       },
       {
         "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
@@ -298,6 +304,12 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Greece tax site temporarily taken offline over cyber-attack",
+        "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T20:16:36Z",
+        "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems."
+      },
       {
         "title": "After the Burnham bounce, is this week the government's first wobble?",
         "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
@@ -3291,12 +3303,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm87zn1vy28zo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-02T18:17:31Z",
         "summary": "Lockhart had called for the DUP to remove First Minister Michelle O'Neill from office."
-      },
-      {
-        "title": "Reform council leader quits after staff comments leaked",
-        "url": "https://www.bbc.co.uk/news/articles/c6n4en89nd2xo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-02T16:55:42Z",
-        "summary": "Dan Harrison was recorded as saying 76 council solicitors he branded \"incompetent\" would be made redundant."
       }
     ],
     "saudi": [
@@ -3494,6 +3500,12 @@
       }
     ],
     "us": [
+      {
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T21:48:29Z",
+        "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+      },
       {
         "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
         "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
