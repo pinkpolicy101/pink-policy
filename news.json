@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-05T00:11:45.361213Z",
+  "generated_at": "2026-12-05T07:42:34.754026Z",
   "articles": {
     "world": [
+      {
+        "title": "Mayor Luke Campbell quits Reform UK",
+        "url": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T05:10:55Z",
+        "summary": "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do."
+      },
+      {
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T02:34:15Z",
+        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+      },
+      {
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T02:08:26Z",
+        "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+      },
+      {
+        "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+        "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T02:00:24Z",
+        "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution."
+      },
       {
         "title": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
         "url": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&at_campaign=rss",
@@ -9,28 +33,10 @@
         "summary": "The party wants under-16s to be allowed to work until 21:00 and a two-hour limit on Sunday shifts to be axed."
       },
       {
-        "title": "Mayor Luke Campbell quits Reform UK",
-        "url": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T23:19:32Z",
-        "summary": "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do."
-      },
-      {
         "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
         "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-04T21:32:30Z",
         "summary": "There has been a backlash against extending the TV licence to cover streaming services."
-      },
-      {
-        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T21:13:36Z",
-        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
-      },
-      {
-        "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-        "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T21:00:52Z",
-        "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday."
       },
       {
         "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
@@ -135,28 +141,10 @@
         "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country."
       },
       {
-        "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-        "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T05:10:30Z",
-        "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices."
-      },
-      {
-        "title": "Carney abandons 2030 climate target as his major projects bill advances",
-        "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T01:41:18Z",
-        "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote."
-      },
-      {
         "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
         "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-03T22:57:51Z",
         "summary": "Earlier, before the discussions, the PM said he wants to \"make sure everything possible\" is being done to resolve the issue."
-      },
-      {
-        "title": "What we learned from Jensen Huang's tense Senate hearing",
-        "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T22:57:43Z",
-        "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company."
       },
       {
         "title": "Licence fee decision will be made with cost of living in mind, PM says",
@@ -181,6 +169,18 @@
         "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-03T17:49:22Z",
         "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed"
+      },
+      {
+        "title": "Burnham says government 'not dragging our feet' over Rosebank decision",
+        "url": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T17:21:29Z",
+        "summary": "There are splits in the Labour ranks over whether to give the green light to the project."
+      },
+      {
+        "title": "Watch: Key moments from Jensen Huang\u2019s first public US Senate hearing",
+        "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-03T17:17:29Z",
+        "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy."
       }
     ],
     "saudi": [
@@ -211,10 +211,40 @@
     ],
     "us": [
       {
+        "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+        "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T05:25:10Z",
+        "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
+      },
+      {
         "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
         "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T23:55:42Z",
-        "summary": "Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane\"."
+        "published_at": "2026-12-05T03:57:42Z",
+        "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+      },
+      {
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T02:34:15Z",
+        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+      },
+      {
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T02:08:26Z",
+        "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings."
+      },
+      {
+        "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+        "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T02:00:24Z",
+        "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution."
+      },
+      {
+        "title": "Second US judge blocks Trump's plan to build giant arch",
+        "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T01:32:05Z",
+        "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge."
       },
       {
         "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
@@ -223,40 +253,16 @@
         "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets."
       },
       {
-        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T21:13:36Z",
-        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
-      },
-      {
-        "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-        "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T21:00:52Z",
-        "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday."
-      },
-      {
         "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
         "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-04T14:59:42Z",
         "summary": "Economists had expected the economy to add 90,000 in the month."
       },
       {
-        "title": "Second US judge blocks Trump's plan to build giant arch",
-        "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T14:05:34Z",
-        "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge."
-      },
-      {
         "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
         "url": "https://www.bbc.co.uk/news/articles/c69vwx1rdx18o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-04T00:51:56Z",
         "summary": "\"I\u2019ve never heard anyone angrily demand of Travis: 'Show us your tux from the wedding!' 'Let\u2019s see! Let\u2019s see it!'\" the pop megastar said."
-      },
-      {
-        "title": "What we learned from Jensen Huang's tense Senate hearing",
-        "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T22:57:43Z",
-        "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company."
       },
       {
         "title": "Why hundreds are waiting to watch Nvidia boss Jensen Huang's Senate hearing",
@@ -269,42 +275,6 @@
         "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-03T17:17:29Z",
         "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy."
-      },
-      {
-        "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-        "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T11:04:20Z",
-        "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional."
-      },
-      {
-        "title": "Heavyweight great Louis given posthumous pardon by Trump",
-        "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T07:57:17Z",
-        "summary": "President Donald Trump issues a \"full and complete\" posthumous pardon to American heavyweight legend Joe Louis for tax issues."
-      },
-      {
-        "title": "Fort Hood attacker set for execution on Saturday as Supreme Court asked to intervene",
-        "url": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T04:03:34Z",
-        "summary": "It is unclear whether the Supreme Court will opt to weigh in on the execution."
-      },
-      {
-        "title": "Afghans face deportation from US despite fears for their safety",
-        "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T03:32:31Z",
-        "summary": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home."
-      },
-      {
-        "title": "Watch: 'The People's Tree' lights up for the season at the US Capitol",
-        "url": "https://www.bbc.co.uk/news/videos/c5j9mykklm23o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-02T23:31:13Z",
-        "summary": "This year's 76-foot (23.2 meters) tree comes from Idaho's Nez Perce-Clearwater National Forests."
-      },
-      {
-        "title": "US Senate passes bill to compel release of more Epstein documents",
-        "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-02T21:31:29Z",
-        "summary": "It comes after the House passed the legislation on Tuesday, but it still needs approval from President Donald Trump."
       },
       {
         "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
@@ -3518,6 +3488,12 @@
       }
     ],
     "us": [
+      {
+        "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+        "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-05T05:25:10Z",
+        "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
+      },
       {
         "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
         "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
