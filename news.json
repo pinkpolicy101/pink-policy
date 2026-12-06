@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-06T03:55:21.050384Z",
+  "generated_at": "2026-12-06T13:27:29.527276Z",
   "articles": {
     "world": [
+      {
+        "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+        "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T13:17:16Z",
+        "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster."
+      },
+      {
+        "title": "Business secretary warns against laws to slow AI development",
+        "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T11:56:35Z",
+        "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
+      },
+      {
+        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T01:04:36Z",
+        "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking"
+      },
       {
         "title": "Greece tax site temporarily taken offline over cyber-attack",
         "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
@@ -43,12 +61,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-04T21:32:30Z",
         "summary": "There has been a backlash against extending the TV licence to cover streaming services."
-      },
-      {
-        "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-        "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T20:03:12Z",
-        "summary": "The president\u2019s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy."
       },
       {
         "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
@@ -169,18 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-03T17:49:22Z",
         "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed"
-      },
-      {
-        "title": "Burnham says government 'not dragging our feet' over Rosebank decision",
-        "url": "https://www.bbc.co.uk/news/articles/c9vg2dpj32v5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T17:21:29Z",
-        "summary": "There are splits in the Labour ranks over whether to give the green light to the project."
-      },
-      {
-        "title": "Government body critical of mayor's tram timeline",
-        "url": "https://www.bbc.co.uk/news/articles/c6m2l1jj7jm3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T17:12:53Z",
-        "summary": "A Treasury body criticises the focus on trams and also promises of \"spades in the ground\" by 2028."
       }
     ],
     "saudi": [
@@ -210,6 +210,12 @@
       }
     ],
     "us": [
+      {
+        "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+        "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T02:39:16Z",
+        "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas."
+      },
       {
         "title": "US military executes Fort Hood attacker by firing squad",
         "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
@@ -304,6 +310,24 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+        "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T13:17:16Z",
+        "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster."
+      },
+      {
+        "title": "Business secretary warns against laws to slow AI development",
+        "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T11:56:35Z",
+        "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
+      },
+      {
+        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T01:04:36Z",
+        "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking"
+      },
       {
         "title": "Greece tax site temporarily taken offline over cyber-attack",
         "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
@@ -3285,24 +3309,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cjy56dndlyz0o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-02T21:10:04Z",
         "summary": "Officials say at least nine 3,000kg aerial bombs hit a southern Ukrainian village in what the president called an \"utterly horrific\" attack."
-      },
-      {
-        "title": "Man guilty of stealing cash from farm owned by South African president",
-        "url": "https://www.bbc.co.uk/news/articles/c9vgrvpk4l6eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-02T20:08:51Z",
-        "summary": "The case, part of the \"Farmgate\" scandal, has left President Cyril Ramaphosa mired in an impeachment saga."
-      },
-      {
-        "title": "What are the planned changes to immigration rules?",
-        "url": "https://www.bbc.co.uk/news/articles/c6ly052pdx4no?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-02T18:49:43Z",
-        "summary": "The home secretary sets out plans to change requirements for permanent settlement in the UK."
-      },
-      {
-        "title": "MP Carla Lockhart quits DUP in Drumcree row",
-        "url": "https://www.bbc.co.uk/news/articles/cm87zn1vy28zo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-02T18:17:31Z",
-        "summary": "Lockhart had called for the DUP to remove First Minister Michelle O'Neill from office."
       }
     ],
     "saudi": [
@@ -3500,6 +3506,12 @@
       }
     ],
     "us": [
+      {
+        "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+        "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T02:39:16Z",
+        "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas."
+      },
       {
         "title": "US military executes Fort Hood attacker by firing squad",
         "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
