@@ -1,18 +1,42 @@
 {
-  "generated_at": "2026-12-06T13:27:29.527276Z",
+  "generated_at": "2026-12-06T21:29:33.036900Z",
   "articles": {
     "world": [
       {
+        "title": "Gambian president wins third term in tight election",
+        "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T18:53:33Z",
+        "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show."
+      },
+      {
+        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+        "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T18:02:44Z",
+        "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+      },
+      {
+        "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+        "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T17:18:09Z",
+        "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event."
+      },
+      {
         "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
         "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-06T13:17:16Z",
+        "published_at": "2026-12-06T15:00:43Z",
         "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster."
       },
       {
         "title": "Business secretary warns against laws to slow AI development",
         "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-06T11:56:35Z",
+        "published_at": "2026-12-06T14:43:37Z",
         "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
+      },
+      {
+        "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+        "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T12:58:27Z",
+        "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches."
       },
       {
         "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
@@ -157,30 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-03T22:57:51Z",
         "summary": "Earlier, before the discussions, the PM said he wants to \"make sure everything possible\" is being done to resolve the issue."
-      },
-      {
-        "title": "Licence fee decision will be made with cost of living in mind, PM says",
-        "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T21:29:18Z",
-        "summary": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC."
-      },
-      {
-        "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-        "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T18:48:17Z",
-        "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron."
-      },
-      {
-        "title": "Director general of No 10 North to leave role",
-        "url": "https://www.bbc.co.uk/news/articles/ckd71z8xzewpo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T18:33:51Z",
-        "summary": "Sam Lister, who set up the new Manchester office in July, is moving to another civil service role, the BBC understands."
-      },
-      {
-        "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-        "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T17:49:22Z",
-        "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed"
       }
     ],
     "saudi": [
@@ -211,10 +211,22 @@
     ],
     "us": [
       {
+        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+        "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T18:02:44Z",
+        "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+      },
+      {
         "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
         "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-06T02:39:16Z",
         "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas."
+      },
+      {
+        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T01:04:36Z",
+        "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking"
       },
       {
         "title": "US military executes Fort Hood attacker by firing squad",
@@ -245,12 +257,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-05T05:25:10Z",
         "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
-      },
-      {
-        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-05T02:34:15Z",
-        "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
       },
       {
         "title": "The biggest revelations of Jensen Huang's week in Washington",
@@ -311,10 +317,34 @@
   "archive": {
     "world": [
       {
+        "title": "Gambian president wins third term in tight election",
+        "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T18:53:33Z",
+        "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show."
+      },
+      {
+        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+        "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T18:02:44Z",
+        "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+      },
+      {
+        "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+        "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T17:18:09Z",
+        "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event."
+      },
+      {
         "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
         "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-06T13:17:16Z",
         "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster."
+      },
+      {
+        "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+        "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T12:58:27Z",
+        "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches."
       },
       {
         "title": "Business secretary warns against laws to slow AI development",
@@ -3285,30 +3315,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c58jzn1ve0kjo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-03T00:26:04Z",
         "summary": "The move comes as the prime minister begins talks about the UK issuing a formal apology for the slave trade in the next year."
-      },
-      {
-        "title": "Legal challenge to Australia's social media ban to start in High Court",
-        "url": "https://www.bbc.co.uk/news/articles/ck79py02p1jlo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-02T23:37:31Z",
-        "summary": "A rights group will argue the world-leading policy robs under-16s of their right to free communication."
-      },
-      {
-        "title": "Trump targets midterm voters with final campaign speech at Reflecting Pool",
-        "url": "https://www.bbc.co.uk/news/videos/c6m2dg0d7e8ko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-02T23:02:09Z",
-        "summary": "In his last public speech before crucial midterm elections, the president gave a detailed recounting of the Washington landmark's troubled renovation."
-      },
-      {
-        "title": "Labour MPs pull their punches on immigration changes",
-        "url": "https://www.bbc.co.uk/news/articles/ck0e0jpww9wro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-02T21:57:04Z",
-        "summary": "Angela Rayner previously said plans were \"un-British\" and ministers shouldn't shift \"the goalposts\"."
-      },
-      {
-        "title": "Russian bombing kills 26 people at Ukraine aid centre, Kyiv says",
-        "url": "https://www.bbc.co.uk/news/articles/cjy56dndlyz0o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-02T21:10:04Z",
-        "summary": "Officials say at least nine 3,000kg aerial bombs hit a southern Ukrainian village in what the president called an \"utterly horrific\" attack."
       }
     ],
     "saudi": [
@@ -3507,10 +3513,22 @@
     ],
     "us": [
       {
+        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+        "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T18:02:44Z",
+        "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
+      },
+      {
         "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
         "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-06T02:39:16Z",
         "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas."
+      },
+      {
+        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T01:04:36Z",
+        "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking"
       },
       {
         "title": "US military executes Fort Hood attacker by firing squad",
