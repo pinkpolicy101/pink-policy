@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-06T21:29:33.036900Z",
+  "generated_at": "2026-12-07T02:53:19.642224Z",
   "articles": {
     "world": [
+      {
+        "title": "Eisenkot says he's ready to form Israeli government",
+        "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-07T01:32:32Z",
+        "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+      },
+      {
+        "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+        "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T22:51:59Z",
+        "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain."
+      },
       {
         "title": "Gambian president wins third term in tight election",
         "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
@@ -18,7 +30,7 @@
         "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
         "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-06T17:18:09Z",
-        "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event."
+        "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event."
       },
       {
         "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
@@ -37,6 +49,12 @@
         "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-06T12:58:27Z",
         "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches."
+      },
+      {
+        "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+        "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T12:09:25Z",
+        "summary": "Israeli Prime Minister Benjamin Netanyahu said the leader of Hamas's military wing, Nafez Sabih, was targeted in a joint operation by the IDF and Shin Bet."
       },
       {
         "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
@@ -163,24 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-04T12:17:21Z",
         "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year."
-      },
-      {
-        "title": "Gilruth denies Scottish Budget 'creative accounting' claims",
-        "url": "https://www.bbc.co.uk/news/articles/crd91e5py37no?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T11:37:54Z",
-        "summary": "The IFS accuses Jenny Gilruth of attempting to \"have her cake and eat it\" over the Scottish government's spending plans."
-      },
-      {
-        "title": "Who are the winners and losers from the Scottish Budget?",
-        "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T06:26:00Z",
-        "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country."
-      },
-      {
-        "title": "'Crunch time' over NI budget impasse, says first minister after Burnham meeting",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn4j8415eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T22:57:51Z",
-        "summary": "Earlier, before the discussions, the PM said he wants to \"make sure everything possible\" is being done to resolve the issue."
       }
     ],
     "saudi": [
@@ -210,6 +210,12 @@
       }
     ],
     "us": [
+      {
+        "title": "Watch: Destruction as tornadoes hit southern US states",
+        "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T21:27:27Z",
+        "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi."
+      },
       {
         "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
         "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
@@ -295,12 +301,6 @@
         "summary": "The BBC's Tom Bateman spoke to some of the people waiting to get in about why they were there."
       },
       {
-        "title": "Watch: Key moments from Jensen Huang\u2019s first public US Senate hearing",
-        "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-03T17:17:29Z",
-        "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy."
-      },
-      {
         "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
         "url": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-02T12:59:18Z",
@@ -316,6 +316,18 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Eisenkot says he's ready to form Israeli government",
+        "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-07T01:32:32Z",
+        "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+      },
+      {
+        "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+        "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T22:51:59Z",
+        "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain."
+      },
       {
         "title": "Gambian president wins third term in tight election",
         "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
@@ -345,6 +357,12 @@
         "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-06T12:58:27Z",
         "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches."
+      },
+      {
+        "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+        "url": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T12:09:25Z",
+        "summary": "Israeli Prime Minister Benjamin Netanyahu said the leader of Hamas's military wing, Nafez Sabih, was targeted in a joint operation by the IDF and Shin Bet."
       },
       {
         "title": "Business secretary warns against laws to slow AI development",
@@ -3297,24 +3315,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6lye8g4w7g1o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-03T04:28:37Z",
         "summary": "The home secretary laid out a revised proposal for changing when migrants can claim permanent residency."
-      },
-      {
-        "title": "Supreme Court rejects Trump's request to stop California counting disputed votes",
-        "url": "https://www.bbc.co.uk/news/articles/cm5ynekkn5qko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-03T03:32:36Z",
-        "summary": "The ruling, which comes on the eve of the midterm elections, essentially ends the Trump administration's bid to disqualify the ballots in the state."
-      },
-      {
-        "title": "UK and EU agree draft deal to scrap Brexit red tape over food exports",
-        "url": "https://www.bbc.co.uk/news/articles/cmp3grwre9xdo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-03T02:11:13Z",
-        "summary": "The food deal, ahead of a UK-EU summit later this month, is the most significant part of the so-called Brexit reset agreed so far."
-      },
-      {
-        "title": "PM plans debt re-set for Commonwealth nations as slavery apology talks begin",
-        "url": "https://www.bbc.co.uk/news/articles/c58jzn1ve0kjo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-03T00:26:04Z",
-        "summary": "The move comes as the prime minister begins talks about the UK issuing a formal apology for the slave trade in the next year."
       }
     ],
     "saudi": [
@@ -3512,6 +3512,12 @@
       }
     ],
     "us": [
+      {
+        "title": "Watch: Destruction as tornadoes hit southern US states",
+        "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-06T21:27:27Z",
+        "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi."
+      },
       {
         "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
         "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
