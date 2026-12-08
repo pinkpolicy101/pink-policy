@@ -1,7 +1,91 @@
 {
-  "generated_at": "2026-12-08T03:11:13.152326Z",
+  "generated_at": "2026-12-08T14:22:01.686845Z",
   "articles": {
     "world": [
+      {
+        "title": "'Sexualised features' of AI chatbots will be regulated, says Lisa Nandy",
+        "url": "https://www.bbc.co.uk/news/videos/c52e82gx8ww1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T14:13:05Z",
+        "summary": "The culture secretary is speaking to MPs in the Commons about a social media ban for under-16s."
+      },
+      {
+        "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+        "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T14:10:15Z",
+        "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire."
+      },
+      {
+        "title": "Far right takes power in German state for first time since World War Two",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T13:44:12Z",
+        "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt."
+      },
+      {
+        "title": "Mother of Henry Nowak's killer detained after early prison sentence release",
+        "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T13:31:17Z",
+        "summary": "Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her."
+      },
+      {
+        "title": "Tories pledge to scrap stamp duty on shares for most companies",
+        "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T12:40:14Z",
+        "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies."
+      },
+      {
+        "title": "Household levy being considered for BBC funding, minister confirms",
+        "url": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T12:39:40Z",
+        "summary": "The culture secretary says the only funding options ruled out were \"full-scale commercialisation\" or through general taxation."
+      },
+      {
+        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T12:18:11Z",
+        "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
+      },
+      {
+        "title": "Reform politician's Reddit account was banned for hateful content",
+        "url": "https://www.bbc.co.uk/news/articles/c6n4k330g5wko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T12:02:29Z",
+        "summary": "Joe Martin had told women to lose weight and made derogatory remarks about Islam and immigrants."
+      },
+      {
+        "title": "Social media firms can avoid age ban by removing 'harmful features'",
+        "url": "https://www.bbc.co.uk/news/videos/cqgm3pvw1yl1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T11:20:27Z",
+        "summary": "Culture Secretary Lisa Nandy told the BBC that children will be able to access social media if the companies have taken steps to protect them from harmful content, and she added she did not expect under-16s to lose access to YouTube Kids."
+      },
+      {
+        "title": "MPs to vote on \u00a33bn plan to help renovate Parliament",
+        "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T11:19:38Z",
+        "summary": "A decision on plans for a longer-term, more expensive restoration of the Houses of Parliament is expected in 2030."
+      },
+      {
+        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T10:17:17Z",
+        "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
+      },
+      {
+        "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+        "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T09:21:13Z",
+        "summary": "The court found the Kenyan government in breach of public participation and data protection rules."
+      },
+      {
+        "title": "Is Burnham on track to meet target of ending rough sleeping by Christmas?",
+        "url": "https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T06:30:34Z",
+        "summary": "With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face."
+      },
+      {
+        "title": "North Koreans told to use app to donate for warships",
+        "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T04:19:33Z",
+        "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say."
+      },
       {
         "title": "MPs back Burnham's EU reset bill as Brexit divisions return",
         "url": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss",
@@ -9,16 +93,16 @@
         "summary": "MPs give the green light to a draft law to deliver deals unveiled by the prime minister last month."
       },
       {
-        "title": "UK social media ban for under-16s to start on 26 May",
-        "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T22:30:03Z",
-        "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok."
-      },
-      {
         "title": "White House uses $300m in settlement funds for Trump's DC projects",
         "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-07T20:59:09Z",
         "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move."
+      },
+      {
+        "title": "Israel is on the verge of a new government. What next?",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-07T19:41:02Z",
+        "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear."
       },
       {
         "title": "Peers reject call for Hillsborough Law duty of candour to cover MPs and Lords",
@@ -33,34 +117,10 @@
         "summary": "It marks the Ukrainian president's first official audience with the Prince of Wales."
       },
       {
-        "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-        "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T15:21:07Z",
-        "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks."
-      },
-      {
-        "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-        "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T13:10:26Z",
-        "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days."
-      },
-      {
-        "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-        "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T10:47:52Z",
-        "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems."
-      },
-      {
         "title": "Hospitals given two years to eradicate corridor care",
         "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-07T09:20:26Z",
         "summary": "Health secretary brings forward deadline to end practice of treating patients in makeshift areas."
-      },
-      {
-        "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
-        "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T07:11:13Z",
-        "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible."
       },
       {
         "title": "India wants to be a chip powerhouse. What's standing in its way?",
@@ -73,24 +133,6 @@
         "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-06T22:51:59Z",
         "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain."
-      },
-      {
-        "title": "Gambian president wins third term in tight election",
-        "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-06T18:53:33Z",
-        "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show."
-      },
-      {
-        "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-        "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-06T18:02:44Z",
-        "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\"."
-      },
-      {
-        "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-        "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-06T17:18:09Z",
-        "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event."
       },
       {
         "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
@@ -139,48 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-04T23:45:37Z",
         "summary": "The party wants under-16s to be allowed to work until 21:00 and a two-hour limit on Sunday shifts to be axed."
-      },
-      {
-        "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T21:32:30Z",
-        "summary": "There has been a backlash against extending the TV licence to cover streaming services."
-      },
-      {
-        "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-        "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T18:34:47Z",
-        "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
-      },
-      {
-        "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-        "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T18:26:00Z",
-        "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders."
-      },
-      {
-        "title": "Council leader quits after 'hostile' behaviour row",
-        "url": "https://www.bbc.co.uk/news/articles/cmkg5l0ng3jeo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T18:17:02Z",
-        "summary": "Councillor Patrick Harley steps down following a damning report."
-      },
-      {
-        "title": "Number of places for each country under UK-EU youth travel scheme revealed",
-        "url": "https://www.bbc.co.uk/news/articles/cmkgdn8j4p2yo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T17:32:07Z",
-        "summary": "The scheme will allow 100,000 young Britons to work, study or travel in the EU for up to three years, and vice versa."
-      },
-      {
-        "title": "Government backs proposed law extending compulsory sex education to 18",
-        "url": "https://www.bbc.co.uk/news/articles/cmy86y3leljgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T17:30:31Z",
-        "summary": "The bill would legally require all further education providers in England to teach RSE to under-18s."
-      },
-      {
-        "title": "Equalities head warns conversion practices bill risks criminalising parents",
-        "url": "https://www.bbc.co.uk/news/articles/cry49qevk0xqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-04T17:22:10Z",
-        "summary": "Equality and Human Rights Commission boss Mary-Ann Stephenson says she supports the intention to ban abusive conversion practices."
       }
     ],
     "saudi": [
@@ -198,6 +198,24 @@
       }
     ],
     "us": [
+      {
+        "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+        "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T14:10:15Z",
+        "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire."
+      },
+      {
+        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T12:18:11Z",
+        "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
+      },
+      {
+        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T10:17:17Z",
+        "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
+      },
       {
         "title": "'Already stepping up': UK and Canada push back on US Arctic defence criticism",
         "url": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o?at_medium=RSS&at_campaign=rss",
@@ -217,28 +235,10 @@
         "summary": "The event took place on the third night of Hanukkah on the Ellipse. According to organisers, the first lighting ceremony occurred in 1979."
       },
       {
-        "title": "New 23-hour-a-day Wall Street trading kicks off",
-        "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T11:56:44Z",
-        "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day."
-      },
-      {
-        "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T10:49:32Z",
-        "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft."
-      },
-      {
         "title": "Watch: Destruction as tornadoes hit southern US states",
         "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-06T21:27:27Z",
         "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi."
-      },
-      {
-        "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-        "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-06T02:39:16Z",
-        "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas."
       },
       {
         "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
@@ -263,6 +263,90 @@
   "archive": {
     "world": [
       {
+        "title": "'Sexualised features' of AI chatbots will be regulated, says Lisa Nandy",
+        "url": "https://www.bbc.co.uk/news/videos/c52e82gx8ww1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T14:13:05Z",
+        "summary": "The culture secretary is speaking to MPs in the Commons about a social media ban for under-16s."
+      },
+      {
+        "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+        "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T14:10:15Z",
+        "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire."
+      },
+      {
+        "title": "Far right takes power in German state for first time since World War Two",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T13:44:12Z",
+        "summary": "Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt."
+      },
+      {
+        "title": "Mother of Henry Nowak's killer detained after early prison sentence release",
+        "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T13:31:17Z",
+        "summary": "Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her."
+      },
+      {
+        "title": "Tories pledge to scrap stamp duty on shares for most companies",
+        "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T12:40:14Z",
+        "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies."
+      },
+      {
+        "title": "Household levy being considered for BBC funding, minister confirms",
+        "url": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T12:39:40Z",
+        "summary": "The culture secretary says the only funding options ruled out were \"full-scale commercialisation\" or through general taxation."
+      },
+      {
+        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T12:18:11Z",
+        "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
+      },
+      {
+        "title": "Reform politician's Reddit account was banned for hateful content",
+        "url": "https://www.bbc.co.uk/news/articles/c6n4k330g5wko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T12:02:29Z",
+        "summary": "Joe Martin had told women to lose weight and made derogatory remarks about Islam and immigrants."
+      },
+      {
+        "title": "Social media firms can avoid age ban by removing 'harmful features'",
+        "url": "https://www.bbc.co.uk/news/videos/cqgm3pvw1yl1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T11:20:27Z",
+        "summary": "Culture Secretary Lisa Nandy told the BBC that children will be able to access social media if the companies have taken steps to protect them from harmful content, and she added she did not expect under-16s to lose access to YouTube Kids."
+      },
+      {
+        "title": "MPs to vote on \u00a33bn plan to help renovate Parliament",
+        "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T11:19:38Z",
+        "summary": "A decision on plans for a longer-term, more expensive restoration of the Houses of Parliament is expected in 2030."
+      },
+      {
+        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T10:17:17Z",
+        "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
+      },
+      {
+        "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+        "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T09:21:13Z",
+        "summary": "The court found the Kenyan government in breach of public participation and data protection rules."
+      },
+      {
+        "title": "Is Burnham on track to meet target of ending rough sleeping by Christmas?",
+        "url": "https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T06:30:34Z",
+        "summary": "With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face."
+      },
+      {
+        "title": "North Koreans told to use app to donate for warships",
+        "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T04:19:33Z",
+        "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say."
+      },
+      {
         "title": "MPs back Burnham's EU reset bill as Brexit divisions return",
         "url": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-07T23:15:11Z",
@@ -279,6 +363,12 @@
         "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-07T20:59:09Z",
         "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move."
+      },
+      {
+        "title": "Israel is on the verge of a new government. What next?",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-07T19:41:02Z",
+        "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear."
       },
       {
         "title": "UK will continue to 'stand with Ukraine', PM says ahead of Zelensky meeting",
@@ -3171,96 +3261,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cq1kdgnn2xdeo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-04T18:01:27Z",
         "summary": "Democrats can vote legislation through. But Trump still has veto power."
-      },
-      {
-        "title": "Palestine Action ban undermined confidence in anti-terror laws, Supreme Court told",
-        "url": "https://www.bbc.co.uk/news/articles/cmr4yvel29keo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T17:55:53Z",
-        "summary": "Co-founder of Palestine Action, Huda Ammori, is challenging the government's decision to proscribe the group."
-      },
-      {
-        "title": "Power deal between Labour and Greens in Sheffield",
-        "url": "https://www.bbc.co.uk/news/articles/c6ly0en8e8eeo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T17:01:13Z",
-        "summary": "Fran Belbin tells a council meeting to expect the current Labour - Green administration to continue."
-      },
-      {
-        "title": "Watch: PM and Ed Miliband play steel drums in Antigua",
-        "url": "https://www.bbc.co.uk/news/videos/cm4g1vl0keljo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T16:47:01Z",
-        "summary": "Watch: Andy Burnham and Ed Miliband play steel drums in Antigua"
-      },
-      {
-        "title": "UK government to outlaw new North Sea drilling",
-        "url": "https://www.bbc.co.uk/news/articles/cqn734d24l0go?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T16:28:03Z",
-        "summary": "Labour ministers have published legislation that would end the granting of new oil and gas licences."
-      },
-      {
-        "title": "Israel's president begins consultations with parties after election deadlock",
-        "url": "https://www.bbc.co.uk/news/articles/c6z98z5z91ppo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T16:18:21Z",
-        "summary": "Herzog warns politicians that \"not every commitment and promise can be fulfilled\" if they want to avoid another election."
-      },
-      {
-        "title": "Time to focus on cost of living, says PM after US election results",
-        "url": "https://www.bbc.co.uk/news/articles/c6kgl0xk8en9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T15:35:09Z",
-        "summary": "Andy Burnham says prices won't come down until the US's conflict with Iran is resolved."
-      },
-      {
-        "title": "'This is a disaster': Angry Republicans blame Trump for midterms defeat",
-        "url": "https://www.bbc.co.uk/news/articles/c6x29rr8djy3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T13:33:30Z",
-        "summary": "Some Republicans tell the BBC the president's focus on his legacy and indifference to voter concerns cost them."
-      },
-      {
-        "title": "Children spending too long on maths app TT Rockstars, MP warns",
-        "url": "https://www.bbc.co.uk/news/articles/c64g1vyxq4j5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T11:31:39Z",
-        "summary": "The makers of the popular times table game say they are bringing in curfews and limits to screen time."
-      },
-      {
-        "title": "Florida Republicans fend off Democrats as state elects first black governor",
-        "url": "https://www.bbc.co.uk/news/articles/c9146d88pl32o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T07:12:21Z",
-        "summary": "Republican Byron Donalds, who was backed by President Donald Trump, will be the first black governor of Florida."
-      },
-      {
-        "title": "Anthony Zurcher: Democrats tear up Trump's political map on historic night",
-        "url": "https://www.bbc.co.uk/news/articles/cwz0v5lv30lyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T06:53:56Z",
-        "summary": "Two Senate races that a year ago were thought to be battlegrounds turned out to be slam-dunks for the Democrats."
-      },
-      {
-        "title": "Ecstatic scenes and historic moments: What's happened so far in the midterms",
-        "url": "https://www.bbc.co.uk/news/articles/cmr4y92rgd9po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T06:13:09Z",
-        "summary": "Democrats have taken control of Congress for the rest of Donald Trump's presidency - proving moments of celebration."
-      },
-      {
-        "title": "James Talarico becomes first Democrat to win Texas Senate seat since 1988",
-        "url": "https://www.bbc.co.uk/news/articles/c6n8dnn09jg7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T05:39:36Z",
-        "summary": "\"This wasn't just a tsunami, not just a referendum, but this was a bloodbath,\" one expert told the BBC on Democrats' historic wins in Texas."
-      },
-      {
-        "title": "What the Democratic takeover of the Senate means for Trump",
-        "url": "https://www.bbc.co.uk/news/videos/cr5ynex46j75o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T04:53:35Z",
-        "summary": "The BBC's North America editor Sarah Smith explains how Democratic control of both chambers could affect the last two years of Donald Trump's presidency."
-      },
-      {
-        "title": "South Carolina elects Democratic senator for first time in almost three decades",
-        "url": "https://www.bbc.co.uk/news/articles/cjy56z440nl9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T03:24:34Z",
-        "summary": "Annie Andrews is projected to defeat Darline Graham, who was handpicked by President Trump to take her brother's seat after his death."
-      },
-      {
-        "title": "Miliband says slavery apology will not bring cost for UK taxpayers",
-        "url": "https://www.bbc.co.uk/news/articles/cm8ezneewr9lo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-04T02:14:45Z",
-        "summary": "Speaking to BBC's Newscast, the foreign secretary says Britain cannot sweep its past \"under the carpet\"."
       }
     ],
     "saudi": [
@@ -3458,6 +3458,24 @@
       }
     ],
     "us": [
+      {
+        "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+        "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T14:10:15Z",
+        "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire."
+      },
+      {
+        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T12:18:11Z",
+        "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
+      },
+      {
+        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T10:17:17Z",
+        "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
+      },
       {
         "title": "'Already stepping up': UK and Canada push back on US Arctic defence criticism",
         "url": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o?at_medium=RSS&at_campaign=rss",
