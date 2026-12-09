@@ -1,24 +1,72 @@
 {
-  "generated_at": "2026-12-09T00:58:42.377456Z",
+  "generated_at": "2026-12-09T12:44:45.335692Z",
   "articles": {
     "world": [
       {
+        "title": "TikTok first company to be fined under Australia's social media ban",
+        "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T11:01:36Z",
+        "summary": "The company is fined \u00a3184,000 after the government accuses it of breaching restrictions for under-16s."
+      },
+      {
+        "title": "Burnham to hold cross-party talks on social care ahead of review",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T10:55:20Z",
+        "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week."
+      },
+      {
         "title": "Burnham's Man City disclosures held up by fears of missing meetings",
         "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T23:49:11Z",
+        "published_at": "2026-12-09T08:59:27Z",
         "summary": "Concerns that some of the PM's dealings with the club were still missing has delayed publication."
+      },
+      {
+        "title": "Conservatives to Hold Symbolic Vote on Licence Fee Plans",
+        "url": "https://www.bbc.co.uk/iplayer/episode/l00596xw?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T06:11:59Z",
+        "summary": "The Conservatives and Reform UK have branded the idea an unfair 'poll tax'"
+      },
+      {
+        "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+        "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T02:54:35Z",
+        "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
+      },
+      {
+        "title": "Amount jurors can claim for lost earnings should increase, peers say",
+        "url": "https://www.bbc.co.uk/news/articles/ck868dp7pv76o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T02:18:13Z",
+        "summary": "A report by the House of Lords Justice and Home Affairs Committee highlights that rates have not been updated since 2010."
+      },
+      {
+        "title": "Councils say local government shake-up has cost millions and delayed decisions",
+        "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T01:18:02Z",
+        "summary": "Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas."
+      },
+      {
+        "title": "Flexibility on \u00a31.5bn budget offer, but Stormont must raise \u00a3600m",
+        "url": "https://www.bbc.co.uk/news/articles/cm93r6g31219o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T22:25:55Z",
+        "summary": "Pay rows could be settled by front-loading \u00a31.5bn budget offer but Stormont must still raise revenue."
+      },
+      {
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T22:09:55Z",
+        "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC."
+      },
+      {
+        "title": "What AOC's Senate run could mean for her political future",
+        "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T21:24:03Z",
+        "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years."
       },
       {
         "title": "MPs approve initial \u00a33bn to begin revamp of Parliament",
         "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-08T20:35:24Z",
         "summary": "A decision on plans for a longer-term, more expensive restoration of Parliament is expected in 2030."
-      },
-      {
-        "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-        "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T19:31:06Z",
-        "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
       },
       {
         "title": "World on borrowed time with AI safety, Microsoft warns",
@@ -43,6 +91,12 @@
         "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-08T17:14:28Z",
         "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube."
+      },
+      {
+        "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+        "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T16:34:44Z",
+        "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era."
       },
       {
         "title": "Household levy being considered for BBC funding, minister confirms",
@@ -117,78 +171,36 @@
         "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say."
       },
       {
+        "title": "Moment French billionaire is slapped in the face as he arrives at court",
+        "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T02:05:35Z",
+        "summary": "French billionaire Vincent Bollor\u00e9 was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges."
+      },
+      {
         "title": "MPs back Burnham's EU reset bill as Brexit divisions return",
         "url": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-07T23:15:11Z",
         "summary": "MPs give the green light to a draft law to deliver deals unveiled by the prime minister last month."
-      },
-      {
-        "title": "White House uses $300m in settlement funds for Trump's DC projects",
-        "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T20:59:09Z",
-        "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move."
-      },
-      {
-        "title": "Israel is on the verge of a new government. What next?",
-        "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T19:41:02Z",
-        "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear."
-      },
-      {
-        "title": "Peers reject call for Hillsborough Law duty of candour to cover MPs and Lords",
-        "url": "https://www.bbc.co.uk/news/articles/cwe854ze5pgmo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T17:57:57Z",
-        "summary": "The Public Office (Accountability) Bill aims to prevent cover-ups after the Hillsborough disaster."
-      },
-      {
-        "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
-        "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T17:46:32Z",
-        "summary": "It marks the Ukrainian president's first official audience with the Prince of Wales."
-      },
-      {
-        "title": "Hospitals given two years to eradicate corridor care",
-        "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T09:20:26Z",
-        "summary": "Health secretary brings forward deadline to end practice of treating patients in makeshift areas."
-      },
-      {
-        "title": "India wants to be a chip powerhouse. What's standing in its way?",
-        "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T00:28:13Z",
-        "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts."
-      },
-      {
-        "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-        "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-06T22:51:59Z",
-        "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain."
-      },
-      {
-        "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-        "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-06T15:00:43Z",
-        "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster."
-      },
-      {
-        "title": "Business secretary warns against laws to slow AI development",
-        "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-06T14:43:37Z",
-        "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
-      },
-      {
-        "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-        "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-06T12:58:27Z",
-        "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches."
       }
     ],
     "saudi": [
+      {
+        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T10:33:42Z",
+        "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
+      },
       {
         "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
         "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-03T19:10:57Z",
         "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases."
+      },
+      {
+        "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
+        "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-27T06:04:51Z",
+        "summary": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them."
       },
       {
         "title": "Why AI fakes are spreading after Saudi skyscraper attack",
@@ -198,6 +210,18 @@
       }
     ],
     "us": [
+      {
+        "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+        "url": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T03:33:02Z",
+        "summary": "Migrants sent to the Central African Republic tell the BBC they have been stranded without any identity documents."
+      },
+      {
+        "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
+        "url": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T02:01:04Z",
+        "summary": "The CIA conspired with health officials to conceal information about the mystery illness, lawmakers say."
+      },
       {
         "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
         "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
@@ -220,7 +244,7 @@
         "title": "AOC puts White House ambitions on hold with safer bet on Senate run",
         "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-08T20:07:00Z",
-        "summary": "Betting on the Senate is a gamble nonetheless, one that offers a window into her political calculations."
+        "summary": "A Senate campaign is a gamble nonetheless, one that offers a window into her political calculations."
       },
       {
         "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
@@ -229,22 +253,10 @@
         "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
       },
       {
-        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T10:17:17Z",
-        "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
-      },
-      {
         "title": "'Already stepping up': UK and Canada push back on US Arctic defence criticism",
         "url": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-07T21:12:07Z",
         "summary": "A draft US Arctic strategy calls for a more adversarial approach to pressure allies to ramp up security spending in the region. The UK and Canada funds are already flowing."
-      },
-      {
-        "title": "National Menorah lit outside White House to mark Hanukkah",
-        "url": "https://www.bbc.co.uk/news/videos/cmqx5ldrd3e2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T15:16:41Z",
-        "summary": "The event took place on the third night of Hanukkah on the Ellipse. According to organisers, the first lighting ceremony occurred in 1979."
       },
       {
         "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
@@ -269,10 +281,58 @@
   "archive": {
     "world": [
       {
+        "title": "TikTok first company to be fined under Australia's social media ban",
+        "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T11:01:36Z",
+        "summary": "The company is fined \u00a3184,000 after the government accuses it of breaching restrictions for under-16s."
+      },
+      {
+        "title": "Burnham to hold cross-party talks on social care ahead of review",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T10:55:20Z",
+        "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week."
+      },
+      {
+        "title": "Conservatives to Hold Symbolic Vote on Licence Fee Plans",
+        "url": "https://www.bbc.co.uk/iplayer/episode/l00596xw?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T06:11:59Z",
+        "summary": "The Conservatives and Reform UK have branded the idea an unfair 'poll tax'"
+      },
+      {
+        "title": "Amount jurors can claim for lost earnings should increase, peers say",
+        "url": "https://www.bbc.co.uk/news/articles/ck868dp7pv76o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T02:18:13Z",
+        "summary": "A report by the House of Lords Justice and Home Affairs Committee highlights that rates have not been updated since 2010."
+      },
+      {
+        "title": "Councils say local government shake-up has cost millions and delayed decisions",
+        "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T01:18:02Z",
+        "summary": "Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas."
+      },
+      {
         "title": "Burnham's Man City disclosures held up by fears of missing meetings",
         "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-08T23:49:11Z",
         "summary": "Concerns that some of the PM's dealings with the club were still missing has delayed publication."
+      },
+      {
+        "title": "Flexibility on \u00a31.5bn budget offer, but Stormont must raise \u00a3600m",
+        "url": "https://www.bbc.co.uk/news/articles/cm93r6g31219o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T22:25:55Z",
+        "summary": "Pay rows could be settled by front-loading \u00a31.5bn budget offer but Stormont must still raise revenue."
+      },
+      {
+        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T22:09:55Z",
+        "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC."
+      },
+      {
+        "title": "What AOC's Senate run could mean for her political future",
+        "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T21:24:03Z",
+        "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years."
       },
       {
         "title": "World on borrowed time with AI safety, Microsoft warns",
@@ -297,6 +357,12 @@
         "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-08T17:14:28Z",
         "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube."
+      },
+      {
+        "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+        "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T16:34:44Z",
+        "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era."
       },
       {
         "title": "Reform politician banned from Reddit",
@@ -387,6 +453,12 @@
         "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-08T04:19:33Z",
         "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say."
+      },
+      {
+        "title": "Moment French billionaire is slapped in the face as he arrives at court",
+        "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T02:05:35Z",
+        "summary": "French billionaire Vincent Bollor\u00e9 was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges."
       },
       {
         "title": "MPs back Burnham's EU reset bill as Brexit divisions return",
@@ -3207,69 +3279,15 @@
         "url": "https://www.bbc.co.uk/news/articles/cmpqg08nz3pqo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-05T17:39:48Z",
         "summary": "At least 21 flights across Europe are affected in what the UK government calls a \"malicious hoax threat\"."
-      },
-      {
-        "title": "No budget resolution reached yet, says O'Neill",
-        "url": "https://www.bbc.co.uk/news/articles/cmwy9zp3e44po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T17:35:47Z",
-        "summary": "Sir Chris Bryant is understood to have asked parties to commit to raising an extra \u00a3200m in income."
-      },
-      {
-        "title": "Farage says he is worried Trump will step up Iran war after midterm 'disaster'",
-        "url": "https://www.bbc.co.uk/news/articles/cqz0vz55jpglo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T17:23:49Z",
-        "summary": "Donald Trump \"broke a promise\" to the American electorate by launching the war, Reform UK leader adds."
-      },
-      {
-        "title": "Paraguay President Santiago Pe\u00f1a resigns after bank collapse",
-        "url": "https://www.bbc.co.uk/news/articles/c6p9g39vln3yo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T17:14:41Z",
-        "summary": "The move follows a bank collapse and after the lower house of congress voted in favour of pursuing an impeachment trial against him."
-      },
-      {
-        "title": "Swinney criticises UK move to ban new North Sea drilling",
-        "url": "https://www.bbc.co.uk/news/articles/crq5nxvx48pjo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T16:43:36Z",
-        "summary": "The first minister has told Holyrood fossil fuels will be required \"for some years to come\"."
-      },
-      {
-        "title": "Drunk and dangerous e-bike riders face on-the-spot fines under crackdown",
-        "url": "https://www.bbc.co.uk/news/articles/cmze4zk4d789o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T15:27:09Z",
-        "summary": "A consultation will consider fines and other ways to clamp down on dangerous e-bike riders."
-      },
-      {
-        "title": "Putin not invited to G20 summit in Manchester, says Burnham",
-        "url": "https://www.bbc.co.uk/news/articles/cmqjnkn8951qo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T13:35:03Z",
-        "summary": "The prime minister has said sanctions against Russia mean Putin will not attend the summit in November 2027."
-      },
-      {
-        "title": "Could this be the last Bonfire Night for noisy fireworks?",
-        "url": "https://www.bbc.co.uk/news/articles/crp3gk07850zo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T13:24:26Z",
-        "summary": "About 20 million people enjoy fireworks at home every year, but some campaigners want quieter displays."
-      },
-      {
-        "title": "Vance walks Trump tightrope with scathing election critique blaming Iran war",
-        "url": "https://www.bbc.co.uk/news/articles/crz98zqkz7z0o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T03:47:56Z",
-        "summary": "The vice-president's blunt assessment of Republican election defeat marked one of the sharpest breaks with a sitting president in recent memory."
-      },
-      {
-        "title": "More asbestos found in Parliament, as MPs urged to get on with revamp",
-        "url": "https://www.bbc.co.uk/news/articles/cqly0k8l5mdvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T03:05:34Z",
-        "summary": "MPs told it's crunch time for a decision on refurbishment amid warnings of a Notre Dame-style fire."
-      },
-      {
-        "title": "UK commits to 'time-bound' talks on slavery apology",
-        "url": "https://www.bbc.co.uk/news/articles/cqdr872jkk7vo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T02:17:18Z",
-        "summary": "British diplomats are looking to offer reassurance that there is a sense of urgency to deal with the issue, even if a date for doing so is not yet confirmed, Chris Mason writes."
       }
     ],
     "saudi": [
+      {
+        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T10:33:42Z",
+        "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
+      },
       {
         "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
         "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
@@ -3464,6 +3482,18 @@
       }
     ],
     "us": [
+      {
+        "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+        "url": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T03:33:02Z",
+        "summary": "Migrants sent to the Central African Republic tell the BBC they have been stranded without any identity documents."
+      },
+      {
+        "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
+        "url": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T02:01:04Z",
+        "summary": "The CIA conspired with health officials to conceal information about the mystery illness, lawmakers say."
+      },
       {
         "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
         "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
