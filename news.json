@@ -1,18 +1,78 @@
 {
-  "generated_at": "2026-12-09T12:44:45.335692Z",
+  "generated_at": "2026-12-10T03:43:08.676590Z",
   "articles": {
     "world": [
       {
-        "title": "TikTok first company to be fined under Australia's social media ban",
-        "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-09T11:01:36Z",
-        "summary": "The company is fined \u00a3184,000 after the government accuses it of breaching restrictions for under-16s."
+        "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
+        "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T02:38:14Z",
+        "summary": "After a series of scandals, a \u00a370m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer."
       },
       {
-        "title": "Burnham to hold cross-party talks on social care ahead of review",
+        "title": "Labour Party investigating potential hack of members' details",
+        "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T01:10:17Z",
+        "summary": "A party spokesperson said they had \"taken steps\" to contain the incident and reported it to authorities."
+      },
+      {
+        "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+        "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T22:27:25Z",
+        "summary": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills."
+      },
+      {
+        "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+        "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T21:41:34Z",
+        "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+      },
+      {
+        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T21:02:37Z",
+        "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
+      },
+      {
+        "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+        "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T20:30:14Z",
+        "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'."
+      },
+      {
+        "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+        "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T19:25:51Z",
+        "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
+      },
+      {
+        "title": "Burnham holds cross-party talks on social care ahead of review",
         "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-09T10:55:20Z",
+        "published_at": "2026-12-09T17:18:29Z",
         "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week."
+      },
+      {
+        "title": "PM warns against hostile environment for migrants",
+        "url": "https://www.bbc.co.uk/news/articles/cmy4925v9qlvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T16:47:04Z",
+        "summary": "Andy Burnham responds in the Commons to calls from Rupert Lowe MP to back his illegal migrant plan."
+      },
+      {
+        "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+        "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T15:45:58Z",
+        "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt."
+      },
+      {
+        "title": "Minister rejects calls to ban new homes on flood-risk land",
+        "url": "https://www.bbc.co.uk/news/articles/cj20q2y6qze5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T14:19:12Z",
+        "summary": "Emma Hardy insists it is possible to build more homes in a way that protects them from flooding."
+      },
+      {
+        "title": "Thousands of families to receive \u00a310 a week in Welsh government trial",
+        "url": "https://www.bbc.co.uk/news/articles/c6n90pp09jx0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T13:53:07Z",
+        "summary": "The Welsh government wants to offer the money to the parents of 15,000 children aged under six."
       },
       {
         "title": "Burnham's Man City disclosures held up by fears of missing meetings",
@@ -21,7 +81,7 @@
         "summary": "Concerns that some of the PM's dealings with the club were still missing has delayed publication."
       },
       {
-        "title": "Conservatives to Hold Symbolic Vote on Licence Fee Plans",
+        "title": "Conservatives to Hold Vote on Licence Fee Plans",
         "url": "https://www.bbc.co.uk/iplayer/episode/l00596xw?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-09T06:11:59Z",
         "summary": "The Conservatives and Reform UK have branded the idea an unfair 'poll tax'"
@@ -93,12 +153,6 @@
         "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube."
       },
       {
-        "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
-        "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T16:34:44Z",
-        "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era."
-      },
-      {
         "title": "Household levy being considered for BBC funding, minister confirms",
         "url": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-08T16:29:45Z",
@@ -127,60 +181,6 @@
         "url": "https://www.bbc.co.uk/news/videos/c52e82gx8ww1o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-08T14:13:05Z",
         "summary": "The culture secretary is speaking to MPs in the Commons about a social media ban for under-16s."
-      },
-      {
-        "title": "Tories pledge to scrap stamp duty on shares for most companies",
-        "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T12:40:14Z",
-        "summary": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies."
-      },
-      {
-        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T12:18:11Z",
-        "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
-      },
-      {
-        "title": "Social media firms can avoid age ban by removing 'harmful features'",
-        "url": "https://www.bbc.co.uk/news/videos/cqgm3pvw1yl1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T11:20:27Z",
-        "summary": "Culture Secretary Lisa Nandy told the BBC that children will be able to access social media if the companies have taken steps to protect them from harmful content, and she added she did not expect under-16s to lose access to YouTube Kids."
-      },
-      {
-        "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T10:17:17Z",
-        "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
-      },
-      {
-        "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-        "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T09:21:13Z",
-        "summary": "The court found the Kenyan government in breach of public participation and data protection rules."
-      },
-      {
-        "title": "Is Burnham on track to meet his rough sleeping pledge by Christmas?",
-        "url": "https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T06:30:34Z",
-        "summary": "With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face."
-      },
-      {
-        "title": "North Koreans told to use app to donate for warships",
-        "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T04:19:33Z",
-        "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say."
-      },
-      {
-        "title": "Moment French billionaire is slapped in the face as he arrives at court",
-        "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T02:05:35Z",
-        "summary": "French billionaire Vincent Bollor\u00e9 was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges."
-      },
-      {
-        "title": "MPs back Burnham's EU reset bill as Brexit divisions return",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T23:15:11Z",
-        "summary": "MPs give the green light to a draft law to deliver deals unveiled by the prime minister last month."
       }
     ],
     "saudi": [
@@ -211,28 +211,34 @@
     ],
     "us": [
       {
+        "title": "Mitch McConnell makes first Senate speech since medical leave",
+        "url": "https://www.bbc.co.uk/news/videos/c3pw4p4e8wwdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T21:29:31Z",
+        "summary": "The longtime senator's extended absence earlier this year provoked rampant speculation about his health."
+      },
+      {
+        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T21:02:37Z",
+        "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
+      },
+      {
+        "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+        "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T19:12:42Z",
+        "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\"."
+      },
+      {
         "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
         "url": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-09T03:33:02Z",
         "summary": "Migrants sent to the Central African Republic tell the BBC they have been stranded without any identity documents."
       },
       {
-        "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
-        "url": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-09T02:01:04Z",
-        "summary": "The CIA conspired with health officials to conceal information about the mystery illness, lawmakers say."
-      },
-      {
         "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
         "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-08T22:09:55Z",
         "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC."
-      },
-      {
-        "title": "Steven Cheung to step down as Trump's White House communications director",
-        "url": "https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T22:03:43Z",
-        "summary": "Cheung's tenure has been marked by a combative relationship with the press, an approach that has earned him praise from Trump supporters."
       },
       {
         "title": "What AOC's Senate run could mean for her political future",
@@ -245,18 +251,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-08T20:07:00Z",
         "summary": "A Senate campaign is a gamble nonetheless, one that offers a window into her political calculations."
-      },
-      {
-        "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T12:18:11Z",
-        "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline."
-      },
-      {
-        "title": "'Already stepping up': UK and Canada push back on US Arctic defence criticism",
-        "url": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-07T21:12:07Z",
-        "summary": "A draft US Arctic strategy calls for a more adversarial approach to pressure allies to ramp up security spending in the region. The UK and Canada funds are already flowing."
       },
       {
         "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
@@ -280,6 +274,72 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
+        "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T02:38:14Z",
+        "summary": "After a series of scandals, a \u00a370m investment in maternity care has been announced but campaigners say nothing in the proposals will make maternity care safer."
+      },
+      {
+        "title": "Labour Party investigating potential hack of members' details",
+        "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T01:10:17Z",
+        "summary": "A party spokesperson said they had \"taken steps\" to contain the incident and reported it to authorities."
+      },
+      {
+        "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+        "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T22:27:25Z",
+        "summary": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills."
+      },
+      {
+        "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+        "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T21:41:34Z",
+        "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+      },
+      {
+        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T21:02:37Z",
+        "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
+      },
+      {
+        "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+        "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T20:30:14Z",
+        "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'."
+      },
+      {
+        "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+        "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T19:25:51Z",
+        "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
+      },
+      {
+        "title": "PM warns against hostile environment for migrants",
+        "url": "https://www.bbc.co.uk/news/articles/cmy4925v9qlvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T16:47:04Z",
+        "summary": "Andy Burnham responds in the Commons to calls from Rupert Lowe MP to back his illegal migrant plan."
+      },
+      {
+        "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+        "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T15:45:58Z",
+        "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt."
+      },
+      {
+        "title": "Minister rejects calls to ban new homes on flood-risk land",
+        "url": "https://www.bbc.co.uk/news/articles/cj20q2y6qze5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T14:19:12Z",
+        "summary": "Emma Hardy insists it is possible to build more homes in a way that protects them from flooding."
+      },
+      {
+        "title": "Thousands of families to receive \u00a310 a week in Welsh government trial",
+        "url": "https://www.bbc.co.uk/news/articles/c6n90pp09jx0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T13:53:07Z",
+        "summary": "The Welsh government wants to offer the money to the parents of 15,000 children aged under six."
+      },
       {
         "title": "TikTok first company to be fined under Australia's social media ban",
         "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
@@ -435,6 +495,12 @@
         "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-08T10:17:17Z",
         "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm."
+      },
+      {
+        "title": "The Global Story",
+        "url": "https://www.bbc.co.uk/sounds/play/w3ct8mjm?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-08T10:00:00Z",
+        "summary": "What sort of Israel will its longest-serving leader leave behind?"
       },
       {
         "title": "Kenya court declares $2.5bn US health deal unconstitutional",
@@ -3207,78 +3273,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cwkg55155mrro?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-06T10:10:38Z",
         "summary": "The scandal involves senior members of President Prabowo Subianto's government, and hint at growing tensions among its elites."
-      },
-      {
-        "title": "Algorithm allocates Highland 'significant increase' in asylum-seeking children",
-        "url": "https://www.bbc.co.uk/news/articles/c6y43zvwzre1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-06T09:59:42Z",
-        "summary": "Highland Council says the formula fails to take into consideration housing challenges it is facing."
-      },
-      {
-        "title": "Somalia's top court rejects president's term extension amid political crisis",
-        "url": "https://www.bbc.co.uk/news/articles/c977ppnezep6o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-06T08:18:10Z",
-        "summary": "The country's first nationwide elections since 1969 are due next year - a timetable now thrown into doubt."
-      },
-      {
-        "title": "Reform councillor's post branded racist by Labour",
-        "url": "https://www.bbc.co.uk/news/articles/c6kgl0gx19e1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-06T06:25:09Z",
-        "summary": "Carl Johnson writes that \"no foreigner\" should be allowed to stand in elections."
-      },
-      {
-        "title": "Did a data centre revolt affect the US midterm election results?",
-        "url": "https://www.bbc.co.uk/news/articles/crvg9yyz5437o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-06T06:01:13Z",
-        "summary": "BBC Verify examines whether US voters were influenced by the data centre boom - and the impact anti-AI sentiment could have on the industry."
-      },
-      {
-        "title": "White House denies Hegseth and Rubio to leave jobs after Republican election losses",
-        "url": "https://www.bbc.co.uk/news/articles/cqg7xxg4jdv5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-06T02:08:57Z",
-        "summary": "The Trump administration has downplayed reports the pair could be on their way out after heavy Republicans election losses."
-      },
-      {
-        "title": "Thatcher's Right to Buy created a generation of homeowners - did it also fuel the housing crisis?",
-        "url": "https://www.bbc.co.uk/news/articles/c699zde85xn7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-06T00:09:56Z",
-        "summary": "Labour is weakening Margaret Thatcher's landmark housing policy. Will it really fix Britain's social housing woes?"
-      },
-      {
-        "title": "Delhi's toxic winter air is back - is the Indian capital prepared for pollution?",
-        "url": "https://www.bbc.co.uk/news/articles/cm78p0n09q3xo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T23:16:53Z",
-        "summary": "The Delhi government has announced a four-month winter action plan, but experts say that won't be enough."
-      },
-      {
-        "title": "Firms told to publish salaries in job adverts ahead of new law",
-        "url": "https://www.bbc.co.uk/news/articles/cmd9343z3zw2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T22:32:02Z",
-        "summary": "The government argues the change will help jobseekers and could help to prevent pay discrimination."
-      },
-      {
-        "title": "Nigerian court rules opposition candidate cannot stand in elections",
-        "url": "https://www.bbc.co.uk/news/articles/cw8rzzx46jd5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T22:00:33Z",
-        "summary": "The high court has sacked the leadership of the opposition ADC party with only months to go until elections."
-      },
-      {
-        "title": "More Mandelson papers set to be published before Christmas",
-        "url": "https://www.bbc.co.uk/news/articles/c60meenj1ke8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T20:15:56Z",
-        "summary": "Documents were published in March and June - but others were withheld because they were part of a police investigation."
-      },
-      {
-        "title": "Chris vs Chris: Who's running and what's at stake this New Zealand election",
-        "url": "https://www.bbc.co.uk/news/videos/cr86zxe1q5j3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T19:08:48Z",
-        "summary": "New Zealanders will head to the polls on 7 November to elect a new government, with rising cost of living a key concern for voters."
-      },
-      {
-        "title": "Hoax bomb threats target European airlines and airports for second time in a week",
-        "url": "https://www.bbc.co.uk/news/articles/cmpqg08nz3pqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-05T17:39:48Z",
-        "summary": "At least 21 flights across Europe are affected in what the UK government calls a \"malicious hoax threat\"."
       }
     ],
     "saudi": [
@@ -3482,6 +3476,24 @@
       }
     ],
     "us": [
+      {
+        "title": "Mitch McConnell makes first Senate speech since medical leave",
+        "url": "https://www.bbc.co.uk/news/videos/c3pw4p4e8wwdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T21:29:31Z",
+        "summary": "The longtime senator's extended absence earlier this year provoked rampant speculation about his health."
+      },
+      {
+        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T21:02:37Z",
+        "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
+      },
+      {
+        "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+        "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-09T19:12:42Z",
+        "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\"."
+      },
       {
         "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
         "url": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o?at_medium=RSS&at_campaign=rss",
