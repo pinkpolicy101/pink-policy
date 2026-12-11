@@ -1,7 +1,97 @@
 {
-  "generated_at": "2026-12-10T18:57:15.358278Z",
+  "generated_at": "2026-12-11T09:42:55.741418Z",
   "articles": {
     "world": [
+      {
+        "title": "UK economy stalls in October but overall growth robust",
+        "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T09:00:30Z",
+        "summary": "The economy failed to grow in October, which was weaker than analysts had expected."
+      },
+      {
+        "title": "I've stockpiled a lot of water in case of emergency, says Badenoch",
+        "url": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T08:48:47Z",
+        "summary": "Politicians have revealed what they are stockpiling as a government campaign urges households to be prepared for crises."
+      },
+      {
+        "title": "RAF enlists AI and lasers in \u00a33.85bn Typhoon fighter jet maintenance deal",
+        "url": "https://www.bbc.co.uk/news/articles/c5m2lj1e89pwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T06:17:49Z",
+        "summary": "The MoD says the 10-year contract with BAE Systems will support 750 jobs at RAF Lossiemouth and Coningsby, as well as 450 jobs at other sites."
+      },
+      {
+        "title": "Cubans' mental health at breaking point as US blockade bites",
+        "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T06:03:06Z",
+        "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis."
+      },
+      {
+        "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T04:22:31Z",
+        "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump."
+      },
+      {
+        "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+        "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T03:11:04Z",
+        "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami."
+      },
+      {
+        "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T02:42:20Z",
+        "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+      },
+      {
+        "title": "Chris Mason: Five big moments for PM before Christmas break",
+        "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T01:53:50Z",
+        "summary": "The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week."
+      },
+      {
+        "title": "More than \u00a39bn lost to Covid fraud still to be recovered, MPs warn",
+        "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T01:34:21Z",
+        "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts."
+      },
+      {
+        "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+        "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T00:57:03Z",
+        "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images"
+      },
+      {
+        "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T00:42:04Z",
+        "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week."
+      },
+      {
+        "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+        "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T23:43:05Z",
+        "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market."
+      },
+      {
+        "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+        "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T22:12:55Z",
+        "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country."
+      },
+      {
+        "title": "Construction jobs shielded as visa rules tightened further",
+        "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T19:49:11Z",
+        "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes."
+      },
+      {
+        "title": "President Trump is now an FBI Special Agent. What does that mean?",
+        "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T18:59:39Z",
+        "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not."
+      },
       {
         "title": "New Forest not split in new councils' reorganisation plan",
         "url": "https://www.bbc.co.uk/news/articles/cwlyme8k8kmno?at_medium=RSS&at_campaign=rss",
@@ -27,13 +117,7 @@
         "summary": "Plaid Cymru's Michael Williams later said he had made \"a most regrettable error\" at the council meeting."
       },
       {
-        "title": "I've stockpiled a lot of water in case of emergency, says Badenoch",
-        "url": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T17:54:14Z",
-        "summary": "Politicians have revealed what they are stockpiling as a government campaign urges households to be prepared for crises."
-      },
-      {
-        "title": "'We'll work for best outcome' say Stormont leaders as budget talks resume",
+        "title": "'We'll work for best outcome' say Stormont leaders in budget talks",
         "url": "https://www.bbc.co.uk/news/articles/crgj3xgv20g6o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-10T17:52:21Z",
         "summary": "Trade union leaders held talks with the Secretary of State over the eight-month stand-off between the government and the Northern Ireland Executive."
@@ -97,90 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-10T14:17:21Z",
         "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar."
-      },
-      {
-        "title": "'Toxic' council faces government intervention",
-        "url": "https://www.bbc.co.uk/news/articles/cmd61p1127d6o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T12:28:14Z",
-        "summary": "Poor councillor behaviour and weak leadership have led to a toxic culture, a government review says."
-      },
-      {
-        "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
-        "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T11:48:21Z",
-        "summary": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills."
-      },
-      {
-        "title": "Minister says wife's \u00a32m stake in tech firm given NHS deal was declared correctly",
-        "url": "https://www.bbc.co.uk/news/articles/ckz745e7z2g9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T11:26:41Z",
-        "summary": "Stephen Kinnock says he properly declared \u00a32m in shares his wife reportedly owns."
-      },
-      {
-        "title": "Tax rebates to help councils clear up illegal waste sites",
-        "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T11:10:54Z",
-        "summary": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime."
-      },
-      {
-        "title": "What we know about Burnham's meetings with Man City",
-        "url": "https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T10:55:39Z",
-        "summary": "The number of meetings Andy Burnham had with the scandal-hit club may be about to become clear."
-      },
-      {
-        "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-        "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T10:26:20Z",
-        "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'."
-      },
-      {
-        "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-        "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T10:18:59Z",
-        "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared."
-      },
-      {
-        "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-        "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T08:18:07Z",
-        "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May."
-      },
-      {
-        "title": "Labour MP reinstated after Covid loan probe",
-        "url": "https://www.bbc.co.uk/news/articles/ck3rg25wd155o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T07:20:17Z",
-        "summary": "MP Perran Moon says he faced a \"tough couple of months\" after being suspended by the Labour Party."
-      },
-      {
-        "title": "Restore councillor raised concerns about antisemitism in party while trying to defect",
-        "url": "https://www.bbc.co.uk/news/articles/cqe87pkxd226o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T06:10:03Z",
-        "summary": "The Bridgend councillor made the comments in an email seeking to rejoin Reform UK."
-      },
-      {
-        "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-        "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T06:07:39Z",
-        "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\"."
-      },
-      {
-        "title": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
-        "url": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-09T21:52:36Z",
-        "summary": "The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup."
-      },
-      {
-        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-09T21:02:37Z",
-        "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
-      },
-      {
-        "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-        "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-09T19:25:51Z",
-        "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
       }
     ],
     "saudi": [
@@ -205,10 +205,34 @@
     ],
     "us": [
       {
-        "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-        "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T18:01:01Z",
-        "summary": "Canada is the only G7 nation without its own dedicate foreign spy service, and has relied on intelligence collected from allies like the UK and the US."
+        "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T02:42:20Z",
+        "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+      },
+      {
+        "title": "Don McLean, singer of American Pie, dies at 81",
+        "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T01:06:31Z",
+        "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81."
+      },
+      {
+        "title": "What to know about the new US ban on popular hemp products",
+        "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T00:50:27Z",
+        "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect."
+      },
+      {
+        "title": "Looking back at the career of American Pie singer Don McLean",
+        "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T22:16:10Z",
+        "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81."
+      },
+      {
+        "title": "President Trump is now an FBI Special Agent. What does that mean?",
+        "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T18:59:39Z",
+        "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not."
       },
       {
         "title": "US inflation steady at 3.7% - here's what is happening with prices",
@@ -223,12 +247,6 @@
         "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours."
       },
       {
-        "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-09T21:02:37Z",
-        "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
-      },
-      {
         "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
         "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-09T19:12:42Z",
@@ -241,12 +259,6 @@
         "summary": "Migrants sent to the Central African Republic tell the BBC they have been stranded without any identity documents."
       },
       {
-        "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-        "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-08T22:09:55Z",
-        "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC."
-      },
-      {
         "title": "AOC puts White House ambitions on hold with safer bet on Senate run",
         "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-08T20:07:00Z",
@@ -256,6 +268,90 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "UK economy stalls in October but overall growth robust",
+        "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T09:00:30Z",
+        "summary": "The economy failed to grow in October, which was weaker than analysts had expected."
+      },
+      {
+        "title": "RAF enlists AI and lasers in \u00a33.85bn Typhoon fighter jet maintenance deal",
+        "url": "https://www.bbc.co.uk/news/articles/c5m2lj1e89pwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T06:17:49Z",
+        "summary": "The MoD says the 10-year contract with BAE Systems will support 750 jobs at RAF Lossiemouth and Coningsby, as well as 450 jobs at other sites."
+      },
+      {
+        "title": "Cubans' mental health at breaking point as US blockade bites",
+        "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T06:03:06Z",
+        "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis."
+      },
+      {
+        "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T04:22:31Z",
+        "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump."
+      },
+      {
+        "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+        "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T03:11:04Z",
+        "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami."
+      },
+      {
+        "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T02:42:20Z",
+        "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+      },
+      {
+        "title": "Chris Mason: Five big moments for PM before Christmas break",
+        "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T01:53:50Z",
+        "summary": "The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week."
+      },
+      {
+        "title": "More than \u00a39bn lost to Covid fraud still to be recovered, MPs warn",
+        "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T01:34:21Z",
+        "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts."
+      },
+      {
+        "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+        "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T00:57:03Z",
+        "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images"
+      },
+      {
+        "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T00:42:04Z",
+        "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week."
+      },
+      {
+        "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+        "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T23:43:05Z",
+        "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market."
+      },
+      {
+        "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+        "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T22:12:55Z",
+        "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country."
+      },
+      {
+        "title": "Construction jobs shielded as visa rules tightened further",
+        "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T19:49:11Z",
+        "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes."
+      },
+      {
+        "title": "President Trump is now an FBI Special Agent. What does that mean?",
+        "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T18:59:39Z",
+        "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not."
+      },
       {
         "title": "New Forest not split in new councils' reorganisation plan",
         "url": "https://www.bbc.co.uk/news/articles/cwlyme8k8kmno?at_medium=RSS&at_campaign=rss",
@@ -3171,90 +3267,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cq5yny4nl2d3o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-10T09:40:31Z",
         "summary": "The president says the US is keeping \"status quo\" with Iran but remains \u201clocked and loaded\u201d should the situation change."
-      },
-      {
-        "title": "Watch: Man smashes Chinese government building with excavator",
-        "url": "https://www.bbc.co.uk/news/videos/ckp8g8p4myv8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-10T09:37:15Z",
-        "summary": "Police say they have detained a 47-year-old suspect and no one was injured in the incident."
-      },
-      {
-        "title": "Phones to be banned from pupils' bags or pockets under stricter rules for schools in England",
-        "url": "https://www.bbc.co.uk/news/articles/c51kdk422w8jo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-10T09:25:03Z",
-        "summary": "The government says it is strengthening its guidance for schools in England, which came into force in June."
-      },
-      {
-        "title": "Hundreds more offenders leaving jail on Tuesday",
-        "url": "https://www.bbc.co.uk/news/articles/c51kdk8z7ym3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-10T08:44:59Z",
-        "summary": "At least 1,350 offenders have been released from jail early under the scheme so far."
-      },
-      {
-        "title": "Australia considers criminal penalties for rogue AI in wake of OpenAI hack",
-        "url": "https://www.bbc.co.uk/news/articles/cmp3g37l566po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-10T05:22:39Z",
-        "summary": "AI safety regulator will also be created after a rogue OpenAI agent hacked government websites."
-      },
-      {
-        "title": "Trump says FBI investigating Nvidia boss's affair with alleged Chinese spy",
-        "url": "https://www.bbc.co.uk/news/articles/cqg7x7dpvym8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-10T01:44:53Z",
-        "summary": "The US president said he spoke with Jensen Huang on Monday and asked him about the affair with the alleged spy."
-      },
-      {
-        "title": "Dana White declines Trump\u2019s offer to be White House press secretary",
-        "url": "https://www.bbc.co.uk/news/videos/cwm2328pyy1jo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-09T22:46:27Z",
-        "summary": "In a social media post over the weekend, the president asked the UFC boss to take over the role, but later said he was \"having a little fun\"."
-      },
-      {
-        "title": "Republican congressman to force impeachment vote on Defence Secretary Hegseth",
-        "url": "https://www.bbc.co.uk/news/articles/cwr5y58jjp8ro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-09T19:39:33Z",
-        "summary": "The effort will likely fail, but Representative Thomas Massie wants to push Trump to fire Hegseth before Democrats can launch their own impeachment process."
-      },
-      {
-        "title": "How a civil servant got away with juggling five jobs for so long",
-        "url": "https://www.bbc.co.uk/news/articles/cw1m4d8vjvppo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-09T18:40:31Z",
-        "summary": "Kashim Chowdhury has been convicted of fraud after pocketing \u00a3284,000 of taxpayers' money over three years."
-      },
-      {
-        "title": "Why are hundreds of prisoners being released early?",
-        "url": "https://www.bbc.co.uk/news/articles/cp3rxlyz6w3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-09T16:51:40Z",
-        "summary": "More people going to prison, and for longer, is why governments including the current one have had to release prisoners early."
-      },
-      {
-        "title": "Action on energy costs is my overriding aim, says Fahnbulleh",
-        "url": "https://www.bbc.co.uk/news/articles/cmz7x7q7q8vvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-09T16:01:19Z",
-        "summary": "The energy secretary says reducing bills is key to maintaining public support for climate action."
-      },
-      {
-        "title": "Man jailed over racist Badenoch death threats",
-        "url": "https://www.bbc.co.uk/news/articles/c5n494x9kgp0o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-09T13:06:31Z",
-        "summary": "Kieran Kyle sent emails to the Tory party leader in which he made racist references, a court hears."
-      },
-      {
-        "title": "Government's EV targets expected to be reduced this week",
-        "url": "https://www.bbc.co.uk/news/articles/cqkg5g2970epo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-09T09:24:03Z",
-        "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
-      },
-      {
-        "title": "Trump says he was 'kidding' about Dana White press secretary offer",
-        "url": "https://www.bbc.co.uk/news/articles/ck0j0j87959eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-09T08:49:17Z",
-        "summary": "The president told the Ultimate Fighting Championship boss to \"please take the job\" in a Truth Social post on Saturday."
-      },
-      {
-        "title": "'Time is up': Minister warns media industry to take abuse seriously in wake of Brand case",
-        "url": "https://www.bbc.co.uk/news/articles/ckn9r0zd0ynwo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-09T02:34:09Z",
-        "summary": "Lisa Nandy tells the BBC \"many people\" in the media industry have come forward to her."
       }
     ],
     "saudi": [
@@ -3458,6 +3470,36 @@
       }
     ],
     "us": [
+      {
+        "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T02:42:20Z",
+        "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+      },
+      {
+        "title": "Don McLean, singer of American Pie, dies at 81",
+        "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T01:06:31Z",
+        "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81."
+      },
+      {
+        "title": "What to know about the new US ban on popular hemp products",
+        "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-11T00:50:27Z",
+        "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect."
+      },
+      {
+        "title": "Looking back at the career of American Pie singer Don McLean",
+        "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T22:16:10Z",
+        "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81."
+      },
+      {
+        "title": "President Trump is now an FBI Special Agent. What does that mean?",
+        "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-10T18:59:39Z",
+        "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not."
+      },
       {
         "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
         "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
