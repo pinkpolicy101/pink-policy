@@ -1,18 +1,36 @@
 {
-  "generated_at": "2026-12-12T18:07:28.864640Z",
+  "generated_at": "2026-12-13T07:32:42.730710Z",
   "articles": {
     "world": [
       {
+        "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+        "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-13T04:13:21Z",
+        "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
+      },
+      {
+        "title": "Burnham says plan will address 'social vandalism' of austerity",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-13T03:07:27Z",
+        "summary": "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece."
+      },
+      {
         "title": "Belgium's prime minister resigns after failed budget negotiations",
         "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-12T17:15:24Z",
+        "published_at": "2026-12-12T19:03:04Z",
         "summary": "Bart De Wever quits after months of failed negotiations over the country's budget."
       },
       {
         "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
         "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-12T16:06:32Z",
+        "published_at": "2026-12-12T18:40:53Z",
         "summary": "Former director general Lord Hall backed proposals for a household levy to fund the corporation"
+      },
+      {
+        "title": "Senate passes funding bill to avert US government shutdown",
+        "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-12T18:35:31Z",
+        "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\"."
       },
       {
         "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
@@ -43,18 +61,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-12T06:00:06Z",
         "summary": "The prime minister is due to set out his long-term vision for the country next week."
-      },
-      {
-        "title": "Senate passes funding bill to avert US government shutdown",
-        "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-12T03:54:14Z",
-        "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
-      },
-      {
-        "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
-        "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-12T03:26:49Z",
-        "summary": "Peter Obi races for president with a fractured movement and a country under economic strain."
       },
       {
         "title": "MP Sultana quits Your Party she founded with Corbyn",
@@ -175,12 +181,6 @@
         "url": "https://www.bbc.co.uk/news/videos/ckq6e18jj8q7o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-10T18:20:20Z",
         "summary": "Stephen Kinnock says he properly declared \u00a32m in shares his wife reportedly owns."
-      },
-      {
-        "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
-        "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T17:51:01Z",
-        "summary": "It marks the first time the UK has used a blanket visa suspension against an entire country - the Home Office says it is in response to the Eritrean government's refusal to \"take back criminals and failed asylum seekers\"."
       }
     ],
     "saudi": [
@@ -205,10 +205,16 @@
     ],
     "us": [
       {
+        "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+        "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-13T00:13:23Z",
+        "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+      },
+      {
         "title": "Senate passes funding bill to avert US government shutdown",
         "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-12T03:54:14Z",
-        "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+        "published_at": "2026-12-12T18:35:31Z",
+        "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\"."
       },
       {
         "title": "What does Israel's new leader mean for the US and Trump?",
@@ -274,6 +280,18 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+        "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-13T04:13:21Z",
+        "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
+      },
+      {
+        "title": "Burnham says plan will address 'social vandalism' of austerity",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-13T03:07:27Z",
+        "summary": "Ahead of the release of his 10-year plan on Thursday, the prime minister gives some details in an opinion piece."
+      },
       {
         "title": "Belgium's prime minister resigns after failed budget negotiations",
         "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
@@ -3261,18 +3279,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cwvg25nypmrvo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-11T17:44:32Z",
         "summary": "Protests are also expected in the biggest cities less than three weeks before Spaniards vote in parliamentary elections."
-      },
-      {
-        "title": "Reform boycotts Senedd after member banned for saying white people are being replaced",
-        "url": "https://www.bbc.co.uk/news/articles/cm15egny92lvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-11T17:32:44Z",
-        "summary": "Party members withdrew from most of Wednesday's Senedd proceedings over Joe Martin's speaking ban."
-      },
-      {
-        "title": "US Treasury Secretary Scott Bessent relocated after alleged Iranian threats",
-        "url": "https://www.bbc.co.uk/news/articles/cqr7gr0010r2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-11T16:45:11Z",
-        "summary": "Bessent is now one of several Trump administration officials to live on military bases due to safety concerns."
       }
     ],
     "saudi": [
@@ -3476,6 +3482,12 @@
       }
     ],
     "us": [
+      {
+        "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+        "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-13T00:13:23Z",
+        "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+      },
       {
         "title": "Senate passes funding bill to avert US government shutdown",
         "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
