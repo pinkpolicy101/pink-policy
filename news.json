@@ -1,18 +1,120 @@
 {
-  "generated_at": "2026-12-14T10:43:37.624355Z",
+  "generated_at": "2026-12-15T07:58:20.358609Z",
   "articles": {
     "world": [
+      {
+        "title": "Dangerous AI incident could be weeks aways, warns PM",
+        "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T07:53:54Z",
+        "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami."
+      },
+      {
+        "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+        "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T07:53:08Z",
+        "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality."
+      },
+      {
+        "title": "Stories of social care failings enough to make blood boil, says government review",
+        "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T07:03:36Z",
+        "summary": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul."
+      },
+      {
+        "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
+        "url": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T05:50:23Z",
+        "summary": "A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason."
+      },
+      {
+        "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+        "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T02:18:29Z",
+        "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month."
+      },
+      {
+        "title": "Judge throws out classified leak case against former FBI boss James Comey",
+        "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T02:06:56Z",
+        "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled."
+      },
+      {
+        "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+        "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T00:57:29Z",
+        "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia."
+      },
+      {
+        "title": "Equality body says it will not take action against Greens over 'Zionism is racism' motion",
+        "url": "https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T00:47:19Z",
+        "summary": "The Equality and Human Rights Commission say the party has taken steps to prevent discrimination."
+      },
+      {
+        "title": "How India became the world's 'protest capital'",
+        "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T00:31:52Z",
+        "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists."
+      },
+      {
+        "title": "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
+        "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T23:08:01Z",
+        "summary": "Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government."
+      },
+      {
+        "title": "UK electric vehicle sales target to be cut by government",
+        "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T22:02:39Z",
+        "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
+      },
+      {
+        "title": "Diplomacy and Trump branding collide at G20 summit",
+        "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T21:38:18Z",
+        "summary": "The annual G20 Summit is taking place at the US president\u2019s South Florida golf resort, Trump National Doral Miami."
+      },
+      {
+        "title": "Ex-MP's face 'turned evil' before alleged groping",
+        "url": "https://www.bbc.co.uk/news/articles/cq1mdvkr0ekdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T19:46:27Z",
+        "summary": "Conor McGinn, 42, is accused of grabbing a junior colleague's breasts, bottom and crotch in 2022."
+      },
+      {
+        "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+        "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T19:37:42Z",
+        "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed."
+      },
+      {
+        "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+        "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T18:06:30Z",
+        "summary": "Violence has also raised concerns ahead of the January 2027 presidential election."
+      },
+      {
+        "title": "Burnham says he would never ditch the pound in future EU reset",
+        "url": "https://www.bbc.co.uk/news/articles/cmn80ep4eyx5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T17:07:51Z",
+        "summary": "Burnham said his 10 year plan will lay out the \"next stage\" of Britain's relationship with the EU."
+      },
+      {
+        "title": "'No squeamishness' in grooming gangs inquiry, says chairwoman",
+        "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T16:37:46Z",
+        "summary": "Baroness Anne Longfield warns that similar abuse is \"still happening now\" as the inquiry holds its first hearing."
+      },
+      {
+        "title": "UK must build more data centres to support AI, says ex-PM Blair",
+        "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T15:57:56Z",
+        "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal."
+      },
       {
         "title": "Burnham in Miami: the PM's strategy with Russia",
         "url": "https://www.bbc.co.uk/news/videos/cq772037jvz8o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-14T10:25:59Z",
         "summary": "Andy Burnham has said he will call out Vladimir Putin and not walk out of meetings at the G20 summit attended remotely by Russia's president, having \"thought carefully about this\"."
-      },
-      {
-        "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
-        "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T10:00:36Z",
-        "summary": "Violence has also raised concerns ahead of the January 2027 presidential election."
       },
       {
         "title": "Burnham says he will call out Putin if he joins G20 via video",
@@ -21,34 +123,10 @@
         "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
       },
       {
-        "title": "Trump to host new Israeli PM in Florida next week",
-        "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T05:17:58Z",
-        "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday."
-      },
-      {
-        "title": "Survivors to address grooming gangs inquiry as public hearings begin",
-        "url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T02:09:48Z",
-        "summary": "The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part."
-      },
-      {
         "title": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
         "url": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-14T01:44:41Z",
         "summary": "The group argue the Duke of Sussex's protection should be considered as he is \"one of the most recognisable people in the world\"."
-      },
-      {
-        "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-        "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T01:08:02Z",
-        "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\"."
-      },
-      {
-        "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-        "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T00:28:12Z",
-        "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future."
       },
       {
         "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
@@ -67,12 +145,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-13T19:18:57Z",
         "summary": "No 10 says next week's blueprint will detail new powers for councils to tax empty shops, and plans for more libraries."
-      },
-      {
-        "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-        "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-13T18:45:13Z",
-        "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\"."
       },
       {
         "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
@@ -109,78 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-11T22:00:53Z",
         "summary": "The action could affect a range of driving tests although theory tests will go ahead as normal."
-      },
-      {
-        "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-        "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T19:32:10Z",
-        "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns."
-      },
-      {
-        "title": "Labour Party systems offline over weekend after data hack",
-        "url": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T18:21:16Z",
-        "summary": "The Information Commissioner's Office (ICO) confirmed Labour has made a formal report of a data breach."
-      },
-      {
-        "title": "No decision has been made on BBC funding yet, says Burnham",
-        "url": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T18:06:30Z",
-        "summary": "The prime minister tells the BBC he wants to find a solution that maximises public support for the corporation."
-      },
-      {
-        "title": "Women rough sleepers should be offered suitable places, says minister",
-        "url": "https://www.bbc.co.uk/news/articles/c893r2z3e0y0o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T15:39:59Z",
-        "summary": "The homelessness minister says support must be \"meaningful\", after a charity warned of \"pointless\" offers."
-      },
-      {
-        "title": "Reform UK council would fight 'tooth and nail' against 'BBC tax'",
-        "url": "https://www.bbc.co.uk/news/articles/cmy5xvz6yzp6o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T14:44:36Z",
-        "summary": "Reform-run council looks at legal action over future BBC funding option."
-      },
-      {
-        "title": "NHS contract with Palantir to cost three times original estimate",
-        "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T13:44:53Z",
-        "summary": "The original estimate was \u00a3163m over five years until 2029, but the NHS now expects to spend \u00a3570m."
-      },
-      {
-        "title": "Councillor quits Restore a day after backing party",
-        "url": "https://www.bbc.co.uk/news/articles/cmeq4d39l9ddo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T13:09:53Z",
-        "summary": "Owain Clatworthy had publicly backed Restore after it emerged he had tried to defect to Reform UK."
-      },
-      {
-        "title": "UK economy stalls in October but overall growth robust",
-        "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T10:07:51Z",
-        "summary": "The economy failed to grow in October, which was weaker than analysts had expected."
-      },
-      {
-        "title": "I've stockpiled a lot of water in case of emergency, says Badenoch",
-        "url": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T08:48:47Z",
-        "summary": "Politicians have revealed what they are stockpiling as a government campaign urges households to be prepared for crises."
-      },
-      {
-        "title": "RAF enlists AI and lasers in \u00a33.85bn Typhoon fighter jet maintenance deal",
-        "url": "https://www.bbc.co.uk/news/articles/c5m2lj1e89pwo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T06:17:49Z",
-        "summary": "The MoD says the 10-year contract with BAE Systems will support 750 jobs at RAF Lossiemouth and Coningsby, as well as 450 jobs at other sites."
-      },
-      {
-        "title": "Chris Mason: Five big moments for PM before Christmas break",
-        "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T01:53:50Z",
-        "summary": "The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week."
-      },
-      {
-        "title": "More than \u00a39bn lost to Covid fraud still to be recovered, MPs warn",
-        "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T01:34:21Z",
-        "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts."
       }
     ],
     "saudi": [
@@ -205,6 +205,30 @@
     ],
     "us": [
       {
+        "title": "US signs trade deals with Vietnam and India at G20",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T04:05:57Z",
+        "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace."
+      },
+      {
+        "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+        "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T23:16:22Z",
+        "summary": "The court turned away cases arguing laws in Louisiana and Texas violated the US Constitution."
+      },
+      {
+        "title": "Diplomacy and Trump branding collide at G20 summit",
+        "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T21:38:18Z",
+        "summary": "The annual G20 Summit is taking place at the US president\u2019s South Florida golf resort, Trump National Doral Miami."
+      },
+      {
+        "title": "'Agency' is Merriam-Webster's word of the year - what does it mean?",
+        "url": "https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T14:20:27Z",
+        "summary": "As AI technology reaches new heights, agency is now an ability that humans share with machines, US linguists say."
+      },
+      {
         "title": "Anthropic boss says 'we don't know how' AI models work",
         "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-14T04:45:19Z",
@@ -221,12 +245,6 @@
         "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-13T04:13:21Z",
         "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
-      },
-      {
-        "title": "Senate passes funding bill to avert US government shutdown",
-        "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-12T18:35:31Z",
-        "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\"."
       },
       {
         "title": "What does Israel's new leader mean for the US and Trump?",
@@ -268,6 +286,102 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Dangerous AI incident could be weeks aways, warns PM",
+        "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T07:53:54Z",
+        "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami."
+      },
+      {
+        "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+        "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T07:53:08Z",
+        "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality."
+      },
+      {
+        "title": "Stories of social care failings enough to make blood boil, says government review",
+        "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T07:03:36Z",
+        "summary": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul."
+      },
+      {
+        "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
+        "url": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T05:50:23Z",
+        "summary": "A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason."
+      },
+      {
+        "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+        "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T02:18:29Z",
+        "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month."
+      },
+      {
+        "title": "Judge throws out classified leak case against former FBI boss James Comey",
+        "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T02:06:56Z",
+        "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled."
+      },
+      {
+        "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+        "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T00:57:29Z",
+        "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia."
+      },
+      {
+        "title": "Equality body says it will not take action against Greens over 'Zionism is racism' motion",
+        "url": "https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T00:47:19Z",
+        "summary": "The Equality and Human Rights Commission say the party has taken steps to prevent discrimination."
+      },
+      {
+        "title": "How India became the world's 'protest capital'",
+        "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T00:31:52Z",
+        "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists."
+      },
+      {
+        "title": "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
+        "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T23:08:01Z",
+        "summary": "Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government."
+      },
+      {
+        "title": "UK electric vehicle sales target to be cut by government",
+        "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T22:02:39Z",
+        "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
+      },
+      {
+        "title": "Diplomacy and Trump branding collide at G20 summit",
+        "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T21:38:18Z",
+        "summary": "The annual G20 Summit is taking place at the US president\u2019s South Florida golf resort, Trump National Doral Miami."
+      },
+      {
+        "title": "Ex-MP's face 'turned evil' before alleged groping",
+        "url": "https://www.bbc.co.uk/news/articles/cq1mdvkr0ekdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T19:46:27Z",
+        "summary": "Conor McGinn, 42, is accused of grabbing a junior colleague's breasts, bottom and crotch in 2022."
+      },
+      {
+        "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+        "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T19:37:42Z",
+        "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed."
+      },
+      {
+        "title": "Burnham says he would never ditch the pound in future EU reset",
+        "url": "https://www.bbc.co.uk/news/articles/cmn80ep4eyx5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T17:07:51Z",
+        "summary": "Burnham said his 10 year plan will lay out the \"next stage\" of Britain's relationship with the EU."
+      },
+      {
+        "title": "UK must build more data centres to support AI, says ex-PM Blair",
+        "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T15:57:56Z",
+        "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal."
+      },
       {
         "title": "Burnham in Miami: the PM's strategy with Russia",
         "url": "https://www.bbc.co.uk/news/videos/cq772037jvz8o?at_medium=RSS&at_campaign=rss",
@@ -3171,102 +3285,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6p3ew5e4d70o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-13T07:33:10Z",
         "summary": "The decision comes while a review of the use of the devices in the Senedd takes place."
-      },
-      {
-        "title": "Young, Welsh and into politics - but with different views on independence",
-        "url": "https://www.bbc.co.uk/news/articles/ckvgdd9p7171o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T06:25:49Z",
-        "summary": "A body has been set up to consider the case for Welsh independence as well as more devolved powers."
-      },
-      {
-        "title": "Youth scheme branded 'failure' over success rate",
-        "url": "https://www.bbc.co.uk/news/articles/c6zjrygynpgzo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T06:18:18Z",
-        "summary": "Under half of those on the youth schemes took up work, education or training in London, new data suggests."
-      },
-      {
-        "title": "Firm offers to fake artworks for wealthy migrants seeking UK 'talent' visas - BBC investigation",
-        "url": "https://www.bbc.co.uk/news/articles/cmkgdw24l1kdo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T06:00:44Z",
-        "summary": "Going undercover to expose an elaborate fraud aimed at obtaining fast-track settlement for wealthy migrants."
-      },
-      {
-        "title": "Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking giant into turmoil",
-        "url": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T02:39:00Z",
-        "summary": "US lawmakers now want to question him over whether one of his alleged relationships was with a Chinese spy."
-      },
-      {
-        "title": "Zelensky welcomes US bringing Europe into Russia-Ukraine peace talks",
-        "url": "https://www.bbc.co.uk/news/articles/ckn80j9jv3jxo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T02:01:35Z",
-        "summary": "The Ukrainian president says it makes sense for European leaders to be involved as Ukraine hopes to eventually join the EU."
-      },
-      {
-        "title": "Burnham says 'win-win' deal can be agreed between UK and EU",
-        "url": "https://www.bbc.co.uk/news/articles/cm2l5n07l87vo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T01:17:58Z",
-        "summary": "The prime minister says the deal could be \"more like the Brexit people thought they were voting for\" in 2016."
-      },
-      {
-        "title": "The school where white working-class pupils defy the odds",
-        "url": "https://www.bbc.co.uk/news/articles/cm369259g0j2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T00:53:49Z",
-        "summary": "Politicians are worried about the outcomes of white, working-class pupils. But one school in Sunderland seems to have defied gravity"
-      },
-      {
-        "title": "Why midterm vote-counting is taking so long in America's largest state",
-        "url": "https://www.bbc.co.uk/news/articles/cqly4ljvr4pjo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T00:35:05Z",
-        "summary": "Alaskans are still waiting for the full results, including in the close Senate race between Republican Dan Sullivan and Democrat Mary Peltola."
-      },
-      {
-        "title": "Young, Welsh and torn on independence",
-        "url": "https://www.bbc.co.uk/news/videos/cm702j0gp5v2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-12T22:55:29Z",
-        "summary": "A body has been set up to consider the case for Welsh independence as well as more devolved powers."
-      },
-      {
-        "title": "Military base asylum plans granted planning approval",
-        "url": "https://www.bbc.co.uk/news/articles/c58j4798874go?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-12T22:16:34Z",
-        "summary": "The Home Office's application to house up to 1,256 men at the site near Bicester was fast-tracked."
-      },
-      {
-        "title": "US envoys meet Zelensky in Dublin after talks with Putin in Moscow",
-        "url": "https://www.bbc.co.uk/news/articles/cwrkgmymk55zo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-12T21:00:42Z",
-        "summary": "US envoy Steve Witkoff says President Putin has agreed to European negotiators joining the next round of Ukraine talks."
-      },
-      {
-        "title": "Can Burnham avoid another Labour welfare rebellion?",
-        "url": "https://www.bbc.co.uk/news/articles/c95y100nrm41o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-12T18:21:38Z",
-        "summary": "Any revolt among MPs is likely to be smaller than the one that badly damaged Keir Starmer's government."
-      },
-      {
-        "title": "Some childhood offenders may no longer have to reveal convictions to employers",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy0e44pjgdo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-12T17:24:48Z",
-        "summary": "The proposals would change how crimes committed by children are disclosed to bosses in England and Wales."
-      },
-      {
-        "title": "Parliament date set for 'summer of sex' debate",
-        "url": "https://www.bbc.co.uk/news/articles/ckjwjd39nyn3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-12T17:02:58Z",
-        "summary": "South Derbyshire MP Samantha Niblett is campaigning for lifelong sex education."
-      },
-      {
-        "title": "Eight killed in Colombian air strike targeting Gulf Clan gang",
-        "url": "https://www.bbc.co.uk/news/articles/crgj3v3z10dno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-12T13:58:49Z",
-        "summary": "A suspected gang leader considered a \"priority target\" was among those killed, the Colombian president says."
-      },
-      {
-        "title": "MPs urge Labour ministers to get on with trophy hunting ban",
-        "url": "https://www.bbc.co.uk/news/articles/ckdd17m79yldo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-12T12:48:37Z",
-        "summary": "It has been over two years since Labour promised to ban imports of the parts of animals hunted for sport."
       }
     ],
     "saudi": [
@@ -3470,6 +3488,30 @@
       }
     ],
     "us": [
+      {
+        "title": "US signs trade deals with Vietnam and India at G20",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T04:05:57Z",
+        "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace."
+      },
+      {
+        "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+        "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T23:16:22Z",
+        "summary": "The court turned away cases arguing laws in Louisiana and Texas violated the US Constitution."
+      },
+      {
+        "title": "Diplomacy and Trump branding collide at G20 summit",
+        "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T21:38:18Z",
+        "summary": "The annual G20 Summit is taking place at the US president\u2019s South Florida golf resort, Trump National Doral Miami."
+      },
+      {
+        "title": "'Agency' is Merriam-Webster's word of the year - what does it mean?",
+        "url": "https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T14:20:27Z",
+        "summary": "As AI technology reaches new heights, agency is now an ability that humans share with machines, US linguists say."
+      },
       {
         "title": "Anthropic boss says 'we don't know how' AI models work",
         "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
