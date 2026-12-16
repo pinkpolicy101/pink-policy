@@ -1,12 +1,96 @@
 {
-  "generated_at": "2026-12-15T07:58:20.358609Z",
+  "generated_at": "2026-12-16T03:43:14.828717Z",
   "articles": {
     "world": [
       {
-        "title": "Dangerous AI incident could be weeks aways, warns PM",
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T02:34:59Z",
+        "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+      },
+      {
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T01:44:27Z",
+        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
+      },
+      {
+        "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T22:17:57Z",
+        "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador."
+      },
+      {
+        "title": "Scottish government opposes BBC licence fee council tax add-on",
+        "url": "https://www.bbc.co.uk/news/articles/c9e85l110dj1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T18:48:41Z",
+        "summary": "Deputy First Minister Jenny Gilruth and Culture Secretary M\u00e0iri McAllan said the plans would \"cut across\" Scottish Parliament responsibilities."
+      },
+      {
+        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T18:22:58Z",
+        "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
+      },
+      {
+        "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T17:00:53Z",
+        "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\"."
+      },
+      {
+        "title": "Belgium confirms raids on houses linked to DR Congo president",
+        "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T16:49:17Z",
+        "summary": "Nine relatives of F\u00e9lix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied."
+      },
+      {
+        "title": "Israel and EU's top diplomats promise to repair strained relations",
+        "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T14:46:47Z",
+        "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank."
+      },
+      {
+        "title": "UK electric vehicle sales target to be cut by government",
+        "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T13:31:51Z",
+        "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
+      },
+      {
+        "title": "Dangerous AI incident could be weeks away, warns PM",
         "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T07:53:54Z",
+        "published_at": "2026-12-15T13:21:46Z",
         "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami."
+      },
+      {
+        "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+        "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T11:32:52Z",
+        "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice."
+      },
+      {
+        "title": "Top court asks for Air India crash report to be submitted confidentially",
+        "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T11:29:12Z",
+        "summary": "Global standards on aircraft accident investigations require countries to make reports public."
+      },
+      {
+        "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+        "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T10:02:22Z",
+        "summary": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report."
+      },
+      {
+        "title": "Grieving woman's fight for law change after sister killed in crash reaches parliament",
+        "url": "https://www.bbc.co.uk/news/articles/ckyvdzz1lr2lo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T09:53:03Z",
+        "summary": "Sophie Brimble, 20, was killed in 2017 when her boyfriend Jay Bayliss crashed the car while racing."
+      },
+      {
+        "title": "Equality body says it will not take action against Greens over 'Zionism is racism' motion",
+        "url": "https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T09:32:19Z",
+        "summary": "The Equality and Human Rights Commission say the party has taken steps to prevent discrimination."
       },
       {
         "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
@@ -15,28 +99,10 @@
         "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality."
       },
       {
-        "title": "Stories of social care failings enough to make blood boil, says government review",
-        "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T07:03:36Z",
-        "summary": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul."
-      },
-      {
         "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
         "url": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-15T05:50:23Z",
         "summary": "A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason."
-      },
-      {
-        "title": "Guterres laments deepening conflict and division in farewell to United Nations",
-        "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T02:18:29Z",
-        "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month."
-      },
-      {
-        "title": "Judge throws out classified leak case against former FBI boss James Comey",
-        "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T02:06:56Z",
-        "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled."
       },
       {
         "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
@@ -45,28 +111,16 @@
         "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia."
       },
       {
-        "title": "Equality body says it will not take action against Greens over 'Zionism is racism' motion",
-        "url": "https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T00:47:19Z",
-        "summary": "The Equality and Human Rights Commission say the party has taken steps to prevent discrimination."
-      },
-      {
         "title": "How India became the world's 'protest capital'",
         "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-15T00:31:52Z",
         "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists."
       },
       {
-        "title": "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
+        "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
         "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-14T23:08:01Z",
-        "summary": "Aapple Wong is now suing the boy, his parents, school officials and the Malaysian government."
-      },
-      {
-        "title": "UK electric vehicle sales target to be cut by government",
-        "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T22:02:39Z",
-        "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
+        "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government."
       },
       {
         "title": "Diplomacy and Trump branding collide at G20 summit",
@@ -85,12 +139,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-14T19:37:42Z",
         "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed."
-      },
-      {
-        "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-        "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T18:06:30Z",
-        "summary": "Violence has also raised concerns ahead of the January 2027 presidential election."
       },
       {
         "title": "Burnham says he would never ditch the pound in future EU reset",
@@ -133,54 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-13T22:00:49Z",
         "summary": "The government is due to set out its preferred funding model in a white paper that could overhaul the \u00a3180-a year licence fee."
-      },
-      {
-        "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
-        "url": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-13T21:00:24Z",
-        "summary": "The PM says he has acted with \"full transparency\" in declaring the events he attended during his time as Mayor of Greater Manchester."
-      },
-      {
-        "title": "Ten-year plan will repair 'social vandalism' of austerity, says PM",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-13T19:18:57Z",
-        "summary": "No 10 says next week's blueprint will detail new powers for councils to tax empty shops, and plans for more libraries."
-      },
-      {
-        "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
-        "url": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-13T12:13:30Z",
-        "summary": "The prime minister released a list of 54 events and meetings involving figures from the club on Friday"
-      },
-      {
-        "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
-        "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-12T18:40:53Z",
-        "summary": "Former director general Lord Hall backed proposals for a household levy to fund the corporation"
-      },
-      {
-        "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-        "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-12T08:06:20Z",
-        "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\"."
-      },
-      {
-        "title": "Burnham insists 10-year-plan will show he can face up to decisions",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-12T06:00:06Z",
-        "summary": "The prime minister is due to set out his long-term vision for the country next week."
-      },
-      {
-        "title": "MP Sultana quits Your Party she founded with Corbyn",
-        "url": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T23:31:35Z",
-        "summary": "Coventry South MP Zarah Sultana says she was \"subjected to smears and character assassination\"."
-      },
-      {
-        "title": "Driving tests facing disruption from strike action next week",
-        "url": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T22:00:53Z",
-        "summary": "The action could affect a range of driving tests although theory tests will go ahead as normal."
       }
     ],
     "saudi": [
@@ -205,10 +205,28 @@
     ],
     "us": [
       {
-        "title": "US signs trade deals with Vietnam and India at G20",
-        "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T04:05:57Z",
-        "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace."
+        "title": "US immigration agent charged with murder over Alex Pretti shooting",
+        "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T00:07:01Z",
+        "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests."
+      },
+      {
+        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T18:22:58Z",
+        "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
+      },
+      {
+        "title": "US star Dionne Warwick, 86, announces retirement from performing",
+        "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T11:08:09Z",
+        "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\"."
+      },
+      {
+        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T10:24:52Z",
+        "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
       },
       {
         "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
@@ -221,24 +239,6 @@
         "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-14T21:38:18Z",
         "summary": "The annual G20 Summit is taking place at the US president\u2019s South Florida golf resort, Trump National Doral Miami."
-      },
-      {
-        "title": "'Agency' is Merriam-Webster's word of the year - what does it mean?",
-        "url": "https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T14:20:27Z",
-        "summary": "As AI technology reaches new heights, agency is now an ability that humans share with machines, US linguists say."
-      },
-      {
-        "title": "Anthropic boss says 'we don't know how' AI models work",
-        "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T04:45:19Z",
-        "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS."
-      },
-      {
-        "title": "Journey drummer Deen Castronovo dies aged 62",
-        "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-13T20:10:42Z",
-        "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona."
       },
       {
         "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
@@ -269,23 +269,77 @@
         "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-11T14:55:06Z",
         "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago."
-      },
-      {
-        "title": "Looking back at the career of American Pie singer Don McLean",
-        "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T22:16:10Z",
-        "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81."
-      },
-      {
-        "title": "President Trump is now an FBI Special Agent. What does that mean?",
-        "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-10T18:59:39Z",
-        "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not."
       }
     ]
   },
   "archive": {
     "world": [
+      {
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T02:34:59Z",
+        "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+      },
+      {
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T01:44:27Z",
+        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
+      },
+      {
+        "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T22:17:57Z",
+        "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador."
+      },
+      {
+        "title": "Scottish government opposes BBC licence fee council tax add-on",
+        "url": "https://www.bbc.co.uk/news/articles/c9e85l110dj1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T18:48:41Z",
+        "summary": "Deputy First Minister Jenny Gilruth and Culture Secretary M\u00e0iri McAllan said the plans would \"cut across\" Scottish Parliament responsibilities."
+      },
+      {
+        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T18:22:58Z",
+        "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
+      },
+      {
+        "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T17:00:53Z",
+        "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\"."
+      },
+      {
+        "title": "Belgium confirms raids on houses linked to DR Congo president",
+        "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T16:49:17Z",
+        "summary": "Nine relatives of F\u00e9lix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied."
+      },
+      {
+        "title": "Israel and EU's top diplomats promise to repair strained relations",
+        "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T14:46:47Z",
+        "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank."
+      },
+      {
+        "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+        "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T11:32:52Z",
+        "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice."
+      },
+      {
+        "title": "Top court asks for Air India crash report to be submitted confidentially",
+        "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T11:29:12Z",
+        "summary": "Global standards on aircraft accident investigations require countries to make reports public."
+      },
+      {
+        "title": "Grieving woman's fight for law change after sister killed in crash reaches parliament",
+        "url": "https://www.bbc.co.uk/news/articles/ckyvdzz1lr2lo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T09:53:03Z",
+        "summary": "Sophie Brimble, 20, was killed in 2017 when her boyfriend Jay Bayliss crashed the car while racing."
+      },
       {
         "title": "Dangerous AI incident could be weeks aways, warns PM",
         "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
@@ -3219,72 +3273,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c69vwp09d7vvo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-14T06:00:04Z",
         "summary": "Speaking to the BBC, Alan Milburn also calls for a radical shift in government spending away from benefits for young people."
-      },
-      {
-        "title": "'We'll get home one day' - US travellers impacted by nationwide ground stop",
-        "url": "https://www.bbc.co.uk/news/videos/c893ryz7lw33o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-14T01:47:36Z",
-        "summary": "Passengers throughout the country were impacted over what the Federal Aviation Administration (FAA) describes as \u201csafety and communication issues\u201d."
-      },
-      {
-        "title": "Arrested generals and a threatened VP: President's son fuels Ugandan succession fever",
-        "url": "https://www.bbc.co.uk/news/articles/cmlydy0xw45wo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-14T00:03:52Z",
-        "summary": "The 52-year-old general\u2019s provocative posts and military threats have fuelled rumours of a dynastic succession."
-      },
-      {
-        "title": "New campaign against EU membership launches ahead of UK-EU summit",
-        "url": "https://www.bbc.co.uk/news/articles/c6174l2q99ejo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T21:39:46Z",
-        "summary": "The launch of Stay Out comes as Andy Burnham prepares for talks with European leaders next week."
-      },
-      {
-        "title": "Labour lost its connection with voters, says Welsh leader",
-        "url": "https://www.bbc.co.uk/news/articles/c6jre3q9jjwro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T18:44:11Z",
-        "summary": "On Saturday, Labour will publish a review into its historic election defeat in May\u2019s Senedd election."
-      },
-      {
-        "title": "Tories pay artist for Burnham images after legal threat",
-        "url": "https://www.bbc.co.uk/news/articles/cr5y139wplppo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T18:41:13Z",
-        "summary": "Stanley Chow had threatened to sue the Conservative Party for using his illustrations of the PM."
-      },
-      {
-        "title": "Democratic Senate leader Schumer set to face leadership challenge",
-        "url": "https://www.bbc.co.uk/news/articles/cmy4930jq749o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T15:48:07Z",
-        "summary": "Maryland Senator Van Hollen says \"new leadership\" is needed for Democrats following the party's recent midterm successes."
-      },
-      {
-        "title": "Reform and Tory spokesmen in angry clash over immigration at Piddington",
-        "url": "https://www.bbc.co.uk/news/articles/cr9d7y937n58o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T14:34:21Z",
-        "summary": "Reform's Zia Yusuf and Tory Chris Philp were speaking against converting a former military site into asylum accommodation."
-      },
-      {
-        "title": "Aide to fugitive Ukrainian ex-PM wounded in latest Moscow car bombing",
-        "url": "https://www.bbc.co.uk/news/articles/c5gm3gnwl42eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T13:11:23Z",
-        "summary": "Sergei Zavorotny, now a journalist and commentator, was previously an adviser to Ukrainian ex-prime minister Mykola Azarov."
-      },
-      {
-        "title": "Reform could try to remove Senedd presiding officer over member's speaking ban",
-        "url": "https://www.bbc.co.uk/news/articles/crq5ve0l0416o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T12:41:03Z",
-        "summary": "The party's chief whip says it has not ruled out triggering a no confidence vote in Huw Irranca-Davies."
-      },
-      {
-        "title": "Piddington to bring legal challenge over asylum base plans",
-        "url": "https://www.bbc.co.uk/news/articles/ckzd91jqvm0lo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T10:30:13Z",
-        "summary": "Up to 1,256 men could be housed at the site near Piddington in Oxfordshire under the plans."
-      },
-      {
-        "title": "Smart glasses banned from Welsh Parliament after ruling they could be used for speeches",
-        "url": "https://www.bbc.co.uk/news/articles/c6p3ew5e4d70o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-13T07:33:10Z",
-        "summary": "The decision comes while a review of the use of the devices in the Senedd takes place."
       }
     ],
     "saudi": [
@@ -3488,6 +3476,30 @@
       }
     ],
     "us": [
+      {
+        "title": "US immigration agent charged with murder over Alex Pretti shooting",
+        "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T00:07:01Z",
+        "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests."
+      },
+      {
+        "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T18:22:58Z",
+        "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
+      },
+      {
+        "title": "US star Dionne Warwick, 86, announces retirement from performing",
+        "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T11:08:09Z",
+        "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\"."
+      },
+      {
+        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-15T10:24:52Z",
+        "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
+      },
       {
         "title": "US signs trade deals with Vietnam and India at G20",
         "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
