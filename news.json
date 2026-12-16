@@ -1,30 +1,78 @@
 {
-  "generated_at": "2026-12-16T03:43:14.828717Z",
+  "generated_at": "2026-12-16T14:53:20.722797Z",
   "articles": {
     "world": [
       {
+        "title": "Landlords who fail to fix properties face fast-track seizure",
+        "url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T14:34:08Z",
+        "summary": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday."
+      },
+      {
+        "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T11:21:38Z",
+        "summary": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit."
+      },
+      {
+        "title": "Reform UK would abolish BBC licence fee, says Jenrick",
+        "url": "https://www.bbc.co.uk/news/videos/c9zr5dx58e38o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T11:09:46Z",
+        "summary": "Reform UK says the government's plamns to introduce a \u00a3150 mandatory fee was \"unfair\"."
+      },
+      {
+        "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+        "url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T10:58:13Z",
+        "summary": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety."
+      },
+      {
         "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
         "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T02:34:59Z",
-        "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+        "published_at": "2026-12-16T10:02:36Z",
+        "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
+      },
+      {
+        "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+        "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T09:11:30Z",
+        "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
+      },
+      {
+        "title": "BBC plan 'going to be incredibly unpopular', says former culture secretary",
+        "url": "https://www.bbc.co.uk/news/videos/ckedq3p61x5wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T08:52:31Z",
+        "summary": "Andy Burnham says a mandatory \u00a3150 fee for all UK households will fund the BBC, replacing the \u00a3180 TV licence."
+      },
+      {
+        "title": "Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham",
+        "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T08:18:35Z",
+        "summary": "The prime minister announced a new \u00a3150 funding plan for the BBC that is \u00a330 less than the current licence fee."
+      },
+      {
+        "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+        "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T07:38:40Z",
+        "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda."
+      },
+      {
+        "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+        "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T06:09:13Z",
+        "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons."
+      },
+      {
+        "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+        "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T02:42:29Z",
+        "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close."
       },
       {
         "title": "G20 exposes rifts between Trump and allies on Russia",
         "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-16T01:44:27Z",
         "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
-      },
-      {
-        "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-        "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T22:17:57Z",
-        "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador."
-      },
-      {
-        "title": "Scottish government opposes BBC licence fee council tax add-on",
-        "url": "https://www.bbc.co.uk/news/articles/c9e85l110dj1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T18:48:41Z",
-        "summary": "Deputy First Minister Jenny Gilruth and Culture Secretary M\u00e0iri McAllan said the plans would \"cut across\" Scottish Parliament responsibilities."
       },
       {
         "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
@@ -39,34 +87,10 @@
         "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\"."
       },
       {
-        "title": "Belgium confirms raids on houses linked to DR Congo president",
-        "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T16:49:17Z",
-        "summary": "Nine relatives of F\u00e9lix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied."
-      },
-      {
-        "title": "Israel and EU's top diplomats promise to repair strained relations",
-        "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T14:46:47Z",
-        "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank."
-      },
-      {
         "title": "UK electric vehicle sales target to be cut by government",
         "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-15T13:31:51Z",
         "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
-      },
-      {
-        "title": "Dangerous AI incident could be weeks away, warns PM",
-        "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T13:21:46Z",
-        "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami."
-      },
-      {
-        "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-        "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T11:32:52Z",
-        "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice."
       },
       {
         "title": "Top court asks for Air India crash report to be submitted confidentially",
@@ -123,12 +147,6 @@
         "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government."
       },
       {
-        "title": "Diplomacy and Trump branding collide at G20 summit",
-        "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T21:38:18Z",
-        "summary": "The annual G20 Summit is taking place at the US president\u2019s South Florida golf resort, Trump National Doral Miami."
-      },
-      {
         "title": "Ex-MP's face 'turned evil' before alleged groping",
         "url": "https://www.bbc.co.uk/news/articles/cq1mdvkr0ekdo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-14T19:46:27Z",
@@ -163,24 +181,6 @@
         "url": "https://www.bbc.co.uk/news/videos/cq772037jvz8o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-14T10:25:59Z",
         "summary": "Andy Burnham has said he will call out Vladimir Putin and not walk out of meetings at the G20 summit attended remotely by Russia's president, having \"thought carefully about this\"."
-      },
-      {
-        "title": "Burnham says he will call out Putin if he joins G20 via video",
-        "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T09:15:49Z",
-        "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president."
-      },
-      {
-        "title": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
-        "url": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T01:44:41Z",
-        "summary": "The group argue the Duke of Sussex's protection should be considered as he is \"one of the most recognisable people in the world\"."
-      },
-      {
-        "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
-        "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-13T22:00:49Z",
-        "summary": "The government is due to set out its preferred funding model in a white paper that could overhaul the \u00a3180-a year licence fee."
       }
     ],
     "saudi": [
@@ -195,15 +195,39 @@
         "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-27T06:04:51Z",
         "summary": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them."
-      },
-      {
-        "title": "Why AI fakes are spreading after Saudi skyscraper attack",
-        "url": "https://www.bbc.co.uk/news/videos/cx30gmy6qqn1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-20T17:39:00Z",
-        "summary": "Saudi authorities have warned people not to film or share real pictures or videos of attacks on the Kingdom."
       }
     ],
     "us": [
+      {
+        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T14:30:12Z",
+        "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
+      },
+      {
+        "title": "US soldier denies using secret information to win huge bet on Maduro operation",
+        "url": "https://www.bbc.co.uk/news/articles/crn4keqj112po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T12:36:21Z",
+        "summary": "Lawyers for Gannon Ken Van Dyke, who is accused of insider trading, say he based his bets on public media reports only."
+      },
+      {
+        "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+        "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T02:42:29Z",
+        "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close."
+      },
+      {
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T01:44:27Z",
+        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
+      },
+      {
+        "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+        "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T00:42:39Z",
+        "summary": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear."
+      },
       {
         "title": "US immigration agent charged with murder over Alex Pretti shooting",
         "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
@@ -217,46 +241,10 @@
         "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday."
       },
       {
-        "title": "US star Dionne Warwick, 86, announces retirement from performing",
-        "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T11:08:09Z",
-        "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\"."
-      },
-      {
-        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T10:24:52Z",
-        "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
-      },
-      {
-        "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
-        "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T23:16:22Z",
-        "summary": "The court turned away cases arguing laws in Louisiana and Texas violated the US Constitution."
-      },
-      {
         "title": "Diplomacy and Trump branding collide at G20 summit",
         "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-14T21:38:18Z",
         "summary": "The annual G20 Summit is taking place at the US president\u2019s South Florida golf resort, Trump National Doral Miami."
-      },
-      {
-        "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-        "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-13T04:13:21Z",
-        "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
-      },
-      {
-        "title": "What does Israel's new leader mean for the US and Trump?",
-        "url": "https://www.bbc.co.uk/news/videos/cmy86enw85g2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T21:52:18Z",
-        "summary": "With Benjamin Netanyahu out of power, US President Donald Trump faces building a relationship with Israel's new leader. The BBC's Tom Bateman examines what comes next."
-      },
-      {
-        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-        "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-11T21:49:15Z",
-        "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
       },
       {
         "title": "What to know about the new US ban on popular hemp products",
@@ -274,6 +262,66 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Landlords who fail to fix properties face fast-track seizure",
+        "url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T14:34:08Z",
+        "summary": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday."
+      },
+      {
+        "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T11:21:38Z",
+        "summary": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit."
+      },
+      {
+        "title": "Reform UK would abolish BBC licence fee, says Jenrick",
+        "url": "https://www.bbc.co.uk/news/videos/c9zr5dx58e38o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T11:09:46Z",
+        "summary": "Reform UK says the government's plamns to introduce a \u00a3150 mandatory fee was \"unfair\"."
+      },
+      {
+        "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+        "url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T10:58:13Z",
+        "summary": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety."
+      },
+      {
+        "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+        "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T09:11:30Z",
+        "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
+      },
+      {
+        "title": "BBC plan 'going to be incredibly unpopular', says former culture secretary",
+        "url": "https://www.bbc.co.uk/news/videos/ckedq3p61x5wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T08:52:31Z",
+        "summary": "Andy Burnham says a mandatory \u00a3150 fee for all UK households will fund the BBC, replacing the \u00a3180 TV licence."
+      },
+      {
+        "title": "Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham",
+        "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T08:18:35Z",
+        "summary": "The prime minister announced a new \u00a3150 funding plan for the BBC that is \u00a330 less than the current licence fee."
+      },
+      {
+        "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+        "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T07:38:40Z",
+        "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda."
+      },
+      {
+        "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+        "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T06:09:13Z",
+        "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons."
+      },
+      {
+        "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+        "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T02:42:29Z",
+        "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close."
+      },
       {
         "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
         "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
@@ -3213,66 +3261,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm8e0knr7604o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-15T16:36:42Z",
         "summary": "Protesters say the move will stifle media freedom, while the coalition government insists broadcasters need to cut costs."
-      },
-      {
-        "title": "Minister backs legal right to job support for young people",
-        "url": "https://www.bbc.co.uk/news/articles/cqr7gn1zmlj1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-15T13:06:15Z",
-        "summary": "The work and pensions secretary said the level of support currently on offer was too vague."
-      },
-      {
-        "title": "Sunday with Laura Kuenssberg",
-        "url": "https://www.bbc.co.uk/iplayer/episode/m0034dl4?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-15T10:00:01Z",
-        "summary": "Laura Kuenssberg talks to Alan Milburn, Pat McFadden, Helen Whately and Ali Campbell."
-      },
-      {
-        "title": "Judge temporarily blocks Trump from closing Washington DC golf course for renovation",
-        "url": "https://www.bbc.co.uk/news/articles/c6j9mn7l14y0o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-15T03:21:04Z",
-        "summary": "It is the latest development in a months-long challenge to the US president's plans for East Potomac Golf Links."
-      },
-      {
-        "title": "UK ethics watchdog chief steps back from role over sexual misconduct claims",
-        "url": "https://www.bbc.co.uk/news/articles/cmewv2kzq2e5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-14T21:14:52Z",
-        "summary": "The government says Stuart Sterling has stepped back from his role after claims made during the early 2000s emerged."
-      },
-      {
-        "title": "Copper wire upgrade caused nationwide flight suspension, US transport secretary says",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy9lynq4qno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-14T17:16:36Z",
-        "summary": "The US government is trying to find out whether the chaos was caused by \"incompetence\" or faulty equipment."
-      },
-      {
-        "title": "Welsh Labour 'didn't focus on improving people's lives'",
-        "url": "https://www.bbc.co.uk/news/videos/c8e39y006qx1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-14T16:41:53Z",
-        "summary": "He was speaking at the first Welsh Labour conference since May's Senedd election."
-      },
-      {
-        "title": "Neets review won't be for the faint-hearted - and will test Burnham's appetite for a welfare fight",
-        "url": "https://www.bbc.co.uk/news/articles/cmg46qgkl7r4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-14T12:22:43Z",
-        "summary": "Milburn is not the first to try and fix the Neets problem - so what\u2019s different this time round, asks Laura Kuenssberg."
-      },
-      {
-        "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
-        "url": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-14T11:41:20Z",
-        "summary": "The Ukrainian president says US envoys touted the exchange as part of efforts to end the war with Russia."
-      },
-      {
-        "title": "Hungarian authorities uncover $20m during probe of Orb\u00e1n-era minister",
-        "url": "https://www.bbc.co.uk/news/articles/ckjwj03w4w0qo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-14T10:42:20Z",
-        "summary": "Prime Minister P\u00e9ter Magyar promised a sweeping anti-corruption drive after ousting Orb\u00e1n in April."
-      },
-      {
-        "title": "Young people should have legal guarantee to job or training, says Milburn",
-        "url": "https://www.bbc.co.uk/news/articles/c69vwp09d7vvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-14T06:00:04Z",
-        "summary": "Speaking to the BBC, Alan Milburn also calls for a radical shift in government spending away from benefits for young people."
       }
     ],
     "saudi": [
@@ -3476,6 +3464,36 @@
       }
     ],
     "us": [
+      {
+        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T14:30:12Z",
+        "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
+      },
+      {
+        "title": "US soldier denies using secret information to win huge bet on Maduro operation",
+        "url": "https://www.bbc.co.uk/news/articles/crn4keqj112po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T12:36:21Z",
+        "summary": "Lawyers for Gannon Ken Van Dyke, who is accused of insider trading, say he based his bets on public media reports only."
+      },
+      {
+        "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+        "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T02:42:29Z",
+        "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close."
+      },
+      {
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T01:44:27Z",
+        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
+      },
+      {
+        "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+        "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T00:42:39Z",
+        "summary": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear."
+      },
       {
         "title": "US immigration agent charged with murder over Alex Pretti shooting",
         "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
