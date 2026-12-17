@@ -1,18 +1,30 @@
 {
-  "generated_at": "2026-12-17T20:33:53.695360Z",
+  "generated_at": "2026-12-17T23:53:25.653803Z",
   "articles": {
     "world": [
+      {
+        "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T23:45:51Z",
+        "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+      },
+      {
+        "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T22:13:02Z",
+        "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner."
+      },
+      {
+        "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+        "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T20:47:12Z",
+        "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate."
+      },
       {
         "title": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
         "url": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-17T18:43:37Z",
         "summary": "The government is aiming to remove foreign national offenders who cannot be deported to their country of origin."
-      },
-      {
-        "title": "Burnham promises to scrap Lords in policy-packed 10-year plan",
-        "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T18:41:42Z",
-        "summary": "The PM says he is confident he can address concerns raised by the Palace about plans to replace the Lords with an elected senate."
       },
       {
         "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
@@ -169,18 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-16T15:56:17Z",
         "summary": "The annual cost will be reduced but all households will be required to pay, under an overhauled system."
-      },
-      {
-        "title": "Landlords who fail to fix properties face fast-track seizure",
-        "url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T14:34:08Z",
-        "summary": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday."
-      },
-      {
-        "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T11:21:38Z",
-        "summary": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit."
       }
     ],
     "saudi": [
@@ -199,10 +199,46 @@
     ],
     "us": [
       {
+        "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T23:45:51Z",
+        "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+      },
+      {
+        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+        "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T23:22:33Z",
+        "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+      },
+      {
+        "title": "What to know about Epstein Files Transparency Act II and when files could be released",
+        "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T22:41:23Z",
+        "summary": "US lawmakers vote to override Trump's veto of the bill, compelling the release of more files related to Epstein, the late convicted sex offender."
+      },
+      {
+        "title": "Watch: Why is the US population growing at its lowest rate in history?",
+        "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T22:41:04Z",
+        "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future."
+      },
+      {
+        "title": "A rare rebuke: Congress overrides Trump's veto on Epstein files bill",
+        "url": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T21:41:01Z",
+        "summary": "The House of Representatives and Senate have voted to override a veto from the US president. The BBC's Sarah Smith explains what that means for Trump."
+      },
+      {
         "title": "US population grows at lowest rate since records began, as more people leave than enter",
         "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-17T20:30:46Z",
         "summary": "New US Census Bureau data covers a 12-month period during which President Trump has carried out an immigration crackdown."
+      },
+      {
+        "title": "Moment Senate votes to override Trump's veto of Epstein files bill",
+        "url": "https://www.bbc.co.uk/news/videos/c6jreez4ln7ro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T19:41:17Z",
+        "summary": "The Epstein Files Transparency Act II has become law after the US Senate voted 98-1 to override President Donald Trump's veto."
       },
       {
         "title": "Watch: Republicans and Democrats slam Trump's Epstein veto",
@@ -223,12 +259,6 @@
         "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs."
       },
       {
-        "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-        "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T10:59:20Z",
-        "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender."
-      },
-      {
         "title": "Mitch McConnell portrait unveiled as veteran US senator leaves politics",
         "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-17T10:12:48Z",
@@ -239,12 +269,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-17T02:23:09Z",
         "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
-      },
-      {
-        "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-        "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T00:18:13Z",
-        "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
       },
       {
         "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
@@ -262,6 +286,18 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T23:45:51Z",
+        "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+      },
+      {
+        "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T22:13:02Z",
+        "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner."
+      },
       {
         "title": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
         "url": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&at_campaign=rss",
@@ -3249,18 +3285,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cvglr977x3z0o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-17T18:27:27Z",
         "summary": "It marks the first sanctions since the UK announced a tougher approach to Israeli actions in the territory."
-      },
-      {
-        "title": "Who to watch in Spain's election race",
-        "url": "https://www.bbc.co.uk/news/articles/cxr5g4lyp94no?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-17T18:13:45Z",
-        "summary": "Spain votes on 29 November, with the conservatives and the far right favourites to win after eight years of Socialist-led rule."
-      },
-      {
-        "title": "Ex-Reform Wales leader Dan Thomas faces no further police action after assault arrest",
-        "url": "https://www.bbc.co.uk/news/articles/cq98xl8jgp0go?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-17T18:13:27Z",
-        "summary": "Gwent Police says Reform MS faces no further action for arrest that led to him standing down as leader."
       }
     ],
     "saudi": [
@@ -3470,6 +3494,36 @@
       }
     ],
     "us": [
+      {
+        "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T23:45:51Z",
+        "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+      },
+      {
+        "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+        "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T23:22:33Z",
+        "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+      },
+      {
+        "title": "Watch: Why is the US population growing at its lowest rate in history?",
+        "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T22:41:04Z",
+        "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future."
+      },
+      {
+        "title": "A rare rebuke: Congress overrides Trump's veto on Epstein files bill",
+        "url": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T21:41:01Z",
+        "summary": "The House of Representatives and Senate have voted to override a veto from the US president. The BBC's Sarah Smith explains what that means for Trump."
+      },
+      {
+        "title": "Moment Senate votes to override Trump's veto of Epstein files bill",
+        "url": "https://www.bbc.co.uk/news/videos/c6jreez4ln7ro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T19:41:17Z",
+        "summary": "The Epstein Files Transparency Act II has become law after the US Senate voted 98-1 to override President Donald Trump's veto."
+      },
       {
         "title": "Watch: Republicans and Democrats slam Trump's Epstein veto",
         "url": "https://www.bbc.co.uk/news/videos/c8r4ggdnvep4o?at_medium=RSS&at_campaign=rss",
