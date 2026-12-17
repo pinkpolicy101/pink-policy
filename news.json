@@ -1,12 +1,90 @@
 {
-  "generated_at": "2026-12-17T09:45:54.693687Z",
+  "generated_at": "2026-12-17T16:05:15.605926Z",
   "articles": {
     "world": [
       {
-        "title": "Trump vetoes Epstein files bill minutes before deadline",
-        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T09:31:08Z",
-        "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto."
+        "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+        "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T15:55:52Z",
+        "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements\u201d."
+      },
+      {
+        "title": "Burnham promises to scrap Lords in policy-packed 10-year plan",
+        "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T15:52:18Z",
+        "summary": "The prime minister says his 200-page plan will \"turn Britain round\" - but the Tories dismiss it as \"a Christmas wish list\"."
+      },
+      {
+        "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+        "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T14:55:05Z",
+        "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
+      },
+      {
+        "title": "Key measures in Burnham's 10-year plan",
+        "url": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T14:49:02Z",
+        "summary": "The BBC's chief political correspondent Henry Zeffman explains what some of the key measures of the 10-year plan are."
+      },
+      {
+        "title": "At a glance: What's in Andy Burnham's 10-year plan?",
+        "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T14:24:29Z",
+        "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water."
+      },
+      {
+        "title": "Police drop assault investigation into MP",
+        "url": "https://www.bbc.co.uk/news/articles/cx8dvzv938yvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T14:09:36Z",
+        "summary": "Cameron Thomas rejoins Lib Dems as police take no further action."
+      },
+      {
+        "title": "Wales not consulted over Burnham's 10-year or BBC licence fee plans, ap Iorwerth says",
+        "url": "https://www.bbc.co.uk/news/articles/c6d9110jd9pzo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T13:55:28Z",
+        "summary": "Rhun ap Iorwerth says he is not sure if Andy Burnham's plan is for England rather than the whole of the UK."
+      },
+      {
+        "title": "Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto",
+        "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T13:23:16Z",
+        "summary": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster."
+      },
+      {
+        "title": "PM promises free bus fares for some teens as part of 10-year plan",
+        "url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T12:33:40Z",
+        "summary": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys."
+      },
+      {
+        "title": "'Council house building revolution': Burnham on new housing plan",
+        "url": "https://www.bbc.co.uk/news/videos/c60744d77jmdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T12:23:53Z",
+        "summary": "Prime Minister Andy Burnham said government will introduce new legislation for council housing."
+      },
+      {
+        "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+        "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T11:20:14Z",
+        "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+      },
+      {
+        "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+        "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T10:59:20Z",
+        "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender."
+      },
+      {
+        "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+        "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T10:55:00Z",
+        "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues."
+      },
+      {
+        "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T10:12:48Z",
+        "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years."
       },
       {
         "title": "Burnham unveils 'plan to turn Britain around'",
@@ -15,40 +93,16 @@
         "summary": "Prime Minister Andy Burnham presented the government's 10-year plan called Hope for Britain."
       },
       {
-        "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-        "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T09:14:43Z",
-        "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues."
-      },
-      {
-        "title": "Free bus travel for 16 and 17-year-olds in England promised in PM's 10-year plan",
-        "url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T09:13:02Z",
-        "summary": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys."
-      },
-      {
-        "title": "At a glance: What's in Andy Burnham's 10 year plan?",
-        "url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T08:37:46Z",
-        "summary": "Prime Minister Andy Burnham's 10 year plan includes announcements on transport, water and housing."
-      },
-      {
-        "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+        "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
         "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-17T07:52:54Z",
-        "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes."
+        "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president."
       },
       {
         "title": "What we know about Andy Burnham's 10-year plan",
         "url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-17T07:10:05Z",
         "summary": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\"."
-      },
-      {
-        "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-        "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T05:13:55Z",
-        "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
       },
       {
         "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
@@ -63,12 +117,6 @@
         "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
       },
       {
-        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T21:50:42Z",
-        "summary": "The US president was ordered in 2024 to pay $83m (\u00a366m) to writer E Jean Carroll for defaming her."
-      },
-      {
         "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
         "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-16T21:30:21Z",
@@ -79,12 +127,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-16T21:27:42Z",
         "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public."
-      },
-      {
-        "title": "Police drop assault investigation into MP",
-        "url": "https://www.bbc.co.uk/news/articles/cx8dvzv938yvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T20:35:21Z",
-        "summary": "Cameron Thomas rejoins Lib Dems as police take no further action."
       },
       {
         "title": "Some Labour MPs frustrated by how BBC funding plan rolled out",
@@ -99,12 +141,6 @@
         "summary": "Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022."
       },
       {
-        "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-        "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T16:02:12Z",
-        "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists."
-      },
-      {
         "title": "Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham",
         "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-16T16:01:41Z",
@@ -115,12 +151,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-16T15:56:17Z",
         "summary": "The annual cost will be reduced but all households will be required to pay, under an overhauled system."
-      },
-      {
-        "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-        "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T15:46:04Z",
-        "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter."
       },
       {
         "title": "Landlords who fail to fix properties face fast-track seizure",
@@ -151,44 +181,14 @@
         "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-16T09:11:30Z",
         "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said."
-      },
-      {
-        "title": "BBC plan 'going to be incredibly unpopular', says former culture secretary",
-        "url": "https://www.bbc.co.uk/news/videos/ckedq3p61x5wo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T08:52:31Z",
-        "summary": "Andy Burnham says a mandatory \u00a3150 fee for all UK households will fund the BBC, replacing the \u00a3180 TV licence."
-      },
-      {
-        "title": "G20 exposes rifts between Trump and allies on Russia",
-        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T01:44:27Z",
-        "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
-      },
-      {
-        "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T17:00:53Z",
-        "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\"."
-      },
-      {
-        "title": "UK electric vehicle sales target to be cut by government",
-        "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T13:31:51Z",
-        "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
-      },
-      {
-        "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
-        "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T10:02:22Z",
-        "summary": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report."
       }
     ],
     "saudi": [
       {
-        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-        "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-09T10:33:42Z",
-        "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night."
+        "title": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast",
+        "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T14:42:20Z",
+        "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing."
       },
       {
         "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
@@ -199,10 +199,22 @@
     ],
     "us": [
       {
-        "title": "Trump vetoes Epstein files bill minutes before deadline",
-        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T09:31:08Z",
-        "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto."
+        "title": "US population sees sharp decline in growth as more leave country than enter",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T15:42:49Z",
+        "summary": "The revelation comes in new US Census Bureau data released on Thursday, which covers the 12 months to July 2026."
+      },
+      {
+        "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+        "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T10:59:20Z",
+        "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender."
+      },
+      {
+        "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T10:12:48Z",
+        "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years."
       },
       {
         "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
@@ -211,22 +223,10 @@
         "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
       },
       {
-        "title": "Trump administration change allows guns inside US national parks facilities",
-        "url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T02:20:44Z",
-        "summary": "Visitors still cannot use or discharge a firearm in a national park unless specifically authorised by law."
-      },
-      {
         "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
         "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-17T00:18:13Z",
         "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
-      },
-      {
-        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T21:50:42Z",
-        "summary": "The US president was ordered in 2024 to pay $83m (\u00a366m) to writer E Jean Carroll for defaming her."
       },
       {
         "title": "Canada links Iran to shootings at Toronto synagogues and US consulate",
@@ -274,6 +274,60 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+        "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T15:55:52Z",
+        "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements\u201d."
+      },
+      {
+        "title": "Burnham promises to scrap Lords in policy-packed 10-year plan",
+        "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T15:52:18Z",
+        "summary": "The prime minister says his 200-page plan will \"turn Britain round\" - but the Tories dismiss it as \"a Christmas wish list\"."
+      },
+      {
+        "title": "Key measures in Burnham's 10-year plan",
+        "url": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T14:49:02Z",
+        "summary": "The BBC's chief political correspondent Henry Zeffman explains what some of the key measures of the 10-year plan are."
+      },
+      {
+        "title": "Wales not consulted over Burnham's 10-year or BBC licence fee plans, ap Iorwerth says",
+        "url": "https://www.bbc.co.uk/news/articles/c6d9110jd9pzo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T13:55:28Z",
+        "summary": "Rhun ap Iorwerth says he is not sure if Andy Burnham's plan is for England rather than the whole of the UK."
+      },
+      {
+        "title": "Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto",
+        "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T13:23:16Z",
+        "summary": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster."
+      },
+      {
+        "title": "'Council house building revolution': Burnham on new housing plan",
+        "url": "https://www.bbc.co.uk/news/videos/c60744d77jmdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T12:23:53Z",
+        "summary": "Prime Minister Andy Burnham said government will introduce new legislation for council housing."
+      },
+      {
+        "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+        "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T11:20:14Z",
+        "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+      },
+      {
+        "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+        "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T10:59:20Z",
+        "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender."
+      },
+      {
+        "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T10:12:48Z",
+        "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years."
+      },
       {
         "title": "Trump vetoes Epstein files bill minutes before deadline",
         "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
@@ -3219,63 +3273,15 @@
         "url": "https://www.bbc.co.uk/news/articles/cq074grvdpz2o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-17T11:31:40Z",
         "summary": "A major review proposes widespread changes to help get young people into work across the UK."
-      },
-      {
-        "title": "Nvidia partner Megaspeed being investigated by US government over chip exports",
-        "url": "https://www.bbc.co.uk/news/articles/cmn504nq5033o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-17T11:17:32Z",
-        "summary": "The Singapore-based company is suspected of helping to ship high-end AI chips from tech giant Nvidia to China, violating US export rules."
-      },
-      {
-        "title": "Will President Trump meet Kim Jong Un?",
-        "url": "https://www.bbc.co.uk/news/videos/c6grew79p7qdo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-17T10:13:27Z",
-        "summary": "President Trump says he would be keen to meet the North Korea leader in China."
-      },
-      {
-        "title": "Indian woman gang-raped while pregnant in 2002 'heartbroken' after two perpetrators bailed",
-        "url": "https://www.bbc.co.uk/news/articles/cr868wd2qg18o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-17T09:27:44Z",
-        "summary": "Bilkis Bano has spoken of her \"pain, shock and disbelief\" at the top court order and vowed to fight back."
-      },
-      {
-        "title": "Mozambique opposition leader faces trial over deadly 2024 election unrest",
-        "url": "https://www.bbc.co.uk/news/articles/crq5vl1l6z2po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-17T09:20:29Z",
-        "summary": "Ven\u00e2ncio Mondlane faces several charges over 2024 post-election protests that left hundreds of people dead."
-      },
-      {
-        "title": "Inside the Chinese 'AI wonderland' where Xi will host Trump",
-        "url": "https://www.bbc.co.uk/news/videos/ckjwjl6ywgn9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-17T06:23:51Z",
-        "summary": "The meeting will take place as Trump attends the Asia-Pacific Economic Co-operation (Apec) summit in the southern city of Shenzhen."
-      },
-      {
-        "title": "Trump says Alaska voters chose the wrong Dan Sullivan. What does the data show?",
-        "url": "https://www.bbc.co.uk/news/articles/cxnv4jlr269eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-17T02:38:08Z",
-        "summary": "Votes are still being counted in the Alaska Senate race, with Democrat Mary Peltola ahead of Republican incumbent Senator Dan S Sullivan."
-      },
-      {
-        "title": "Imran Khan seeks urgent medical care fearing he 'may not return alive'",
-        "url": "https://www.bbc.co.uk/news/articles/cr894xq5yeyko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-17T01:26:01Z",
-        "summary": "Pakistan's ex-prime minister, who has been in prison since August 2023, says he has been denied justice."
-      },
-      {
-        "title": "Failed asylum seekers face removal without five-day notice period",
-        "url": "https://www.bbc.co.uk/news/articles/cq20xnp2egm8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-17T01:24:49Z",
-        "summary": "Under proposed new rules, the Home Office would have six months in which to remove a person without telling them in advance."
-      },
-      {
-        "title": "The young people caught up in Britain's Neets crisis",
-        "url": "https://www.bbc.co.uk/news/articles/cj75pkgrv151o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-17T00:06:34Z",
-        "summary": "BBC News speaks to four of the million young people aged 16 to 24 who are not in work, education or training."
       }
     ],
     "saudi": [
+      {
+        "title": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast",
+        "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T14:42:20Z",
+        "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing."
+      },
       {
         "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
         "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
@@ -3476,6 +3482,24 @@
       }
     ],
     "us": [
+      {
+        "title": "US population sees sharp decline in growth as more leave country than enter",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T15:42:49Z",
+        "summary": "The revelation comes in new US Census Bureau data released on Thursday, which covers the 12 months to July 2026."
+      },
+      {
+        "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+        "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T10:59:20Z",
+        "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender."
+      },
+      {
+        "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T10:12:48Z",
+        "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years."
+      },
       {
         "title": "Trump vetoes Epstein files bill minutes before deadline",
         "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
