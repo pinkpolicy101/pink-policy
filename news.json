@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:37:46.246873Z",
+  "generated_at": "2026-12-17T02:49:21.232422Z",
   "articles": {
     "world": [
       {
@@ -13,6 +13,12 @@
         "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-16T21:50:42Z",
         "summary": "The US president was ordered in 2024 to pay $83m (\u00a366m) to writer E Jean Carroll for defaming her."
+      },
+      {
+        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T21:30:21Z",
+        "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month."
       },
       {
         "title": "New BBC licence fee plan for every household set out by culture secretary",
@@ -117,12 +123,6 @@
         "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons."
       },
       {
-        "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-        "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T02:42:29Z",
-        "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close."
-      },
-      {
         "title": "G20 exposes rifts between Trump and allies on Russia",
         "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-16T01:44:27Z",
@@ -171,16 +171,16 @@
         "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia."
       },
       {
-        "title": "How India became the world's 'protest capital'",
-        "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-15T00:31:52Z",
-        "summary": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists."
+        "title": "Ex-MP's face 'turned evil' before alleged groping",
+        "url": "https://www.bbc.co.uk/news/articles/cq1mdvkr0ekdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T19:46:27Z",
+        "summary": "Conor McGinn, 42, is accused of grabbing a junior colleague's breasts, bottom and crotch in 2022."
       },
       {
-        "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-        "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-14T23:08:01Z",
-        "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government."
+        "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+        "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-14T19:37:42Z",
+        "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed."
       }
     ],
     "saudi": [
@@ -199,6 +199,24 @@
     ],
     "us": [
       {
+        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T02:23:09Z",
+        "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
+      },
+      {
+        "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+        "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T01:19:32Z",
+        "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
+      },
+      {
+        "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+        "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T00:18:13Z",
+        "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
+      },
+      {
         "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
         "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-16T21:50:42Z",
@@ -211,16 +229,10 @@
         "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter."
       },
       {
-        "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+        "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
         "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-16T19:26:16Z",
         "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen."
-      },
-      {
-        "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-        "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T19:05:16Z",
-        "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
       },
       {
         "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
@@ -233,12 +245,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cw8r7zzyzd43o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-16T17:44:39Z",
         "summary": "The US transportation department said that they had left work early on the night an Air Canada flight collided with a firefighting truck, killing the two pilots."
-      },
-      {
-        "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-        "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T14:30:12Z",
-        "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
       },
       {
         "title": "Meta launches changes for teens in US following $18bn settlement",
@@ -309,6 +315,12 @@
         "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-16T21:50:42Z",
         "summary": "The US president was ordered in 2024 to pay $83m (\u00a366m) to writer E Jean Carroll for defaming her."
+      },
+      {
+        "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+        "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T21:30:21Z",
+        "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month."
       },
       {
         "title": "New BBC licence fee plan for every household set out by culture secretary",
@@ -3287,16 +3299,10 @@
         "summary": "Energy Secretary Miatta Fahnbulleh is to make a decision on Britain's largest untapped oil field."
       },
       {
-        "title": "Estonia to close Russia border crossings after attempted drone factory arson attack",
-        "url": "https://www.bbc.co.uk/news/articles/cqp83nk673reo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-16T14:22:36Z",
-        "summary": "The Estonian government says Russia was behind the attempted sabotage, which the Kremlin denies."
-      },
-      {
-        "title": "Barristers must stop using rape myths in trials, justice secretary says",
-        "url": "https://www.bbc.co.uk/news/articles/cj04w7n74gqno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-16T13:28:44Z",
-        "summary": "Russell Brand's barrister has been accused of peddling rape myths while defending the comedian."
+        "title": "Faisal Islam: What's in the Brexit reset food deal and are there trade-offs?",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4l8nl42wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-11-16T15:40:16Z",
+        "summary": "EU minister Hamish Falconer insists Britain would have some influence on policy as part of a new deal."
       }
     ],
     "saudi": [
@@ -3500,6 +3506,12 @@
       }
     ],
     "us": [
+      {
+        "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+        "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-17T00:18:13Z",
+        "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
+      },
       {
         "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
         "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
