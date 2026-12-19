@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-19T11:00:41.270361Z",
+  "generated_at": "2026-12-19T15:53:34.910208Z",
   "articles": {
     "world": [
+      {
+        "title": "Nandy's business class flights to World Cup cost \u00a325,000, BBC learns",
+        "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-19T11:30:36Z",
+        "summary": "The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney."
+      },
       {
         "title": "The council chief, the consultant and the \u00a35k 'culture-change' chat",
         "url": "https://www.bbc.co.uk/news/articles/c9ly44y785nro?at_medium=RSS&at_campaign=rss",
@@ -175,12 +181,6 @@
         "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-17T07:52:54Z",
         "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president."
-      },
-      {
-        "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-        "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T00:59:09Z",
-        "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
       }
     ],
     "saudi": [
@@ -199,7 +199,7 @@
     ],
     "us": [
       {
-        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
         "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-19T00:12:39Z",
         "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
@@ -292,6 +292,12 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Nandy's business class flights to World Cup cost \u00a325,000, BBC learns",
+        "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-19T11:30:36Z",
+        "summary": "The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney."
+      },
       {
         "title": "The council chief, the consultant and the \u00a35k 'culture-change' chat",
         "url": "https://www.bbc.co.uk/news/articles/c9ly44y785nro?at_medium=RSS&at_campaign=rss",
@@ -3285,12 +3291,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cwy80x8pe4v3o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-19T11:48:01Z",
         "summary": "Many of the names and arguments that defined the Brexit period are emerging again, as the debate over the UK being part of the EU is back on the agenda."
-      },
-      {
-        "title": "Florida pastor found guilty over role in assassination of Haitian president",
-        "url": "https://www.bbc.co.uk/news/articles/cm702q0lg50po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-19T11:44:57Z",
-        "summary": "Christian Emmanuel Sanon is convicted of involvement in the plot that resulted in the killing of Jovenel Mo\u00efse."
       }
     ],
     "saudi": [
