@@ -1,12 +1,18 @@
 {
-  "generated_at": "2026-12-19T00:28:06.630409Z",
+  "generated_at": "2026-12-19T05:44:14.910072Z",
   "articles": {
     "world": [
       {
+        "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+        "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-19T03:33:24Z",
+        "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
+      },
+      {
         "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
         "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-19T00:25:50Z",
-        "summary": "The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack."
+        "published_at": "2026-12-19T00:33:50Z",
+        "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
       },
       {
         "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
@@ -19,12 +25,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-18T19:50:41Z",
         "summary": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\"."
-      },
-      {
-        "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-        "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-18T19:09:26Z",
-        "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling."
       },
       {
         "title": "Tourist tax is right thing to do, mayor insists",
@@ -49,12 +49,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cmvg2gdkpn0ko?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-18T15:27:44Z",
         "summary": "Winner Mark Sutton lost the Brewood seat to Chris Large in May 2025 after holding it for 12 years."
-      },
-      {
-        "title": "US man who faced nine execution dates told by judge he can walk free from court",
-        "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-18T14:43:54Z",
-        "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing."
       },
       {
         "title": "Does the PM's 10-year plan add up?",
@@ -181,6 +175,12 @@
         "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-17T00:59:09Z",
         "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
+      },
+      {
+        "title": "New BBC \u00a3150 licence fee plan for every household set out by culture secretary",
+        "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-16T21:27:42Z",
+        "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public."
       }
     ],
     "saudi": [
@@ -198,6 +198,12 @@
       }
     ],
     "us": [
+      {
+        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+        "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-19T00:12:39Z",
+        "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
+      },
       {
         "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
         "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
@@ -286,6 +292,12 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+        "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-19T03:33:24Z",
+        "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
+      },
       {
         "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
         "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
@@ -3279,12 +3291,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6174edpp5e8o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-19T11:43:06Z",
         "summary": "After winning power in Congress, a Democratic conference in Denver was animated with talk on the best way forward."
-      },
-      {
-        "title": "UK to provide Ukraine with 1,000 long-range strike drones",
-        "url": "https://www.bbc.co.uk/news/articles/c5n4em9mkkzeo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-19T10:00:02Z",
-        "summary": "The prime minister is set to make the announcement at a meeting of the Coalition of the Willing in Berlin."
       }
     ],
     "saudi": [
@@ -3494,6 +3500,12 @@
       }
     ],
     "us": [
+      {
+        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+        "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-19T00:12:39Z",
+        "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
+      },
       {
         "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
         "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
