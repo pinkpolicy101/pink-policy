@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-20T01:55:04.492412Z",
+  "generated_at": "2026-12-20T08:06:56.068022Z",
   "articles": {
     "world": [
+      {
+        "title": "Dozens injured as Israel anti-government protests turn violent",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-20T05:48:41Z",
+        "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+      },
+      {
+        "title": "Vance calls out hecklers as he's booed at conservative conference",
+        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-20T04:15:07Z",
+        "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+      },
+      {
+        "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+        "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-20T00:16:54Z",
+        "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot."
+      },
+      {
+        "title": "Briefings against King over Lords plan must stop, says No 10",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-19T23:21:26Z",
+        "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
+      },
       {
         "title": "Nandy's business class flights to World Cup cost \u00a325,000, BBC learns",
         "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss",
@@ -157,30 +181,6 @@
         "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-17T07:52:54Z",
         "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president."
-      },
-      {
-        "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-        "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T00:59:09Z",
-        "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders."
-      },
-      {
-        "title": "New BBC \u00a3150 licence fee plan for every household set out by culture secretary",
-        "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T21:27:42Z",
-        "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public."
-      },
-      {
-        "title": "Some Labour MPs frustrated by how BBC funding plan rolled out",
-        "url": "https://www.bbc.co.uk/news/articles/cwm2m3m333j1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T18:19:44Z",
-        "summary": "Could some of the pain in outlining the way to fund the BBC in the future have been avoided?"
-      },
-      {
-        "title": "Ex-MP guilty of sexually assaulting woman",
-        "url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-16T17:53:35Z",
-        "summary": "Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022."
       }
     ],
     "saudi": [
@@ -292,6 +292,30 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Dozens injured as Israel anti-government protests turn violent",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-20T05:48:41Z",
+        "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+      },
+      {
+        "title": "Vance calls out hecklers as he's booed at conservative conference",
+        "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-20T04:15:07Z",
+        "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025."
+      },
+      {
+        "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+        "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-20T00:16:54Z",
+        "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot."
+      },
+      {
+        "title": "Briefings against King over Lords plan must stop, says No 10",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-19T23:21:26Z",
+        "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
+      },
       {
         "title": "Nandy's business class flights to World Cup cost \u00a325,000, BBC learns",
         "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss",
@@ -3267,30 +3291,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cw987ynpd0n1o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-19T15:52:47Z",
         "summary": "Under the government's plans, a ban on the sale of most new leasehold flats is expected around 2031."
-      },
-      {
-        "title": "Faults not fixed in 90% of homes in government insulation scheme",
-        "url": "https://www.bbc.co.uk/news/articles/c65y193gpvkgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-19T15:51:23Z",
-        "summary": "People who signed up to a government insulation scheme have been struggling to get their damaged homes repaired."
-      },
-      {
-        "title": "Cleverly to run as Tory London mayor candidate",
-        "url": "https://www.bbc.co.uk/news/articles/cmy0ep02wn3lo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-19T14:36:17Z",
-        "summary": "The former home and foreign secretary has been a London Assembly member and fire authority chair."
-      },
-      {
-        "title": "Badenoch defends amputee marathon runners claim in benefits cut row",
-        "url": "https://www.bbc.co.uk/news/articles/cw62pz48vj4go?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-19T13:34:02Z",
-        "summary": "Paralympian Richard Whitehead had accused the Conservative leader of \"weaponising\" his sporting success."
-      },
-      {
-        "title": "The Brexit debate is back \u2013 and there are nerves about what happens next",
-        "url": "https://www.bbc.co.uk/news/articles/cwy80x8pe4v3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-19T11:48:01Z",
-        "summary": "Many of the names and arguments that defined the Brexit period are emerging again, as the debate over the UK being part of the EU is back on the agenda."
       }
     ],
     "saudi": [
