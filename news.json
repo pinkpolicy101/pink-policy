@@ -1,18 +1,24 @@
 {
-  "generated_at": "2026-12-21T17:53:58.305776Z",
+  "generated_at": "2026-12-22T00:31:57.824930Z",
   "articles": {
     "world": [
       {
-        "title": "Budget talks reach 'successful outcome', says finance minister",
-        "url": "https://www.bbc.co.uk/news/articles/c6lyynj3l5z7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-21T17:47:51Z",
-        "summary": "Following talks with the UK government, John O'Dowd says he will present a multi-year budget paper to executive ministers on Tuesday."
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-21T22:52:24Z",
+        "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
       },
       {
-        "title": "China vows measures against US laws to restrict AI chip exports",
-        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-21T15:54:41Z",
-        "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+        "title": "'Nothing is agreed' on budget following 'successful' talks",
+        "url": "https://www.bbc.co.uk/news/articles/c6lyynj3l5z7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-21T21:09:44Z",
+        "summary": "Deputy First Minster Emma Little-Pengelly has said it would be \"premature\" to suggest negotiations have concluded."
+      },
+      {
+        "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-21T17:59:27Z",
+        "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
       },
       {
         "title": "Government says councils confident they can offer rough sleepers route off street by Christmas",
@@ -60,7 +66,7 @@
         "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
         "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-21T00:28:22Z",
-        "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner."
+        "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner."
       },
       {
         "title": "We're optimistic about the new Spanish government",
@@ -175,12 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6d9110jd9pzo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-17T18:09:43Z",
         "summary": "Rhun ap Iorwerth accused the UK government of moving towards \"centralisation rather than devolution\"."
-      },
-      {
-        "title": "Former Welsh first minister Eluned Morgan to return to House of Lords",
-        "url": "https://www.bbc.co.uk/news/articles/cry4990q0qn4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T18:04:21Z",
-        "summary": "Morgan lost her seat in May's Senedd election when Plaid Cymru ended Labour's long spell in government."
       }
     ],
     "saudi": [
@@ -205,9 +205,15 @@
     ],
     "us": [
       {
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-21T22:52:24Z",
+        "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+      },
+      {
         "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
         "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-21T17:47:35Z",
+        "published_at": "2026-12-21T19:12:03Z",
         "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
       },
       {
@@ -298,6 +304,18 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-21T22:52:24Z",
+        "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+      },
+      {
+        "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-21T17:59:27Z",
+        "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
+      },
       {
         "title": "Budget talks reach 'successful outcome', says finance minister",
         "url": "https://www.bbc.co.uk/news/articles/c6lyynj3l5z7o?at_medium=RSS&at_campaign=rss",
@@ -3285,18 +3303,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6lymr180dgyo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-20T11:32:47Z",
         "summary": "Bradford councillor Ibrar Ali remains in hospital in a stable condition after he was stabbed."
-      },
-      {
-        "title": "Reform selects Robert Jenrick to fight to keep seat",
-        "url": "https://www.bbc.co.uk/news/articles/cm9w9p775gnyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-20T09:38:38Z",
-        "summary": "Jenrick won the seat as a Conservative MP in 2014 but joined Reform UK in January this year."
-      },
-      {
-        "title": "Watch: Start talks to rejoin EU now, says ex-minister",
-        "url": "https://www.bbc.co.uk/news/videos/cxj05q23emgvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-20T08:42:55Z",
-        "summary": "Watch: Start talks to rejoin EU now, says ex-minister"
       }
     ],
     "saudi": [
@@ -3512,6 +3518,12 @@
       }
     ],
     "us": [
+      {
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-21T22:52:24Z",
+        "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+      },
       {
         "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
         "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
