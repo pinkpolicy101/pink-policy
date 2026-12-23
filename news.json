@@ -1,12 +1,36 @@
 {
-  "generated_at": "2026-12-23T01:22:43.990562Z",
+  "generated_at": "2026-12-23T07:51:09.895405Z",
   "articles": {
     "world": [
+      {
+        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T06:15:28Z",
+        "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+      },
+      {
+        "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+        "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T01:18:57Z",
+        "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
+      },
       {
         "title": "Trump confirms deal to sell historic property near White House to his library foundation",
         "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-23T01:08:35Z",
         "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+      },
+      {
+        "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+        "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T00:36:26Z",
+        "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy"
+      },
+      {
+        "title": "Inside Trump's $25m deal to buy American Red Cross building",
+        "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T23:17:10Z",
+        "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving."
       },
       {
         "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
@@ -157,30 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-21T09:18:33Z",
         "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim."
-      },
-      {
-        "title": "Controversial park homes fee could be scrapped",
-        "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-21T05:59:06Z",
-        "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector."
-      },
-      {
-        "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-        "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-20T16:23:27Z",
-        "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source."
-      },
-      {
-        "title": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
-        "url": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-20T08:49:42Z",
-        "summary": "Carolyn Harris says that calls for the UK to devolve more powers to Wales is not party policy."
-      },
-      {
-        "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-        "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-20T00:16:54Z",
-        "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot."
       }
     ],
     "saudi": [
@@ -205,16 +205,28 @@
     ],
     "us": [
       {
+        "title": "Severe weather threatens busy US holiday travel",
+        "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T03:45:09Z",
+        "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+      },
+      {
+        "title": "In pictures: Clint Eastwood's life on screen and off",
+        "url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T02:35:21Z",
+        "summary": "See images from his most famous films and a life that took him from the Oscars to the White House."
+      },
+      {
+        "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+        "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T02:27:39Z",
+        "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
+      },
+      {
         "title": "Trump confirms deal to sell historic property near White House to his library foundation",
         "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-23T01:08:35Z",
         "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
-      },
-      {
-        "title": "Severe weather threatens busy US holiday travel",
-        "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-23T00:07:08Z",
-        "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
       },
       {
         "title": "Why are tensions high between the US and Cuba right now?",
@@ -280,6 +292,30 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T06:15:28Z",
+        "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
+      },
+      {
+        "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+        "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T01:18:57Z",
+        "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
+      },
+      {
+        "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+        "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T00:36:26Z",
+        "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy"
+      },
+      {
+        "title": "Inside Trump's $25m deal to buy American Red Cross building",
+        "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T23:17:10Z",
+        "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving."
+      },
       {
         "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
         "url": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
@@ -3255,30 +3291,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cvglrx764gdxo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-22T18:29:46Z",
         "summary": "The Army says \"swift action\" is necessary to protect its personnel and nearby communities around its ammunition plant in Iowa."
-      },
-      {
-        "title": "Tories would scrap Burnham's deal with EU, deputy leader says",
-        "url": "https://www.bbc.co.uk/news/articles/cr868jnlllpgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-22T13:15:57Z",
-        "summary": "Alex Burghart tells the BBC the agreement will not lead to lower prices in the shops."
-      },
-      {
-        "title": "South Korea education minister resigns over exam cheating scandal",
-        "url": "https://www.bbc.co.uk/news/articles/cw3dgk29d37no?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-22T09:20:45Z",
-        "summary": "Choi Kyo-jin admits last-minute measures to stop AI-assisted cheating during the college entrance exam caused chaos."
-      },
-      {
-        "title": "MP criticises company ownership register plans",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgmy2nxy4lo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-22T07:22:05Z",
-        "summary": "Sir Andrew Mitchell says access should be easier for people tackling financial crime."
-      },
-      {
-        "title": "'Move on!' Former PMs pile in with advice for Andy Burnham, but will he listen?",
-        "url": "https://www.bbc.co.uk/news/articles/cjn5023e6ez4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-22T06:01:49Z",
-        "summary": "Theresa May, David Cameron and Tony Blair have weighed in on Burnham's plans on moving closer to the EU, but the prime minister's message itself is not very precise."
       }
     ],
     "saudi": [
@@ -3500,6 +3512,18 @@
       }
     ],
     "us": [
+      {
+        "title": "In pictures: Clint Eastwood's life on screen and off",
+        "url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T02:35:21Z",
+        "summary": "See images from his most famous films and a life that took him from the Oscars to the White House."
+      },
+      {
+        "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+        "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T02:27:39Z",
+        "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
+      },
       {
         "title": "Severe weather threatens busy US holiday travel",
         "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
