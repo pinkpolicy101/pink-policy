@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-22T20:50:47.673513Z",
+  "generated_at": "2026-12-23T01:22:43.990562Z",
   "articles": {
     "world": [
+      {
+        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T01:08:35Z",
+        "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+      },
+      {
+        "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+        "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T22:17:03Z",
+        "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
+      },
+      {
+        "title": "Stormont budget breakthrough 'gives us immediate stability'",
+        "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T22:16:36Z",
+        "summary": "Prime Minister Andy Burnham has thanked Stormont ministers for \"working constructively\" with him to \"find a way through a difficult situation\"."
+      },
       {
         "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
         "url": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
@@ -9,22 +27,10 @@
         "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase."
       },
       {
-        "title": "Budget deadlock broken but Stormont ministers seek more time",
-        "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T20:20:50Z",
-        "summary": "Talks have been taking place for months after Northern Ireland's power-sharing executive failed to agree a budget."
-      },
-      {
         "title": "What we know about Ukraine's new ballistic missile",
         "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T20:04:03Z",
         "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
-      },
-      {
-        "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T19:51:49Z",
-        "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
       },
       {
         "title": "Reform councillor charged over election papers",
@@ -67,12 +73,6 @@
         "url": "https://www.bbc.co.uk/news/videos/cw8ddj1rr2p2o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T14:24:46Z",
         "summary": "A small group of counterprotesters confronted the \"refugees welcome\" campaigners."
-      },
-      {
-        "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-        "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T14:07:48Z",
-        "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
       },
       {
         "title": "Burnham calls Welsh government's 10-year plan criticism 'unfair'",
@@ -205,10 +205,22 @@
     ],
     "us": [
       {
-        "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
         "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T19:51:49Z",
+        "published_at": "2026-12-23T01:08:35Z",
         "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+      },
+      {
+        "title": "Severe weather threatens busy US holiday travel",
+        "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T00:07:08Z",
+        "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+      },
+      {
+        "title": "Why are tensions high between the US and Cuba right now?",
+        "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T21:44:53Z",
+        "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
       },
       {
         "title": "China and EU criticise US move to restrict AI chip exports",
@@ -3488,6 +3500,18 @@
       }
     ],
     "us": [
+      {
+        "title": "Severe weather threatens busy US holiday travel",
+        "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-23T00:07:08Z",
+        "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
+      },
+      {
+        "title": "Why are tensions high between the US and Cuba right now?",
+        "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T21:44:53Z",
+        "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
+      },
       {
         "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
         "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
