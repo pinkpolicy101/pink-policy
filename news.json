@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-24T01:27:41.074395Z",
+  "generated_at": "2026-12-24T07:52:45.785503Z",
   "articles": {
     "world": [
       {
-        "title": "Lord offers \u00a350k for ex-minister's stolen medals",
+        "title": "\u00a350k reward offered in hunt for ex-minister's stolen medals",
         "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-23T20:04:41Z",
+        "published_at": "2026-12-24T06:08:43Z",
         "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken."
+      },
+      {
+        "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-24T03:20:17Z",
+        "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
+      },
+      {
+        "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+        "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-24T01:50:32Z",
+        "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him."
       },
       {
         "title": "Farage to receive state-funded armed security after increase in threats",
@@ -99,12 +111,6 @@
         "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving."
       },
       {
-        "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-        "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T22:17:03Z",
-        "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
-      },
-      {
         "title": "Stormont budget breakthrough 'gives us immediate stability'",
         "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T22:16:36Z",
@@ -175,12 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T10:32:49Z",
         "summary": "Official data show the government borrowed \u00a38.7bn last month, while economic growth has been revised down."
-      },
-      {
-        "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-        "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T10:12:07Z",
-        "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain \u201cwhy they chose to hide it from the public\u201d."
       }
     ],
     "saudi": [
@@ -207,13 +207,13 @@
       {
         "title": "US-China trade truce extended by six months",
         "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-24T00:39:29Z",
+        "published_at": "2026-12-24T04:50:47Z",
         "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
       },
       {
         "title": "Severe weather sweeps across US on busiest travel day before Christmas",
         "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-23T23:35:36Z",
+        "published_at": "2026-12-24T01:46:12Z",
         "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
       },
       {
@@ -292,6 +292,18 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-24T03:20:17Z",
+        "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
+      },
+      {
+        "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+        "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-24T01:50:32Z",
+        "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him."
+      },
       {
         "title": "Track UK's latest migration numbers - net migration, visas, asylum and small boats",
         "url": "https://www.bbc.co.uk/news/articles/c70989jrdweo?at_medium=RSS&at_campaign=rss",
@@ -3279,18 +3291,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cjy5xewrw657o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-23T14:01:33Z",
         "summary": "Welsh Greens back plan to separate from English party by 2035"
-      },
-      {
-        "title": "India pledges $1.6bn to Nepal in reset of ties",
-        "url": "https://www.bbc.co.uk/news/articles/cwx2ervemj4ko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-23T13:39:30Z",
-        "summary": "As Nepal rebuilds after deadly floods, its prime minister sets contentious issues aside to secure Indian funding, port access and a new train service."
-      },
-      {
-        "title": "Flights cancelled in Belgium due to cost-of-living strike",
-        "url": "https://www.bbc.co.uk/news/articles/cwdr155e2d05o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-23T13:34:02Z",
-        "summary": "A series of strikes have hit Belgium in recent months as the prime minister struggles to agree a budget to cut costs."
       }
     ],
     "saudi": [
