@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-25T08:06:25.297030Z",
+  "generated_at": "2026-12-25T15:42:14.011815Z",
   "articles": {
     "world": [
+      {
+        "title": "China warns of global economic chaos over US chip law",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-25T14:01:20Z",
+        "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+      },
       {
         "title": "Belgium's king uses Christmas message to call for end to political crisis",
         "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
@@ -175,12 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T11:33:04Z",
         "summary": "Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones."
-      },
-      {
-        "title": "UK government borrows less than expected in November",
-        "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T10:32:49Z",
-        "summary": "Official data show the government borrowed \u00a38.7bn last month, while economic growth has been revised down."
       }
     ],
     "saudi": [
@@ -199,16 +199,16 @@
     ],
     "us": [
       {
-        "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-        "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-25T01:21:15Z",
-        "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
-      },
-      {
         "title": "Why are tensions high between the US and Cuba right now?",
         "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-24T21:56:13Z",
+        "published_at": "2026-12-25T14:55:53Z",
         "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
+      },
+      {
+        "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-25T13:26:26Z",
+        "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled."
       },
       {
         "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
@@ -286,6 +286,12 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "China warns of global economic chaos over US chip law",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-25T14:01:20Z",
+        "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+      },
       {
         "title": "Belgium's king uses Christmas message to call for end to political crisis",
         "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
@@ -3279,12 +3285,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6pw47jyyz5no?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-24T00:45:53Z",
         "summary": "The BBC's Chris Mason analyses what the EU conversation means for Labour and the PM."
-      },
-      {
-        "title": "No 10 North will face greater scrutiny as Burnham's 10-year plan looms",
-        "url": "https://www.bbc.co.uk/news/articles/c6rrg7jx5gdgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-24T00:31:28Z",
-        "summary": "The work of Number 10 North in Manchester has been kept largely away from the headlines since it opened in July."
       }
     ],
     "saudi": [
@@ -3506,6 +3506,12 @@
       }
     ],
     "us": [
+      {
+        "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-25T13:26:26Z",
+        "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled."
+      },
       {
         "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
         "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
