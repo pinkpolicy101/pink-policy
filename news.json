@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:52:46.470459Z",
+  "generated_at": "2026-12-26T01:09:24.609073Z",
   "articles": {
     "world": [
       {
@@ -199,10 +199,16 @@
     ],
     "us": [
       {
-        "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+        "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
         "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-25T17:30:13Z",
-        "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far."
+        "published_at": "2026-12-25T21:15:05Z",
+        "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
+      },
+      {
+        "title": "Bruce Willis' wife calls for US dementia registry",
+        "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-25T21:01:04Z",
+        "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
       },
       {
         "title": "Why are tensions high between the US and Cuba right now?",
@@ -3506,6 +3512,12 @@
       }
     ],
     "us": [
+      {
+        "title": "Bruce Willis' wife calls for US dementia registry",
+        "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-25T21:01:04Z",
+        "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
+      },
       {
         "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
         "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
