@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-26T18:51:35.317620Z",
+  "generated_at": "2026-12-26T22:46:26.430300Z",
   "articles": {
     "world": [
+      {
+        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-26T21:38:10Z",
+        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      },
       {
         "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
         "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
@@ -175,12 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6qjjrd8qw05o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T13:59:19Z",
         "summary": "First Minister Rhun ap Iorwerth has said his government was not consulted before the plan's launch."
-      },
-      {
-        "title": "Paedophile ex-MP Donaldson is 'skilled manipulator', review finds",
-        "url": "https://www.bbc.co.uk/news/articles/c6rmm23eekjxo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T13:59:04Z",
-        "summary": "The report into his time in the UUP was commissioned after his conviction for child sex offences."
       }
     ],
     "saudi": [
@@ -198,6 +198,12 @@
       }
     ],
     "us": [
+      {
+        "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-26T21:21:45Z",
+        "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+      },
       {
         "title": "Why are tensions high between the US and Cuba right now?",
         "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
@@ -217,12 +223,6 @@
         "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
       },
       {
-        "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-24T14:53:43Z",
-        "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled."
-      },
-      {
         "title": "US-China trade truce extended by six months",
         "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-24T14:25:11Z",
@@ -239,12 +239,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-23T18:47:59Z",
         "summary": "The Trump administration's sale of Red Cross headquarters to his library foundation has raised concerns."
-      },
-      {
-        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-23T15:26:37Z",
-        "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
       },
       {
         "title": "Trump confirms deal to sell historic property near White House to his library foundation",
@@ -292,6 +286,12 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-26T21:38:10Z",
+        "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+      },
       {
         "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
         "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
@@ -3285,12 +3285,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c607417kgx81o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-24T14:02:03Z",
         "summary": "The party says the move could fund the construction of modern purpose-built prisons elsewhere."
-      },
-      {
-        "title": "Key takeaways from the Timms review into Pip disability benefit",
-        "url": "https://www.bbc.co.uk/news/articles/c69w9gw9wx9no?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-24T13:46:07Z",
-        "summary": "Disability minister Sir Stephen Timms has published his review of the personal independence payment (Pip), along with recommended changes."
       }
     ],
     "saudi": [
@@ -3512,6 +3506,12 @@
       }
     ],
     "us": [
+      {
+        "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-26T21:21:45Z",
+        "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+      },
       {
         "title": "Bruce Willis' wife calls for US dementia registry",
         "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
