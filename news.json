@@ -1,18 +1,24 @@
 {
-  "generated_at": "2026-12-26T01:09:24.609073Z",
+  "generated_at": "2026-12-26T07:15:28.094742Z",
   "articles": {
     "world": [
+      {
+        "title": "Japan's defence minister admits communication failures in soldier's death",
+        "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-26T05:10:00Z",
+        "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
+      },
+      {
+        "title": "Rescuers search for survivors after deadly Ecuador landslides",
+        "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-26T03:50:18Z",
+        "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
+      },
       {
         "title": "China warns of global economic chaos over US chip law",
         "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-25T14:01:20Z",
         "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
-      },
-      {
-        "title": "Belgium's king uses Christmas message to call for end to political crisis",
-        "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-24T16:58:08Z",
-        "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister."
       },
       {
         "title": "Medal thieves are scum of the earth, MP Carns says",
@@ -175,12 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T10:12:07Z",
         "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain \u201cwhy they chose to hide it from the public\u201d."
-      },
-      {
-        "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
-        "url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T08:59:04Z",
-        "summary": "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain."
       }
     ],
     "saudi": [
@@ -292,6 +292,18 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Japan's defence minister admits communication failures in soldier's death",
+        "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-26T05:10:00Z",
+        "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
+      },
+      {
+        "title": "Rescuers search for survivors after deadly Ecuador landslides",
+        "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-26T03:50:18Z",
+        "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
+      },
       {
         "title": "China warns of global economic chaos over US chip law",
         "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -3279,18 +3291,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cr0jx7dw234jo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-24T06:02:10Z",
         "summary": "Claire Waxman tells the BBC Andy Burnham needs to put justice in his 10-year plan for government."
-      },
-      {
-        "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
-        "url": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-24T04:36:31Z",
-        "summary": "Nvidia had come under pressure from President Trump to reappoint Huang, whose comeback helped add $1tn to the company's stock value."
-      },
-      {
-        "title": "Chris Mason: Can Burnham turn volume down on EU debate?",
-        "url": "https://www.bbc.co.uk/news/articles/c6pw47jyyz5no?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-24T00:45:53Z",
-        "summary": "The BBC's Chris Mason analyses what the EU conversation means for Labour and the PM."
       }
     ],
     "saudi": [
