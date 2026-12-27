@@ -1,18 +1,48 @@
 {
-  "generated_at": "2026-12-27T08:47:55.666909Z",
+  "generated_at": "2026-12-27T16:08:47.544747Z",
   "articles": {
     "world": [
       {
-        "title": "Hezbollah's top military commander killed in Israeli air strike",
+        "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
+        "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-27T13:34:38Z",
+        "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
+      },
+      {
+        "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
         "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-27T06:48:17Z",
+        "published_at": "2026-12-27T12:53:59Z",
         "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
       },
       {
-        "title": "Beirut suspends all flights as protests block roads after Christmas pause",
+        "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+        "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-27T10:29:17Z",
+        "summary": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out."
+      },
+      {
+        "title": "Beirut flights to resume after street protests stopped air travel",
         "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-26T23:03:13Z",
+        "published_at": "2026-12-27T09:18:03Z",
         "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
+      },
+      {
+        "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+        "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-27T07:58:57Z",
+        "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted."
+      },
+      {
+        "title": "MP by day, soldier by night.",
+        "url": "https://www.bbc.co.uk/news/articles/cqn70301gvz5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-27T07:24:05Z",
+        "summary": "The Lib Dem MP for Dorking and Horley says serving in the army is a \"moral calling\" for him."
+      },
+      {
+        "title": "England faces more water restrictions this summer unless heavy rain falls",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-27T05:08:33Z",
+        "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full."
       },
       {
         "title": "The year a Green surge changed London's politics",
@@ -43,18 +73,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-26T05:10:00Z",
         "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
-      },
-      {
-        "title": "Rescuers search for survivors after deadly Ecuador landslides",
-        "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-26T03:50:18Z",
-        "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
-      },
-      {
-        "title": "China warns of global economic chaos over US chip law",
-        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-25T14:01:20Z",
-        "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
       },
       {
         "title": "Medal thieves are scum of the earth, MP Carns says",
@@ -147,12 +165,6 @@
         "summary": "Six decommissioned nuclear submarines are berthed at Rosyth, prompting concern from some about safety."
       },
       {
-        "title": "Stormont budget breakthrough 'gives us immediate stability'",
-        "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T22:16:36Z",
-        "summary": "Prime Minister Andy Burnham has thanked Stormont ministers for \"working constructively\" with him to \"find a way through a difficult situation\"."
-      },
-      {
         "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
         "url": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T20:27:10Z",
@@ -165,22 +177,10 @@
         "summary": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\"."
       },
       {
-        "title": "Swinney condemns abuse of staff over NHS Grampian crisis",
-        "url": "https://www.bbc.co.uk/news/articles/c9p881pyzmdgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T16:52:07Z",
-        "summary": "NHS Grampian has dominated headlines since a scathing report was released last month."
-      },
-      {
         "title": "Watch: Protests over council refugee housing vote",
         "url": "https://www.bbc.co.uk/news/videos/cw8ddj1rr2p2o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-22T14:24:46Z",
         "summary": "A small group of counterprotesters confronted the \"refugees welcome\" campaigners."
-      },
-      {
-        "title": "Burnham calls Welsh government's 10-year plan criticism 'unfair'",
-        "url": "https://www.bbc.co.uk/news/articles/c6qjjrd8qw05o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-22T13:59:19Z",
-        "summary": "First Minister Rhun ap Iorwerth has said his government was not consulted before the plan's launch."
       }
     ],
     "saudi": [
@@ -286,6 +286,36 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
+        "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-27T13:34:38Z",
+        "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
+      },
+      {
+        "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+        "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-27T10:29:17Z",
+        "summary": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out."
+      },
+      {
+        "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+        "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-27T07:58:57Z",
+        "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted."
+      },
+      {
+        "title": "MP by day, soldier by night.",
+        "url": "https://www.bbc.co.uk/news/articles/cqn70301gvz5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-27T07:24:05Z",
+        "summary": "The Lib Dem MP for Dorking and Horley says serving in the army is a \"moral calling\" for him."
+      },
+      {
+        "title": "England faces more water restrictions this summer unless heavy rain falls",
+        "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-27T05:08:33Z",
+        "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full."
+      },
       {
         "title": "Hezbollah's top military commander targeted in air strike, Israel says",
         "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
@@ -3255,36 +3285,6 @@
         "url": "https://www.bbc.co.uk/news/videos/crjwjndzn27wo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-24T17:09:15Z",
         "summary": "Burnham's team defended inviting influencers to Downing Street after a content creator deleted a video made outside No 10."
-      },
-      {
-        "title": "French ex-President Sarkozy and wife Carla Bruni to face trial",
-        "url": "https://www.bbc.co.uk/news/articles/c65y17pwv1z7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-24T16:49:07Z",
-        "summary": "It is the latest case involving Nicolas Sarkozy who became the first French ex-president to go to jail last year."
-      },
-      {
-        "title": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-24T16:37:04Z",
-        "summary": "Saurav Das says immigration authorities at Delhi airport told him his passport had been flagged."
-      },
-      {
-        "title": "Public are sick of 'out of control' welfare system - Tories",
-        "url": "https://www.bbc.co.uk/news/videos/cx7v2r6zl27vo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-24T16:20:10Z",
-        "summary": "After Disability Minister Stephen Timms concludes his statement, Shadow work and pensions secretary Helen Whately delivers the opposition response to the Pip benefit review."
-      },
-      {
-        "title": "Tories accuse Burnham of turning No 10 into 'joke' after influencer video row",
-        "url": "https://www.bbc.co.uk/news/articles/cv0l3nlgl80ro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-24T16:11:29Z",
-        "summary": "Social media influencer Max Balegde has deleted a video filmed outside the door of Number 10, which was posted on TikTok, in which he mimed along to explicit lyrics."
-      },
-      {
-        "title": "Tory plan to sell off London's Victorian jails to raise \u00a31.4bn",
-        "url": "https://www.bbc.co.uk/news/articles/c607417kgx81o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-24T14:02:03Z",
-        "summary": "The party says the move could fund the construction of modern purpose-built prisons elsewhere."
       }
     ],
     "saudi": [
