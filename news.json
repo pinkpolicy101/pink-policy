@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-28T06:50:19.260792Z",
+  "generated_at": "2026-12-28T17:45:44.930778Z",
   "articles": {
     "world": [
+      {
+        "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T14:56:00Z",
+        "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?"
+      },
       {
         "title": "Public sector workers can't afford pay cuts, TUC leader warns",
         "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-28T04:29:56Z",
         "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\"."
-      },
-      {
-        "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
-        "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-28T03:49:15Z",
-        "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?"
       },
       {
         "title": "Serbia's student-led movement declares victory in presidential election",
@@ -49,18 +49,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-27T10:29:17Z",
         "summary": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out."
-      },
-      {
-        "title": "Beirut flights to resume after street protests stopped air travel",
-        "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-27T09:18:03Z",
-        "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
-      },
-      {
-        "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
-        "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-27T07:58:57Z",
-        "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted."
       },
       {
         "title": "MP by day, soldier by night.",
@@ -181,6 +169,18 @@
         "url": "https://www.bbc.co.uk/news/articles/c8vgglv6n2v1o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-23T06:18:51Z",
         "summary": "Six decommissioned nuclear submarines are berthed at Rosyth, prompting concern from some about safety."
+      },
+      {
+        "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
+        "url": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T20:27:10Z",
+        "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase."
+      },
+      {
+        "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
+        "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-22T17:29:00Z",
+        "summary": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\"."
       }
     ],
     "saudi": [
@@ -199,9 +199,21 @@
     ],
     "us": [
       {
+        "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+        "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T17:17:59Z",
+        "summary": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack."
+      },
+      {
+        "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
+        "url": "https://www.bbc.co.uk/news/videos/cjg44596rw00o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T14:45:48Z",
+        "summary": "Crowds gathered overnight in Miami's Little Havana neighbourhood."
+      },
+      {
         "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
         "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-28T04:52:41Z",
+        "published_at": "2026-12-28T08:29:23Z",
         "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
       },
       {
@@ -3524,6 +3536,18 @@
       }
     ],
     "us": [
+      {
+        "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+        "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T17:17:59Z",
+        "summary": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack."
+      },
+      {
+        "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
+        "url": "https://www.bbc.co.uk/news/videos/cjg44596rw00o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T14:45:48Z",
+        "summary": "Crowds gathered overnight in Miami's Little Havana neighbourhood."
+      },
       {
         "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
         "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
