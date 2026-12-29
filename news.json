@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-29T08:23:50.313445Z",
+  "generated_at": "2026-12-29T16:47:27.613529Z",
   "articles": {
     "world": [
+      {
+        "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+        "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T15:51:58Z",
+        "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action."
+      },
       {
         "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
         "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
@@ -19,12 +25,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-29T01:41:10Z",
         "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
-      },
-      {
-        "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
-        "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-28T21:49:34Z",
-        "summary": "The group of MPs and peers say the US strike on Havana \"bypasses the international rule of law\"."
       },
       {
         "title": "Putin admits Russian cruise missile entered Finnish airspace",
@@ -211,10 +211,40 @@
         "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush."
       },
       {
-        "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
-        "url": "https://www.bbc.co.uk/news/videos/cjg44596rw00o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-28T14:45:48Z",
-        "summary": "Crowds gathered overnight in Miami's Little Havana neighbourhood."
+        "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T02:49:28Z",
+        "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
+      },
+      {
+        "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+        "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T01:01:47Z",
+        "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning."
+      },
+      {
+        "title": "Do the US strikes on Cuba violate international law?",
+        "url": "https://www.bbc.co.uk/news/videos/c6x22xm7ngzzo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T22:38:29Z",
+        "summary": "The BBC's Will Vernon looks at whether international law was broken."
+      },
+      {
+        "title": "How we got here: 7 moments that explain US-Cuba relations",
+        "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T19:52:02Z",
+        "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies."
+      },
+      {
+        "title": "What questions are still unanswered after US strike on Cuba?",
+        "url": "https://www.bbc.co.uk/news/videos/cw988y75y2qqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T16:36:21Z",
+        "summary": "White House correspondent Bernd Debusmann explains what might come next for Cuba after Donald Trump's press conference."
+      },
+      {
+        "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+        "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T14:47:15Z",
+        "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared."
       },
       {
         "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -241,28 +271,10 @@
         "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
       },
       {
-        "title": "Why are tensions high between the US and Cuba right now?",
-        "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-26T17:10:46Z",
-        "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
-      },
-      {
-        "title": "US storm continues to disrupt holiday travel",
-        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-26T15:12:08Z",
-        "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning."
-      },
-      {
         "title": "Bruce Willis' wife calls for US dementia registry",
         "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-25T21:01:04Z",
         "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
-      },
-      {
-        "title": "US-China trade truce extended by six months",
-        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-24T14:25:11Z",
-        "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
       },
       {
         "title": "International graduates in US face uncertain futures amid work permit delays",
@@ -277,51 +289,21 @@
         "summary": "The Trump administration's sale of Red Cross headquarters to his library foundation has raised concerns."
       },
       {
-        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-        "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-23T10:54:54Z",
-        "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law."
-      },
-      {
         "title": "Why new US chip controls will be all but impossible to enforce",
         "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-23T09:57:01Z",
         "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
-      },
-      {
-        "title": "In pictures: Clint Eastwood's life on screen and off",
-        "url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-23T02:35:21Z",
-        "summary": "See images from his most famous films and a life that took him from the Oscars to the White House."
-      },
-      {
-        "title": "Winter storm threatens holiday travel in US",
-        "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-21T18:03:26Z",
-        "summary": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States."
-      },
-      {
-        "title": "Many at Stanford want to know why a student charged with rape returned to class",
-        "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-21T02:48:47Z",
-        "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault."
-      },
-      {
-        "title": "Storm to cause 'problems with Christmas travel' in the US",
-        "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-20T18:20:30Z",
-        "summary": "It's going to be a white Christmas for some, but this week's storm is likely to create travel chaos."
-      },
-      {
-        "title": "'An astonishing moment' - Congress overrides Trump's veto on Epstein files bill",
-        "url": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-17T21:41:01Z",
-        "summary": "The House of Representatives and Senate have voted to override a veto from the US president. The BBC's Sarah Smith explains what that means for Trump."
       }
     ]
   },
   "archive": {
     "world": [
+      {
+        "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+        "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T15:51:58Z",
+        "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action."
+      },
       {
         "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
         "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
@@ -3315,12 +3297,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cqwy0r98r26po?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-25T06:02:52Z",
         "summary": "Wales is home to the UK's largest steelworks which is currently transitioning to an electric arc furnace."
-      },
-      {
-        "title": "Trump's rescue of Nvidia's Huang brings political risks",
-        "url": "https://www.bbc.co.uk/news/articles/ckj05m2zdyryo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-25T01:03:05Z",
-        "summary": "The US president's intercession to reinstate CEO Jensen Huang has inextricably linked their fates."
       }
     ],
     "saudi": [
@@ -3549,16 +3525,52 @@
         "summary": "BBC correspondent Samira Hussain reported from Miami's Little Havana as people celebrated the US launching strikes on Cuba."
       },
       {
+        "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T02:49:28Z",
+        "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
+      },
+      {
+        "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+        "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T01:01:47Z",
+        "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning."
+      },
+      {
+        "title": "Do the US strikes on Cuba violate international law?",
+        "url": "https://www.bbc.co.uk/news/videos/c6x22xm7ngzzo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T22:38:29Z",
+        "summary": "The BBC's Will Vernon looks at whether international law was broken."
+      },
+      {
         "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
         "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-28T20:12:48Z",
         "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush."
       },
       {
+        "title": "How we got here: 7 moments that explain US-Cuba relations",
+        "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T19:52:02Z",
+        "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies."
+      },
+      {
         "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
         "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-28T17:17:59Z",
         "summary": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack."
+      },
+      {
+        "title": "What questions are still unanswered after US strike on Cuba?",
+        "url": "https://www.bbc.co.uk/news/videos/cw988y75y2qqo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T16:36:21Z",
+        "summary": "White House correspondent Bernd Debusmann explains what might come next for Cuba after Donald Trump's press conference."
+      },
+      {
+        "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+        "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-28T14:47:15Z",
+        "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared."
       },
       {
         "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
@@ -6505,36 +6517,6 @@
         "url": "https://www.bbc.co.uk/news/articles/ck9qr8jy8ynyo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-09-29T12:43:04Z",
         "summary": "The US journalist says he realised he was a \"a pawn in a greater game\" when he was not interrogated or tortured by FSB agents."
-      },
-      {
-        "title": "Are Trump's US government funded ads illegal?",
-        "url": "https://www.bbc.co.uk/news/videos/c6lymekx0repo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-09-29T01:12:52Z",
-        "summary": "President Trump has faced criticism after fronting adverts which were paid for by the US government."
-      },
-      {
-        "title": "What a US diesel export ban could mean for you",
-        "url": "https://www.bbc.co.uk/news/articles/cky9z3r00l9eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-09-28T18:18:30Z",
-        "summary": "The threatened proposal aims to protect US consumers from rising costs, but it could trigger major economic waves if it were to happen."
-      },
-      {
-        "title": "What is kratom, the 'gas station heroin' alarming officials in the US?",
-        "url": "https://www.bbc.co.uk/news/articles/cjn5ddzekwnro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-09-25T20:06:39Z",
-        "summary": "Kratom, found during an investigation into the deaths of two college students, has been sold in the US for around a decade."
-      },
-      {
-        "title": "Why an international arrest warrant didn't stop Netanyahu's US trip",
-        "url": "https://www.bbc.co.uk/news/videos/ckq633lm11jeo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-09-25T18:41:13Z",
-        "summary": "The BBC's Nada Tawfik explains why Israel's Benjamin Netanyahu was not arrested after speaking at the UN, despite an ICC arrest warrant."
-      },
-      {
-        "title": "Xi visit to Washington all pomp but little progress so far",
-        "url": "https://www.bbc.co.uk/news/articles/c539me79z1yno?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-09-24T21:57:25Z",
-        "summary": "The summit so far has focused on \"positive vibes\", says one analyst, with several pressing issues awaiting discussion."
       }
     ]
   }
