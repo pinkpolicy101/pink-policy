@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-29T16:47:27.613529Z",
+  "generated_at": "2026-12-29T22:42:17.404776Z",
   "articles": {
     "world": [
+      {
+        "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+        "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T16:44:33Z",
+        "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology."
+      },
       {
         "title": "UK 'can't support' US strikes on Cuba, says Burnham",
         "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
@@ -25,12 +31,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-29T01:41:10Z",
         "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
-      },
-      {
-        "title": "Putin admits Russian cruise missile entered Finnish airspace",
-        "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-28T20:03:17Z",
-        "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
       },
       {
         "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
@@ -199,6 +199,18 @@
     ],
     "us": [
       {
+        "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T22:06:58Z",
+        "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
+      },
+      {
+        "title": "'Stop being a bully': Americans protest overnight against Cuba strikes",
+        "url": "https://www.bbc.co.uk/news/videos/c5y44vxzvd3eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T19:03:56Z",
+        "summary": "From Los Angeles to New York and Washington DC, Americans protested the strikes on Cuba."
+      },
+      {
         "title": "Watch: People elated and dancing in Miami's Little Havana",
         "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-29T08:06:39Z",
@@ -233,12 +245,6 @@
         "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-28T19:52:02Z",
         "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies."
-      },
-      {
-        "title": "What questions are still unanswered after US strike on Cuba?",
-        "url": "https://www.bbc.co.uk/news/videos/cw988y75y2qqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-28T16:36:21Z",
-        "summary": "White House correspondent Bernd Debusmann explains what might come next for Cuba after Donald Trump's press conference."
       },
       {
         "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
@@ -298,6 +304,12 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+        "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T16:44:33Z",
+        "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology."
+      },
       {
         "title": "UK 'can't support' US strikes on Cuba, says Burnham",
         "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
@@ -3291,12 +3303,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6808pyy5dl9o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-25T06:36:00Z",
         "summary": "\u00c1brego Garc\u00eda's deportation to El Salvador and return to the US became a flashpoint in the debate over President Donald Trump's immigration agenda."
-      },
-      {
-        "title": "None of UK government's \u00a32.5bn steel package spent in Wales, figures show",
-        "url": "https://www.bbc.co.uk/news/articles/cqwy0r98r26po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-25T06:02:52Z",
-        "summary": "Wales is home to the UK's largest steelworks which is currently transitioning to an electric arc furnace."
       }
     ],
     "saudi": [
@@ -3518,6 +3524,18 @@
       }
     ],
     "us": [
+      {
+        "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T22:06:58Z",
+        "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
+      },
+      {
+        "title": "'Stop being a bully': Americans protest overnight against Cuba strikes",
+        "url": "https://www.bbc.co.uk/news/videos/c5y44vxzvd3eo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-29T19:03:56Z",
+        "summary": "From Los Angeles to New York and Washington DC, Americans protested the strikes on Cuba."
+      },
       {
         "title": "Watch: People elated and dancing in Miami's Little Havana",
         "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss",
@@ -6505,18 +6523,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c5wyzrm0n74ro?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-09-29T14:25:12Z",
         "summary": "It comes after the woman filed a civil lawsuit alleging she was drugged and raped at a fraternity house in 2024."
-      },
-      {
-        "title": "US ban on Canadian alcohol and dairy takes effect as trade war drags on",
-        "url": "https://www.bbc.co.uk/news/articles/cm1j43y146d2o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-09-29T13:38:06Z",
-        "summary": "It is the latest escalation in the Canada-US trade war after negotiations collapsed in late August, with no word on when talks may resume."
-      },
-      {
-        "title": "'I was lured into a trap': Evan Gershkovich on moment that led to 16 months in Russian jail",
-        "url": "https://www.bbc.co.uk/news/articles/ck9qr8jy8ynyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-09-29T12:43:04Z",
-        "summary": "The US journalist says he realised he was a \"a pawn in a greater game\" when he was not interrogated or tortured by FSB agents."
       }
     ]
   }
