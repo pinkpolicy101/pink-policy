@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-31T12:17:09.912610Z",
+  "generated_at": "2026-12-31T19:56:52.895100Z",
   "articles": {
     "world": [
       {
+        "title": "Track UK's latest migration numbers - net migration, visas, asylum and small boats",
+        "url": "https://www.bbc.co.uk/news/articles/c70989jrdweo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T16:08:55Z",
+        "summary": "Use our interactive tracker to explore the latest migration statistics for the UK"
+      },
+      {
         "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
         "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-31T08:54:54Z",
+        "published_at": "2026-12-31T14:57:33Z",
         "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual \u00a3150."
+      },
+      {
+        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T12:33:17Z",
+        "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
       },
       {
         "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -169,18 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-23T16:53:24Z",
         "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe."
-      },
-      {
-        "title": "Burnham says government did not buckle in Stormont budget negotiations",
-        "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-23T16:34:01Z",
-        "summary": "A deal was agreed on Tuesday when the Northern Ireland Executive accepted the government's offer of an extra \u00a31.5bn in funding across three years."
-      },
-      {
-        "title": "Track UK's latest migration numbers - net migration, visas, asylum and small boats",
-        "url": "https://www.bbc.co.uk/news/articles/c70989jrdweo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-23T15:57:17Z",
-        "summary": "Use our interactive tracker to explore the latest migration statistics for the UK"
       }
     ],
     "saudi": [
@@ -205,6 +205,30 @@
     ],
     "us": [
       {
+        "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
+        "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T17:09:55Z",
+        "summary": "Washingtonians have opposed overhauling the golf course and a lawsuit sought to stop the meeting"
+      },
+      {
+        "title": "Why has the US banned Chinese cars?",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T15:16:36Z",
+        "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+      },
+      {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T08:35:33Z",
+        "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+      },
+      {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T07:20:23Z",
+        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+      },
+      {
         "title": "Watch: On the ground in Cuba after US strikes",
         "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-30T19:59:03Z",
@@ -217,28 +241,10 @@
         "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states."
       },
       {
-        "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-        "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-30T16:12:12Z",
-        "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
-      },
-      {
-        "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-30T12:01:59Z",
-        "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather."
-      },
-      {
         "title": "What reasons are US leaders giving for Cuba strikes?",
         "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-30T11:43:44Z",
         "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
-      },
-      {
-        "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-30T07:34:28Z",
-        "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\"."
       },
       {
         "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
@@ -274,6 +280,12 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T12:33:17Z",
+        "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+      },
       {
         "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
         "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
@@ -3267,12 +3279,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm1dvnp55xryo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-25T22:14:05Z",
         "summary": "Sark general election records highest voter turnout in 20 years."
-      },
-      {
-        "title": "MP calls for action after her likeness used for AI porn deepfakes",
-        "url": "https://www.bbc.co.uk/news/articles/cr742z9gx894o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-25T19:01:59Z",
-        "summary": "Mims Davies urged people to report any incidents so that \u201cculprits can be held to account\u201d."
       }
     ],
     "saudi": [
@@ -3500,6 +3506,30 @@
       }
     ],
     "us": [
+      {
+        "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
+        "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T17:09:55Z",
+        "summary": "Washingtonians have opposed overhauling the golf course and a lawsuit sought to stop the meeting"
+      },
+      {
+        "title": "Why has the US banned Chinese cars?",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T15:16:36Z",
+        "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+      },
+      {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T08:35:33Z",
+        "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+      },
+      {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T07:20:23Z",
+        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+      },
       {
         "title": "Watch: On the ground in Cuba after US strikes",
         "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
@@ -6475,30 +6505,6 @@
         "url": "https://www.bbc.co.uk/news/videos/cmd686wyp0pgo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-10-01T17:06:55Z",
         "summary": "The family of Renee Good has announced two civil lawsuits against the US government and members of the Trump administration."
-      },
-      {
-        "title": "Renee Good: Family of US woman killed by ICE agent sues Trump officials",
-        "url": "https://www.bbc.co.uk/news/articles/cwly7y5gvxlmo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-01T16:40:59Z",
-        "summary": "Lawyers for Good's family say US officials created \"an unprecedented environment for state sponsored violence\" in Minneapolis."
-      },
-      {
-        "title": "Trump says 'some' munitions are low as Iran war grinds on",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gjgzjrvp5o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-01T16:02:07Z",
-        "summary": "He also said in an interview with Time magazine that it was possible the US could ramp up strikes on Iran after November's elections."
-      },
-      {
-        "title": "California bans child marriage, a practice still legal in 32 US states",
-        "url": "https://www.bbc.co.uk/news/articles/c6rm9mnn0w3eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-01T00:57:04Z",
-        "summary": "Gov Gavin Newsom called it a \"long overdue measure to protect young Californians\"."
-      },
-      {
-        "title": "US Supreme Court allows execution of Christa Pike to go ahead",
-        "url": "https://www.bbc.co.uk/news/articles/cq8r6rjdvlx6o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-09-30T23:23:23Z",
-        "summary": "The death by lethal injection was scheduled to happen earlier on Wednesday before judges from an appeals court halted the execution."
       }
     ]
   }
