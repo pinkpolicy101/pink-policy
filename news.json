@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-31T03:53:16.382100Z",
+  "generated_at": "2026-12-31T12:17:09.912610Z",
   "articles": {
     "world": [
+      {
+        "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T08:54:54Z",
+        "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual \u00a3150."
+      },
+      {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T07:20:23Z",
+        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+      },
+      {
+        "title": "Former Liberia vice-president ordered back to prison over drug charges",
+        "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T06:48:52Z",
+        "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026"
+      },
       {
         "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
         "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
@@ -37,12 +55,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-30T08:27:38Z",
         "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations."
-      },
-      {
-        "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
-        "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-30T03:31:51Z",
-        "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat."
       },
       {
         "title": "Newly released government files show concerns over George Best's funeral funding",
@@ -169,18 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c70989jrdweo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-23T15:57:17Z",
         "summary": "Use our interactive tracker to explore the latest migration statistics for the UK"
-      },
-      {
-        "title": "\u00a3125m fund to reopen empty shops and buildings",
-        "url": "https://www.bbc.co.uk/news/articles/cqy889lv3pd8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-23T15:51:18Z",
-        "summary": "Sixty English councils will be given government cash to reuse empty high street buildings."
-      },
-      {
-        "title": "Church denies backing Reform UK by allowing filming",
-        "url": "https://www.bbc.co.uk/news/articles/cvrll8yn4pl6o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-23T15:29:45Z",
-        "summary": "The political party's first Christmas advert is filmed at Holy Trinity Church, Deanshanger."
       }
     ],
     "saudi": [
@@ -247,18 +247,6 @@
         "summary": "Alina Fern\u00e1ndez, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland."
       },
       {
-        "title": "Cuba backlash at UN meeting puts distance between US and European allies",
-        "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-30T01:33:11Z",
-        "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies."
-      },
-      {
-        "title": "'There has to be change' and 'They want to destroy us' - How people in Cuba feel after US strikes",
-        "url": "https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-29T23:54:28Z",
-        "summary": "Trump announced on Monday that US forces had launched \"a precision strike\" on a shipyard in Havana."
-      },
-      {
         "title": "How the rivalry between the US and Cuba began",
         "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-29T15:02:48Z",
@@ -286,6 +274,24 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T08:54:54Z",
+        "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual \u00a3150."
+      },
+      {
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T07:20:23Z",
+        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+      },
+      {
+        "title": "Former Liberia vice-president ordered back to prison over drug charges",
+        "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T06:48:52Z",
+        "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026"
+      },
       {
         "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
         "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
@@ -3267,24 +3273,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cr742z9gx894o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-25T19:01:59Z",
         "summary": "Mims Davies urged people to report any incidents so that \u201cculprits can be held to account\u201d."
-      },
-      {
-        "title": "Farage helps launch new campaign against the UK rejoining the EU",
-        "url": "https://www.bbc.co.uk/news/articles/cmewv071817po?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-25T18:42:44Z",
-        "summary": "The Reform UK leader reunites with businessman Arron Banks in support of the Keep Britain Out campaign."
-      },
-      {
-        "title": "Colombian police storm supermarket to free 76 held hostage for 17 hours",
-        "url": "https://www.bbc.co.uk/news/articles/ckp80mjr9emyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-25T18:41:33Z",
-        "summary": "One gunman was killed after what the country's president described as a robbery of a cash-laden armoured car gone wrong."
-      },
-      {
-        "title": "Badenoch challenges Burnham over university fees for EU students",
-        "url": "https://www.bbc.co.uk/news/articles/cw4gn8lxj5r1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-25T16:46:17Z",
-        "summary": "The PM says EU students paying the same as British students is the European position and \"won't be put on the table\"."
       }
     ],
     "saudi": [
