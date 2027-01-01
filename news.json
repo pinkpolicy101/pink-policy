@@ -1,12 +1,18 @@
 {
-  "generated_at": "2027-01-01T08:54:44.972327Z",
+  "generated_at": "2027-01-01T17:22:00.363365Z",
   "articles": {
     "world": [
       {
-        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-01T16:22:45Z",
+        "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+      },
+      {
+        "title": "Ra\u00fal Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
         "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2027-01-01T07:43:07Z",
-        "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
+        "published_at": "2027-01-01T10:41:37Z",
+        "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
       },
       {
         "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
@@ -175,12 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-24T09:11:03Z",
         "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months."
-      },
-      {
-        "title": "\u00a350k reward offered in hunt for ex-minister's stolen medals",
-        "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-24T06:08:43Z",
-        "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken."
       }
     ],
     "saudi": [
@@ -205,12 +205,6 @@
     ],
     "us": [
       {
-        "title": "Trump says US working to get stranded Americans out of Cuba",
-        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2027-01-01T07:43:07Z",
-        "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
-      },
-      {
         "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
         "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-31T21:12:28Z",
@@ -221,12 +215,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-31T15:16:36Z",
         "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
-      },
-      {
-        "title": "Trump signs legislation to ban Chinese cars from US market",
-        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-31T07:20:23Z",
-        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
       },
       {
         "title": "Watch: On the ground in Cuba after US strikes",
@@ -280,6 +268,12 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-01T16:22:45Z",
+        "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+      },
       {
         "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
         "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
@@ -3273,12 +3267,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-26T02:13:00Z",
         "summary": "The BBC understands the treaties contain a 10-year termination clause to reimburse costs of any need to rebuild border checks infrastructure."
-      },
-      {
-        "title": "The US pastor who wants to see women's right to vote overturned",
-        "url": "https://www.bbc.co.uk/news/articles/cwe89jyz4012o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T00:24:25Z",
-        "summary": "The movement to repeal women's right to vote has gained traction amongst some very conservative Christians."
       }
     ],
     "saudi": [
