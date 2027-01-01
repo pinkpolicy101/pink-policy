@@ -1,12 +1,18 @@
 {
-  "generated_at": "2027-01-01T01:23:12.445779Z",
+  "generated_at": "2027-01-01T08:54:44.972327Z",
   "articles": {
     "world": [
       {
         "title": "Trump says US working to get stranded Americans out of Cuba",
         "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-31T21:46:27Z",
+        "published_at": "2027-01-01T07:43:07Z",
         "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
+      },
+      {
+        "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+        "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-01T06:13:43Z",
+        "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
       },
       {
         "title": "Track UK's latest migration numbers - net migration, visas, asylum and small boats",
@@ -175,12 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-24T06:08:43Z",
         "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken."
-      },
-      {
-        "title": "Farage taxes not being investigated by HMRC, Reform UK says",
-        "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-24T01:50:32Z",
-        "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him."
       }
     ],
     "saudi": [
@@ -207,14 +207,8 @@
       {
         "title": "Trump says US working to get stranded Americans out of Cuba",
         "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-31T21:46:27Z",
+        "published_at": "2027-01-01T07:43:07Z",
         "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
-      },
-      {
-        "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
-        "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-31T21:13:59Z",
-        "summary": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting."
       },
       {
         "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
@@ -286,6 +280,12 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+        "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-01T06:13:43Z",
+        "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+      },
       {
         "title": "Trump says US working to get stranded Americans out of Cuba",
         "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
@@ -3279,12 +3279,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cwe89jyz4012o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-26T00:24:25Z",
         "summary": "The movement to repeal women's right to vote has gained traction amongst some very conservative Christians."
-      },
-      {
-        "title": "France's political mainstream risks presidential vote debacle with no clear candidate",
-        "url": "https://www.bbc.co.uk/news/articles/cq772vedgepro?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T00:23:27Z",
-        "summary": "Hard-right and hard-left candidates dominate the polls ahead of next year's presidential election."
       }
     ],
     "saudi": [
