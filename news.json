@@ -1,24 +1,18 @@
 {
-  "generated_at": "2027-01-01T17:22:00.363365Z",
+  "generated_at": "2027-01-01T22:52:57.254859Z",
   "articles": {
     "world": [
       {
-        "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+        "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
         "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2027-01-01T16:22:45Z",
+        "published_at": "2027-01-01T22:20:53Z",
         "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
       },
       {
-        "title": "Ra\u00fal Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2027-01-01T10:41:37Z",
-        "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
-      },
-      {
-        "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-        "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2027-01-01T06:13:43Z",
-        "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+        "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-01T20:52:08Z",
+        "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country."
       },
       {
         "title": "Track UK's latest migration numbers - net migration, visas, asylum and small boats",
@@ -181,6 +175,12 @@
         "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-24T09:11:03Z",
         "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months."
+      },
+      {
+        "title": "\u00a350k reward offered in hunt for ex-minister's stolen medals",
+        "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-24T06:08:43Z",
+        "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken."
       }
     ],
     "saudi": [
@@ -268,6 +268,12 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-01T20:52:08Z",
+        "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country."
+      },
       {
         "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
         "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
@@ -3261,12 +3267,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c62l5j02lj0go?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-26T05:58:36Z",
         "summary": "The budget of the New Media Unit, which uses ads and content creators to reach the public, has increased."
-      },
-      {
-        "title": "UK government set to publish new treaties agreed with EU",
-        "url": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T02:13:00Z",
-        "summary": "The BBC understands the treaties contain a 10-year termination clause to reimburse costs of any need to rebuild border checks infrastructure."
       }
     ],
     "saudi": [
