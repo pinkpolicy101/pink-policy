@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-31T19:56:52.895100Z",
+  "generated_at": "2027-01-01T01:23:12.445779Z",
   "articles": {
     "world": [
+      {
+        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T21:46:27Z",
+        "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
+      },
       {
         "title": "Track UK's latest migration numbers - net migration, visas, asylum and small boats",
         "url": "https://www.bbc.co.uk/news/articles/c70989jrdweo?at_medium=RSS&at_campaign=rss",
@@ -175,12 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-24T01:50:32Z",
         "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him."
-      },
-      {
-        "title": "Farage to receive state-funded armed security after increase in threats",
-        "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-23T16:53:24Z",
-        "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe."
       }
     ],
     "saudi": [
@@ -205,22 +205,28 @@
     ],
     "us": [
       {
+        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T21:46:27Z",
+        "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
+      },
+      {
         "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
         "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-31T17:09:55Z",
-        "summary": "Washingtonians have opposed overhauling the golf course and a lawsuit sought to stop the meeting"
+        "published_at": "2026-12-31T21:13:59Z",
+        "summary": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting."
+      },
+      {
+        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T21:12:28Z",
+        "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
       },
       {
         "title": "Why has the US banned Chinese cars?",
         "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-31T15:16:36Z",
         "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
-      },
-      {
-        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-31T08:35:33Z",
-        "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
       },
       {
         "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -280,6 +286,12 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T21:46:27Z",
+        "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
+      },
       {
         "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
         "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
@@ -3273,12 +3285,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cq772vedgepro?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-26T00:23:27Z",
         "summary": "Hard-right and hard-left candidates dominate the polls ahead of next year's presidential election."
-      },
-      {
-        "title": "Six members re-elected to Sark's Chief Pleas",
-        "url": "https://www.bbc.co.uk/news/articles/cm1dvnp55xryo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-25T22:14:05Z",
-        "summary": "Sark general election records highest voter turnout in 20 years."
       }
     ],
     "saudi": [
@@ -3506,6 +3512,12 @@
       }
     ],
     "us": [
+      {
+        "title": "Trump says US working to get stranded Americans out of Cuba",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2026-12-31T21:46:27Z",
+        "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this."
+      },
       {
         "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
         "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
@@ -6499,12 +6511,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm7505q2v2pqo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-10-01T17:47:38Z",
         "summary": "A west coast pipeline project is the first to be fast-tracked and will be a major test of Carney's promise to global investors."
-      },
-      {
-        "title": "Renee Good's partner speaks publicly for first time since her death",
-        "url": "https://www.bbc.co.uk/news/videos/cmd686wyp0pgo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-01T17:06:55Z",
-        "summary": "The family of Renee Good has announced two civil lawsuits against the US government and members of the Trump administration."
       }
     ]
   }
