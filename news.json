@@ -1,12 +1,36 @@
 {
-  "generated_at": "2027-01-02T03:27:49.028634Z",
+  "generated_at": "2027-01-02T10:50:30.655410Z",
   "articles": {
     "world": [
       {
         "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
         "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2027-01-01T23:42:46Z",
+        "published_at": "2027-01-02T09:57:02Z",
         "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening."
+      },
+      {
+        "title": "Smokejumping and other unusual career paths to new US Congress",
+        "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-02T08:45:58Z",
+        "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss."
+      },
+      {
+        "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+        "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-02T06:01:22Z",
+        "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine."
+      },
+      {
+        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-02T03:28:53Z",
+        "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
+      },
+      {
+        "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-02T02:33:52Z",
+        "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years."
       },
       {
         "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
@@ -51,22 +75,10 @@
         "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026"
       },
       {
-        "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-        "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-30T18:49:24Z",
-        "summary": "The two potential presidential contenders have to balance Trump\u2019s legacy-defining ambitions with a frustrated Republican base."
-      },
-      {
         "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
         "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-30T18:35:33Z",
         "summary": "Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation."
-      },
-      {
-        "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-        "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-30T16:12:12Z",
-        "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
       },
       {
         "title": "Councillor steps down to take new role with Reform",
@@ -169,18 +181,6 @@
         "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-24T12:32:28Z",
         "summary": "Ex-armed forces minister Al Carns hopes a \u00a350,000 reward will make the thieves \"rat each other out\"."
-      },
-      {
-        "title": "Chris Mason: How a chart about disposable income helps explain politics now",
-        "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-24T10:01:04Z",
-        "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years."
-      },
-      {
-        "title": "Drone restrictions introduced at over 150 UK defence sites",
-        "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-24T09:11:03Z",
-        "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months."
       }
     ],
     "saudi": [
@@ -205,16 +205,22 @@
     ],
     "us": [
       {
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-02T09:33:32Z",
+        "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+      },
+      {
+        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-02T03:28:53Z",
+        "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
+      },
+      {
         "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
         "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-12-31T21:12:28Z",
         "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
-      },
-      {
-        "title": "Why has the US banned Chinese cars?",
-        "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-12-31T15:16:36Z",
-        "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
       },
       {
         "title": "Watch: On the ground in Cuba after US strikes",
@@ -268,6 +274,30 @@
   },
   "archive": {
     "world": [
+      {
+        "title": "Smokejumping and other unusual career paths to new US Congress",
+        "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-02T08:45:58Z",
+        "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss."
+      },
+      {
+        "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+        "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-02T06:01:22Z",
+        "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine."
+      },
+      {
+        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-02T03:28:53Z",
+        "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
+      },
+      {
+        "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-02T02:33:52Z",
+        "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years."
+      },
       {
         "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
         "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
@@ -3243,30 +3273,6 @@
         "url": "https://www.bbc.co.uk/news/articles/crjeqy2ndzy1o?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-11-26T11:29:08Z",
         "summary": "The runway plans do not fully address issues including climate tests, the Transport Committee says."
-      },
-      {
-        "title": "Myanmar refuses to comply with parts of ICJ genocide ruling",
-        "url": "https://www.bbc.co.uk/news/articles/c61wr87wyg5wo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T10:25:51Z",
-        "summary": "A landmark ruling by the International Court of Justice (ICJ) convicted Myanmar of genocide against its Rohingya minority."
-      },
-      {
-        "title": "Government preparing to publish more Mandelson papers",
-        "url": "https://www.bbc.co.uk/news/articles/c3qj5yl7vj2xo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T09:52:08Z",
-        "summary": "The peer was sacked as UK ambassador to the US due to his links with the late convicted sex offender Jeffrey Epstein."
-      },
-      {
-        "title": "Politics and peek-a-boo in Australian parliament as senator brings baby to work",
-        "url": "https://www.bbc.co.uk/news/videos/cmvg23djw8v9o?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T09:49:42Z",
-        "summary": "Senator Lidia Thorpe kept 6-month-old Aaliyah entertained, as her mum Senator Fatima Payman, participated in an online safety bill debate."
-      },
-      {
-        "title": "UK signs \u00a38bn deal to ensure submarines are 'warfighting ready'",
-        "url": "https://www.bbc.co.uk/news/articles/cq39gz99l1pyo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-11-26T09:23:46Z",
-        "summary": "The deal will allow \"work around the clock to get our submarines back out to sea\" , Wes Streeting says."
       }
     ],
     "saudi": [
@@ -3494,6 +3500,18 @@
       }
     ],
     "us": [
+      {
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-02T09:33:32Z",
+        "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+      },
+      {
+        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "published_at": "2027-01-02T03:28:53Z",
+        "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
+      },
       {
         "title": "Trump says US working to get stranded Americans out of Cuba",
         "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
@@ -6481,18 +6499,6 @@
         "url": "https://www.bbc.co.uk/news/articles/cm2d6gg0642yo?at_medium=RSS&at_campaign=rss",
         "published_at": "2026-10-02T13:28:15Z",
         "summary": "Unemployment rose slightly to 4.2% in September as American employers paused hiring."
-      },
-      {
-        "title": "US pressures Europe to release diesel reserves as Trump threatens export ban",
-        "url": "https://www.bbc.co.uk/news/articles/c5zjzjgdeneeo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-02T08:54:00Z",
-        "summary": "President Donald Trump has threatened to ban diesel exports in a bid to ease prices in the US ahead of the November elections."
-      },
-      {
-        "title": "Carney pitches oil pipeline as a response to US-Canada trade war",
-        "url": "https://www.bbc.co.uk/news/articles/cm7505q2v2pqo?at_medium=RSS&at_campaign=rss",
-        "published_at": "2026-10-01T17:47:38Z",
-        "summary": "A west coast pipeline project is the first to be fast-tracked and will be a major test of Carney's promise to global investors."
       }
     ]
   }
